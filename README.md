@@ -12,6 +12,8 @@ Knowledge should be freely accessible and shared openly.
 
 ## Contents
 
+https://u5vfr315.github.io/PUB_LINUX/
+
 - Linux Fundamentals
 - Linux Commands
 - System Administration
