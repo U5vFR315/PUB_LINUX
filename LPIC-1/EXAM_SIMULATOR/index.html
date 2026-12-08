@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <title>LPIC-1 Exam Simulator</title>
+
+    <!-- Styles are local. Defer JavaScript until the document has been parsed. -->
+    <link rel="stylesheet" href="style.css?v=3">
+    <script src="exam.js?v=3" defer></script>
+</head>
+<body>
+    <!-- Persistent header: home link and light/dark theme control. -->
+    <header class="site-head">
+        <div class="head-inner">
+            <a class="brand" href="./"> <span class="brand-icon" aria-hidden="true">&gt;_</span> LPIC-1 <span class="brand-sub">Exam Simulator</span></a>
+            <button type="button" class="quiet" id="theme" aria-label="Toggle color theme">Light mode</button>
+        </div>
+    </header>
+
+    <!-- JavaScript replaces this loading panel with the catalog, exam or results. -->
+    <main id="app" aria-live="off">
+        <section class="panel">
+            <p>Loading exams…</p>
+        </section>
+    </main>
+
+    <!-- Attribution and privacy information remain visible on every screen. -->
+    <footer>
+        <p>Independent LPIC-1 practice resource · v5.0 · Not affiliated with or endorsed by LPI.</p>
+        <p><a href="https://github.com/U5vFR315/PUB_LINUX">Repository</a> · Progress stays in your browser. Questions and solutions are public.</p>
+    </footer>
+
+    <!-- Fallback for browsers where scripts are disabled. -->
+    <noscript>
+        <p class="panel">JavaScript is required to run this simulator.</p>
+    </noscript>
+</body>
+</html>
