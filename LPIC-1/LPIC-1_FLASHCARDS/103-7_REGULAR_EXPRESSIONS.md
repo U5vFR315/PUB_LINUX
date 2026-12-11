@@ -87,7 +87,7 @@
 
 </details>
 
-### 103.7.09 — What do the anchors `^`, `$` and `^$` mean?
+### 103.7.08 — What do the anchors `^`, `$` and `^$` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -98,7 +98,7 @@
 
 </details>
 
-### 103.7.12 — How do you match 22 as a whole word instead of matching 2222 or 122?
+### 103.7.09 — How do you match 22 as a whole word instead of matching 2222 or 122?
 
 <details>
 <summary>Show answer</summary>
@@ -109,7 +109,7 @@
 
 </details>
 
-### 103.7.13 — What do regex quantifiers mean?
+### 103.7.10 — What do regex quantifiers mean?
 
 <details>
 <summary>Show answer</summary>
@@ -120,7 +120,7 @@
 
 </details>
 
-### 103.7.14 — How do shell globs differ from regular expressions?
+### 103.7.11 — How do shell globs differ from regular expressions?
 
 <details>
 <summary>Show answer</summary>
@@ -131,7 +131,7 @@
 
 </details>
 
-### 103.7.15 — Why does `<.*>` match several tags, and how do you match individual tags?
+### 103.7.12 — Why does `<.*>` match several tags, and how do you match individual tags?
 
 <details>
 <summary>Show answer</summary>
@@ -142,7 +142,7 @@
 
 </details>
 
-### 103.7.34 — Which manual page documents POSIX regular expression syntax?
+### 103.7.13 — Which manual page documents POSIX regular expression syntax?
 
 <details>
 <summary>Show answer</summary>
@@ -158,7 +158,7 @@
 
 ## Basic and extended regular expressions
 
-### 103.7.16 — Which metacharacters differ between GNU BRE and ERE?
+### 103.7.14 — Which metacharacters differ between GNU BRE and ERE?
 
 <details>
 <summary>Show answer</summary>
@@ -171,7 +171,7 @@
 
 </details>
 
-### 103.7.19 — What do grouping and alternation do in ERE?
+### 103.7.15 — What do grouping and alternation do in ERE?
 
 <details>
 <summary>Show answer</summary>
@@ -182,7 +182,7 @@
 
 </details>
 
-### 103.7.20 — What does the backreference `\1` mean inside a regex?
+### 103.7.16 — What does the backreference `\1` mean inside a regex?
 
 <details>
 <summary>Show answer</summary>
@@ -193,7 +193,7 @@
 
 </details>
 
-### 103.7.21 — What are the modern equivalents of egrep and fgrep?
+### 103.7.17 — What are the modern equivalents of egrep and fgrep?
 
 <details>
 <summary>Show answer</summary>
@@ -209,7 +209,7 @@
 
 ## Searching file content with grep
 
-### 103.7.10 — How do you count empty lines in config/sshd.conf?
+### 103.7.18 — How do you count empty lines in config/sshd.conf?
 
 <details>
 <summary>Show answer</summary>
@@ -220,7 +220,7 @@
 
 </details>
 
-### 103.7.11 — How do you display a configuration file without blank lines or comments?
+### 103.7.19 — How do you display a configuration file without blank lines or comments?
 
 <details>
 <summary>Show answer</summary>
@@ -231,7 +231,7 @@
 
 </details>
 
-### 103.7.17 — How do you search server.log for ERROR or WARN using ERE?
+### 103.7.20 — How do you search server.log for ERROR or WARN using ERE?
 
 <details>
 <summary>Show answer</summary>
@@ -242,7 +242,7 @@
 
 </details>
 
-### 103.7.22 — How do you search source.c for the literal string a[1]*b?
+### 103.7.21 — How do you search source.c for the literal string a[1]*b?
 
 <details>
 <summary>Show answer</summary>
@@ -253,7 +253,7 @@
 
 </details>
 
-### 103.7.23 — What do grep options -i, -v, -n and -c do?
+### 103.7.22 — What do grep options -i, -v, -n and -c do?
 
 <details>
 <summary>Show answer</summary>
@@ -262,7 +262,7 @@
 
 </details>
 
-### 103.7.24 — How do you count lines in server.log that do not contain INFO?
+### 103.7.23 — How do you count lines in server.log that do not contain INFO?
 
 <details>
 <summary>Show answer</summary>
@@ -273,7 +273,7 @@
 
 </details>
 
-### 103.7.25 — How do grep -r and -R differ?
+### 103.7.24 — How do grep -r and -R differ?
 
 <details>
 <summary>Show answer</summary>
@@ -284,7 +284,7 @@
 
 </details>
 
-### 103.7.26 — How do you extract IPv4-shaped strings from server.log, one match per line?
+### 103.7.25 — How do you extract IPv4-shaped strings from server.log, one match per line?
 
 <details>
 <summary>Show answer</summary>
@@ -295,7 +295,7 @@
 
 </details>
 
-### 103.7.38 — How do you show WARN matches with line numbers and one surrounding line on each side?
+### 103.7.26 — How do you show WARN matches with line numbers and one surrounding line on each side?
 
 <details>
 <summary>Show answer</summary>
@@ -306,7 +306,7 @@
 
 </details>
 
-### 103.7.43 — How do you list only filenames with or without a matching line?
+### 103.7.27 — How do you list only filenames with or without a matching line?
 
 <details>
 <summary>Show answer</summary>
@@ -317,7 +317,7 @@
 
 </details>
 
-### 103.7.44 — How do you test for a match silently, and what are grep exit codes?
+### 103.7.28 — How do you test for a match silently, and what are grep exit codes?
 
 <details>
 <summary>Show answer</summary>
@@ -328,7 +328,7 @@
 
 </details>
 
-### 103.7.45 — How do you supply multiple grep patterns or read patterns from a file?
+### 103.7.29 — How do you supply multiple grep patterns or read patterns from a file?
 
 <details>
 <summary>Show answer</summary>
@@ -344,7 +344,7 @@
 
 ## Editing text with sed
 
-### 103.7.29 — How do you print or remove matching lines with sed?
+### 103.7.30 — How do you print or remove matching lines with sed?
 
 <details>
 <summary>Show answer</summary>
@@ -388,7 +388,7 @@
 
 </details>
 
-### 103.7.39 — How do you replace an entire matching configuration line with sed?
+### 103.7.34 — How do you replace an entire matching configuration line with sed?
 
 <details>
 <summary>Show answer</summary>
@@ -399,7 +399,7 @@
 
 </details>
 
-### 103.7.41 — How do you run several sed commands from a file or the command line?
+### 103.7.35 — How do you run several sed commands from a file or the command line?
 
 <details>
 <summary>Show answer</summary>
@@ -408,7 +408,7 @@
 
 </details>
 
-### 103.7.42 — How do you substitute text in place and keep a backup?
+### 103.7.36 — How do you substitute text in place and keep a backup?
 
 <details>
 <summary>Show answer</summary>
@@ -419,7 +419,7 @@
 
 </details>
 
-### 103.7.46 — How do you reuse the whole matched text in a sed replacement or avoid escaping slashes?
+### 103.7.37 — How do you reuse the whole matched text in a sed replacement or avoid escaping slashes?
 
 <details>
 <summary>Show answer</summary>
@@ -430,7 +430,7 @@
 
 </details>
 
-### 103.7.47 — How do you select a range of lines with sed?
+### 103.7.38 — How do you select a range of lines with sed?
 
 <details>
 <summary>Show answer</summary>
@@ -446,7 +446,7 @@
 
 ## Filesystem and pager searches
 
-### 103.7.28 — How do you use find and grep to search only selected files?
+### 103.7.39 — How do you use find and grep to search only selected files?
 
 <details>
 <summary>Show answer</summary>
@@ -457,7 +457,7 @@
 
 </details>
 
-### 103.7.36 — How do you use find -regex to locate files named nginx.conf under /etc?
+### 103.7.40 — How do you use find -regex to locate files named nginx.conf under /etc?
 
 <details>
 <summary>Show answer</summary>
@@ -468,7 +468,7 @@
 
 </details>
 
-### 103.7.37 — How do you select ERE syntax for GNU find -regex?
+### 103.7.41 — How do you select ERE syntax for GNU find -regex?
 
 <details>
 <summary>Show answer</summary>
@@ -479,7 +479,7 @@
 
 </details>
 
-### 103.7.40 — How do you search for ERROR or WARN in less?
+### 103.7.42 — How do you search for ERROR or WARN in less?
 
 <details>
 <summary>Show answer</summary>

@@ -61,7 +61,7 @@
 
 </details>
 
-### 105.2.06 — Why does `hello.sh` fail while `./hello.sh` works?
+### 105.2.05 — Why does `hello.sh` fail while `./hello.sh` works?
 
 <details>
 <summary>Show answer</summary>
@@ -72,7 +72,7 @@
 
 </details>
 
-### 105.2.07 — Where should locally written scripts be installed?
+### 105.2.06 — Where should locally written scripts be installed?
 
 <details>
 <summary>Show answer</summary>
@@ -83,7 +83,7 @@
 
 </details>
 
-### 105.2.08 — How should a script executed by root through cron be protected?
+### 105.2.07 — How should a script executed by root through cron be protected?
 
 <details>
 <summary>Show answer</summary>
@@ -99,7 +99,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.09 — Does setting SUID on a shell script grant the file owner’s privileges on Linux?
+### 105.2.08 — Does setting SUID on a shell script grant the file owner’s privileges on Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -110,7 +110,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.38 — What does `exec command` do?
+### 105.2.09 — What does `exec command` do?
 
 <details>
 <summary>Show answer</summary>
@@ -121,7 +121,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.39 — How do you execute a file in the current shell so its assignments persist?
+### 105.2.10 — How do you execute a file in the current shell so its assignments persist?
 
 <details>
 <summary>Show answer</summary>
@@ -137,7 +137,7 @@ Use trusted command paths and protect sourced files as well.
 
 ## Arguments, substitution and input
 
-### 105.2.10 — What do `$0`, `$1`, `$#` and `"$@"` contain?
+### 105.2.11 — What do `$0`, `$1`, `$#` and `"$@"` contain?
 
 <details>
 <summary>Show answer</summary>
@@ -148,7 +148,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.11 — How do you reference the tenth positional argument?
+### 105.2.12 — How do you reference the tenth positional argument?
 
 <details>
 <summary>Show answer</summary>
@@ -157,7 +157,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.40 — What is the difference between `"$@"` and `"$*"`?
+### 105.2.13 — What is the difference between `"$@"` and `"$*"`?
 
 <details>
 <summary>Show answer</summary>
@@ -168,7 +168,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.41 — What does `shift` do to script arguments?
+### 105.2.14 — What does `shift` do to script arguments?
 
 <details>
 <summary>Show answer</summary>
@@ -179,7 +179,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.13 — How does command substitution work, and what are its two forms?
+### 105.2.15 — How does command substitution work, and what are its two forms?
 
 <details>
 <summary>Show answer</summary>
@@ -192,7 +192,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.15 — What does `read A B` do with input `Anna Maria Smith`?
+### 105.2.16 — What does `read A B` do with input `Anna Maria Smith`?
 
 <details>
 <summary>Show answer</summary>
@@ -203,7 +203,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.16 — How do you prompt for a name and store it in `NAME` in Bash?
+### 105.2.17 — How do you prompt for a name and store it in `NAME` in Bash?
 
 <details>
 <summary>Show answer</summary>
@@ -214,7 +214,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.17 — Where does Bash store input when `read` is called without a variable name?
+### 105.2.18 — Where does Bash store input when `read` is called without a variable name?
 
 <details>
 <summary>Show answer</summary>
@@ -225,7 +225,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.42 — How do you supply a default value when a variable is unset or empty?
+### 105.2.19 — How do you supply a default value when a variable is unset or empty?
 
 <details>
 <summary>Show answer</summary>
@@ -241,7 +241,7 @@ Use trusted command paths and protect sourced files as well.
 
 ## Exit status and conditional execution
 
-### 105.2.18 — How does a script set its exit status, and how does the caller read it?
+### 105.2.20 — How does a script set its exit status, and how does the caller read it?
 
 <details>
 <summary>Show answer</summary>
@@ -254,7 +254,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.36 — What do `command1 && command2` and `command1 || command2` mean?
+### 105.2.21 — What do `command1 && command2` and `command1 || command2` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -267,7 +267,7 @@ Use trusted command paths and protect sourced files as well.
 
 </details>
 
-### 105.2.37 — How can a backup script mail root on failure while preserving the original failure status?
+### 105.2.22 — How can a backup script mail root on failure while preserving the original failure status?
 
 <details>
 <summary>Show answer</summary>
@@ -288,7 +288,7 @@ fi
 
 </details>
 
-### 105.2.43 — How can a Bash script detect a failure in any command of a pipeline?
+### 105.2.23 — How can a Bash script detect a failure in any command of a pipeline?
 
 <details>
 <summary>Show answer</summary>
@@ -304,7 +304,7 @@ fi
 
 ## Tests and branching
 
-### 105.2.20 — What is the relationship between `test` and `[ ... ]`?
+### 105.2.24 — What is the relationship between `test` and `[ ... ]`?
 
 <details>
 <summary>Show answer</summary>
@@ -315,7 +315,7 @@ fi
 
 </details>
 
-### 105.2.21 — Which file test operators should you know?
+### 105.2.25 — Which file test operators should you know?
 
 <details>
 <summary>Show answer</summary>
@@ -326,7 +326,7 @@ fi
 
 </details>
 
-### 105.2.22 — How do you test whether `/var/backup` is a directory?
+### 105.2.26 — How do you test whether `/var/backup` is a directory?
 
 <details>
 <summary>Show answer</summary>
@@ -335,7 +335,7 @@ fi
 
 </details>
 
-### 105.2.23 — How do you test whether NAME is empty or nonempty?
+### 105.2.27 — How do you test whether NAME is empty or nonempty?
 
 <details>
 <summary>Show answer</summary>
@@ -346,7 +346,7 @@ fi
 
 </details>
 
-### 105.2.24 — Why do `[ "12" = "012" ]` and `[ 12 -eq 012 ]` differ?
+### 105.2.28 — Why do `[ "12" = "012" ]` and `[ 12 -eq 012 ]` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -357,7 +357,7 @@ fi
 
 </details>
 
-### 105.2.25 — How do you test whether COUNT is greater than 10?
+### 105.2.29 — How do you test whether COUNT is greater than 10?
 
 <details>
 <summary>Show answer</summary>
@@ -368,7 +368,7 @@ fi
 
 </details>
 
-### 105.2.26 — What is wrong with `[ 3 > 7 ]`?
+### 105.2.30 — What is wrong with `[ 3 > 7 ]`?
 
 <details>
 <summary>Show answer</summary>
@@ -379,7 +379,7 @@ fi
 
 </details>
 
-### 105.2.28 — What is the syntax of an if / elif / else block?
+### 105.2.31 — What is the syntax of an if / elif / else block?
 
 <details>
 <summary>Show answer</summary>
@@ -400,7 +400,7 @@ fi
 
 </details>
 
-### 105.2.29 — How does a `case` statement select a branch?
+### 105.2.32 — How does a `case` statement select a branch?
 
 <details>
 <summary>Show answer</summary>
@@ -419,7 +419,7 @@ esac
 
 </details>
 
-### 105.2.44 — How do you combine or negate tests portably?
+### 105.2.33 — How do you combine or negate tests portably?
 
 <details>
 <summary>Show answer</summary>
@@ -430,7 +430,7 @@ esac
 
 </details>
 
-### 105.2.45 — How does Bash `[[ ... ]]` differ from POSIX `[ ... ]`?
+### 105.2.34 — How does Bash `[[ ... ]]` differ from POSIX `[ ... ]`?
 
 <details>
 <summary>Show answer</summary>
@@ -446,7 +446,7 @@ esac
 
 ## Loops and arithmetic
 
-### 105.2.30 — How do you loop over each script argument without splitting spaces?
+### 105.2.35 — How do you loop over each script argument without splitting spaces?
 
 <details>
 <summary>Show answer</summary>
@@ -463,7 +463,7 @@ done
 
 </details>
 
-### 105.2.31 — What do `seq 4 6`, `seq 0 5 15` and `seq 3` output?
+### 105.2.36 — What do `seq 4 6`, `seq 0 5 15` and `seq 3` output?
 
 <details>
 <summary>Show answer</summary>
@@ -474,7 +474,7 @@ done
 
 </details>
 
-### 105.2.32 — How do you loop through the numbers 1 to 5 using seq?
+### 105.2.37 — How do you loop through the numbers 1 to 5 using seq?
 
 <details>
 <summary>Show answer</summary>
@@ -491,7 +491,7 @@ done
 
 </details>
 
-### 105.2.33 — What is the difference between `while` and `until`?
+### 105.2.38 — What is the difference between `while` and `until`?
 
 <details>
 <summary>Show answer</summary>
@@ -511,7 +511,7 @@ Both loops test before executing the body.
 
 </details>
 
-### 105.2.34 — How do you read a file line by line without losing whitespace or backslashes?
+### 105.2.39 — How do you read a file line by line without losing whitespace or backslashes?
 
 <details>
 <summary>Show answer</summary>
@@ -528,7 +528,7 @@ done < courses.txt
 
 </details>
 
-### 105.2.35 — How do you perform integer arithmetic in shell scripts?
+### 105.2.40 — How do you perform integer arithmetic in shell scripts?
 
 <details>
 <summary>Show answer</summary>
@@ -541,7 +541,7 @@ done < courses.txt
 
 </details>
 
-### 105.2.46 — How do `break` and `continue` affect a loop?
+### 105.2.41 — How do `break` and `continue` affect a loop?
 
 <details>
 <summary>Show answer</summary>
@@ -557,7 +557,7 @@ done < courses.txt
 
 ## Debugging scripts
 
-### 105.2.47 — How do you check a Bash script’s syntax or trace its execution?
+### 105.2.42 — How do you check a Bash script’s syntax or trace its execution?
 
 <details>
 <summary>Show answer</summary>

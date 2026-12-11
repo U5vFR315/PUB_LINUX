@@ -91,7 +91,7 @@
 
 </details>
 
-### 109.3.14 — What should you check after bringing an interface down and back up?
+### 109.3.08 — What should you check after bringing an interface down and back up?
 
 <details>
 <summary>Show answer</summary>
@@ -102,7 +102,7 @@
 
 </details>
 
-### 109.3.38 — How do you obtain short and detailed iproute2 help?
+### 109.3.09 — How do you obtain short and detailed iproute2 help?
 
 <details>
 <summary>Show answer</summary>
@@ -113,7 +113,7 @@
 
 </details>
 
-### 109.3.39 — How do you display addresses and packet/error counters for a specific interface?
+### 109.3.10 — How do you display addresses and packet/error counters for a specific interface?
 
 <details>
 <summary>Show answer</summary>
@@ -128,7 +128,7 @@
 
 ## Routing and next-hop diagnostics
 
-### 109.3.08 — How do you display the IPv4 routing table?
+### 109.3.11 — How do you display the IPv4 routing table?
 
 <details>
 <summary>Show answer</summary>
@@ -139,7 +139,7 @@
 
 </details>
 
-### 109.3.09 — Interpret `default via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.20 metric 100`.
+### 109.3.12 — Interpret `default via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.20 metric 100`.
 
 <details>
 <summary>Show answer</summary>
@@ -150,7 +150,7 @@
 
 </details>
 
-### 109.3.10 — How do you add and delete a default route with iproute2?
+### 109.3.13 — How do you add and delete a default route with iproute2?
 
 <details>
 <summary>Show answer</summary>
@@ -161,7 +161,7 @@
 
 </details>
 
-### 109.3.11 — Add a route to `10.20.30.0/24` through `192.168.1.30`.
+### 109.3.14 — Add a route to `10.20.30.0/24` through `192.168.1.30`.
 
 <details>
 <summary>Show answer</summary>
@@ -172,7 +172,7 @@
 
 </details>
 
-### 109.3.12 — How do you display the IPv6 routing table?
+### 109.3.15 — How do you display the IPv6 routing table?
 
 <details>
 <summary>Show answer</summary>
@@ -183,7 +183,7 @@
 
 </details>
 
-### 109.3.13 — Which route wins when two default routes have metrics 100 and 600?
+### 109.3.16 — Which route wins when two default routes have metrics 100 and 600?
 
 <details>
 <summary>Show answer</summary>
@@ -194,7 +194,7 @@
 
 </details>
 
-### 109.3.40 — How can you see the route the kernel would use for a particular destination?
+### 109.3.17 — How can you see the route the kernel would use for a particular destination?
 
 <details>
 <summary>Show answer</summary>
@@ -205,7 +205,7 @@
 
 </details>
 
-### 109.3.41 — How do you inspect the ARP or IPv6 neighbor cache?
+### 109.3.18 — How do you inspect the ARP or IPv6 neighbor cache?
 
 <details>
 <summary>Show answer</summary>
@@ -220,7 +220,7 @@
 
 ## Reachability and path diagnostics
 
-### 109.3.15 — Send exactly three ICMP echo requests to a host.
+### 109.3.19 — Send exactly three ICMP echo requests to a host.
 
 <details>
 <summary>Show answer</summary>
@@ -231,7 +231,7 @@
 
 </details>
 
-### 109.3.16 — What do `icmp_seq`, `ttl` and `time` mean in ping output?
+### 109.3.20 — What do `icmp_seq`, `ttl` and `time` mean in ping output?
 
 <details>
 <summary>Show answer</summary>
@@ -242,7 +242,7 @@
 
 </details>
 
-### 109.3.17 — Does no ping reply prove a host is offline?
+### 109.3.21 — Does no ping reply prove a host is offline?
 
 <details>
 <summary>Show answer</summary>
@@ -253,7 +253,7 @@
 
 </details>
 
-### 109.3.18 — How does traceroute discover intermediate routers?
+### 109.3.22 — How does traceroute discover intermediate routers?
 
 <details>
 <summary>Show answer</summary>
@@ -264,7 +264,7 @@
 
 </details>
 
-### 109.3.19 — What does `2 * * *` mean in traceroute output?
+### 109.3.23 — What does `2 * * *` mean in traceroute output?
 
 <details>
 <summary>Show answer</summary>
@@ -275,7 +275,7 @@
 
 </details>
 
-### 109.3.20 — How can traceroute use ICMP or TCP instead of default UDP probes?
+### 109.3.24 — How can traceroute use ICMP or TCP instead of default UDP probes?
 
 <details>
 <summary>Show answer</summary>
@@ -286,7 +286,7 @@
 
 </details>
 
-### 109.3.21 — What is tracepath useful for?
+### 109.3.25 — What is tracepath useful for?
 
 <details>
 <summary>Show answer</summary>
@@ -297,7 +297,7 @@
 
 </details>
 
-### 109.3.22 — What is MTU and how do you inspect or change it?
+### 109.3.26 — What is MTU and how do you inspect or change it?
 
 <details>
 <summary>Show answer</summary>
@@ -308,7 +308,7 @@
 
 </details>
 
-### 109.3.37 — Which commands test IPv6 reachability and path?
+### 109.3.27 — Which commands test IPv6 reachability and path?
 
 <details>
 <summary>Show answer</summary>
@@ -323,7 +323,7 @@
 
 ## Sockets and service connectivity
 
-### 109.3.23 — How can you create a temporary TCP listener using netcat in a lab?
+### 109.3.28 — How can you create a temporary TCP listener using netcat in a lab?
 
 <details>
 <summary>Show answer</summary>
@@ -334,7 +334,7 @@
 
 </details>
 
-### 109.3.24 — How do you test a TCP connection to a known service with netcat?
+### 109.3.29 — How do you test a TCP connection to a known service with netcat?
 
 <details>
 <summary>Show answer</summary>
@@ -345,7 +345,7 @@
 
 </details>
 
-### 109.3.25 — Which ss command shows listening TCP and UDP sockets numerically with process details?
+### 109.3.30 — Which ss command shows listening TCP and UDP sockets numerically with process details?
 
 <details>
 <summary>Show answer</summary>
@@ -356,7 +356,7 @@
 
 </details>
 
-### 109.3.26 — What do `-a`, `-l` and `-n` mean for ss and netstat?
+### 109.3.31 — What do `-a`, `-l` and `-n` mean for ss and netstat?
 
 <details>
 <summary>Show answer</summary>
@@ -367,7 +367,7 @@
 
 </details>
 
-### 109.3.27 — What is the difference between `0.0.0.0:22` and `127.0.0.1:25` in socket output?
+### 109.3.32 — What is the difference between `0.0.0.0:22` and `127.0.0.1:25` in socket output?
 
 <details>
 <summary>Show answer</summary>
@@ -378,7 +378,7 @@
 
 </details>
 
-### 109.3.28 — What do `LISTEN`, `ESTAB` and `UNCONN` mean in ss?
+### 109.3.33 — What do `LISTEN`, `ESTAB` and `UNCONN` mean in ss?
 
 <details>
 <summary>Show answer</summary>
@@ -389,7 +389,7 @@
 
 </details>
 
-### 109.3.36 — How do ss and netcat complement each other?
+### 109.3.34 — How do ss and netcat complement each other?
 
 <details>
 <summary>Show answer</summary>
@@ -400,7 +400,7 @@
 
 </details>
 
-### 109.3.42 — How do you list established TCP connections with ss?
+### 109.3.35 — How do you list established TCP connections with ss?
 
 <details>
 <summary>Show answer</summary>
@@ -415,7 +415,7 @@
 
 ## Legacy networking commands
 
-### 109.3.29 — Which command prints the current hostname?
+### 109.3.36 — Which command prints the current hostname?
 
 <details>
 <summary>Show answer</summary>
@@ -426,7 +426,7 @@
 
 </details>
 
-### 109.3.30 — Which legacy net-tools commands correspond to modern iproute2 tools?
+### 109.3.37 — Which legacy net-tools commands correspond to modern iproute2 tools?
 
 <details>
 <summary>Show answer</summary>
@@ -437,7 +437,7 @@
 
 </details>
 
-### 109.3.31 — How do you display all interfaces, including inactive ones, with ifconfig?
+### 109.3.38 — How do you display all interfaces, including inactive ones, with ifconfig?
 
 <details>
 <summary>Show answer</summary>
@@ -446,7 +446,7 @@
 
 </details>
 
-### 109.3.32 — How do you assign IPv4 address and mask using ifconfig?
+### 109.3.39 — How do you assign IPv4 address and mask using ifconfig?
 
 <details>
 <summary>Show answer</summary>
@@ -457,7 +457,7 @@
 
 </details>
 
-### 109.3.33 — How do you add the default route with the legacy route command?
+### 109.3.40 — How do you add the default route with the legacy route command?
 
 <details>
 <summary>Show answer</summary>
@@ -468,7 +468,7 @@
 
 </details>
 
-### 109.3.34 — What do U and G mean in legacy route output?
+### 109.3.41 — What do U and G mean in legacy route output?
 
 <details>
 <summary>Show answer</summary>
@@ -479,7 +479,7 @@
 
 </details>
 
-### 109.3.35 — How do you display routes with netstat?
+### 109.3.42 — How do you display routes with netstat?
 
 <details>
 <summary>Show answer</summary>

@@ -14,7 +14,7 @@
 
 ## Device activation and inspection
 
-### 101.1.03 — What are integrated peripherals, and where can they be enabled or disabled?
+### 101.1.01 — What are integrated peripherals, and where can they be enabled or disabled?
 
 <details>
 <summary>Show answer</summary>
@@ -27,7 +27,7 @@
 
 </details>
 
-### 101.1.04 — How does disabling hardware in firmware differ from blacklisting a kernel module?
+### 101.1.02 — How does disabling hardware in firmware differ from blacklisting a kernel module?
 
 <details>
 <summary>Show hint</summary>
@@ -47,7 +47,7 @@ Compare device detection with driver availability.
 
 </details>
 
-### 101.1.02 — What is the difference between `lspci`, `lsusb` and `lsmod`?
+### 101.1.03 — What is the difference between `lspci`, `lsusb` and `lsmod`?
 
 <details>
 <summary>Show answer</summary>
@@ -58,7 +58,7 @@ Compare device detection with driver availability.
 
 </details>
 
-### 101.1.11 — Which command shows PCI devices together with their kernel drivers?
+### 101.1.04 — Which command shows PCI devices together with their kernel drivers?
 
 <details>
 <summary>Show hint</summary>
@@ -78,7 +78,7 @@ The option refers to the kernel.
 
 </details>
 
-### 101.1.29 — How do you inspect PCI addresses, IDs, resources and topology?
+### 101.1.05 — How do you inspect PCI addresses, IDs, resources and topology?
 
 <details>
 <summary>Show answer</summary>
@@ -91,7 +91,7 @@ The option refers to the kernel.
 
 </details>
 
-### 101.1.30 — What does the PCI address `0000:00:03.0` identify?
+### 101.1.06 — What does the PCI address `0000:00:03.0` identify?
 
 <details>
 <summary>Show answer</summary>
@@ -104,7 +104,7 @@ The option refers to the kernel.
 
 </details>
 
-### 101.1.12 — Which command displays the USB device tree, drivers and connection speeds?
+### 101.1.07 — Which command displays the USB device tree, drivers and connection speeds?
 
 <details>
 <summary>Show hint</summary>
@@ -122,7 +122,7 @@ Think of a tree.
 
 </details>
 
-### 101.1.31 — How do you inspect a specific USB device?
+### 101.1.08 — How do you inspect a specific USB device?
 
 <details>
 <summary>Show answer</summary>
@@ -152,7 +152,7 @@ Think of a tree.
 
 </details>
 
-### 101.1.05 — Which file contains CPU information?
+### 101.1.10 — Which file contains CPU information?
 
 <details>
 <summary>Show answer</summary>
@@ -165,7 +165,7 @@ Think of a tree.
 
 </details>
 
-### 101.1.06 — Which file shows interrupt assignments and counters?
+### 101.1.11 — Which file shows interrupt assignments and counters?
 
 <details>
 <summary>Show hint</summary>
@@ -185,7 +185,7 @@ Think of the full name of IRQ.
 
 </details>
 
-### 101.1.07 — Which file lists allocated I/O port ranges?
+### 101.1.12 — Which file lists allocated I/O port ranges?
 
 <details>
 <summary>Show hint</summary>
@@ -205,7 +205,7 @@ Hardware addresses, not network port numbers.
 
 </details>
 
-### 101.1.08 — Which file lists allocated legacy DMA channels?
+### 101.1.13 — Which file lists allocated legacy DMA channels?
 
 <details>
 <summary>Show hint</summary>
@@ -225,7 +225,7 @@ Think of the initials of Direct Memory Access.
 
 </details>
 
-### 101.1.10 — Where is sysfs mounted, and what are its main directories?
+### 101.1.14 — Where is sysfs mounted, and what are its main directories?
 
 <details>
 <summary>Show answer</summary>
@@ -242,7 +242,7 @@ Think of the initials of Direct Memory Access.
 
 ## Kernel modules
 
-### 101.1.32 — What is a kernel module, and where are module files stored?
+### 101.1.15 — What is a kernel module, and where are module files stored?
 
 <details>
 <summary>Show answer</summary>
@@ -255,7 +255,7 @@ Think of the initials of Direct Memory Access.
 
 </details>
 
-### 101.1.13 — What does the `Used by` column in `lsmod` mean?
+### 101.1.16 — What does the `Used by` column in `lsmod` mean?
 
 <details>
 <summary>Show hint</summary>
@@ -275,7 +275,7 @@ Which modules need this module, rather than which modules it needs?
 
 </details>
 
-### 101.1.19 — Which command shows only the parameters of the `dummy` module?
+### 101.1.17 — Which command shows only the parameters of the `dummy` module?
 
 <details>
 <summary>Show answer</summary>
@@ -288,7 +288,7 @@ Which modules need this module, rather than which modules it needs?
 
 </details>
 
-### 101.1.14 — What is the difference between `modprobe 8021q` and `modprobe -r 8021q`?
+### 101.1.18 — What is the difference between `modprobe 8021q` and `modprobe -r 8021q`?
 
 <details>
 <summary>Show hint</summary>
@@ -308,7 +308,7 @@ The removal option is a single lowercase letter.
 
 </details>
 
-### 101.1.33 — How do `insmod`, `rmmod` and `modprobe` differ?
+### 101.1.19 — How do `insmod`, `rmmod` and `modprobe` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -321,7 +321,7 @@ The removal option is a single lowercase letter.
 
 </details>
 
-### 101.1.34 — Which command rebuilds the kernel module dependency database?
+### 101.1.20 — Which command rebuilds the kernel module dependency database?
 
 <details>
 <summary>Show hint</summary>
@@ -341,7 +341,7 @@ The command name combines dependency and module.
 
 </details>
 
-### 101.1.15 — How do you unload the `usb_storage` module immediately?
+### 101.1.21 — How do you unload the `usb_storage` module immediately?
 
 <details>
 <summary>Show answer</summary>
@@ -354,7 +354,7 @@ The command name combines dependency and module.
 
 </details>
 
-### 101.1.16 — Where do persistent `modprobe` configuration files belong?
+### 101.1.22 — Where do persistent `modprobe` configuration files belong?
 
 <details>
 <summary>Show answer</summary>
@@ -367,7 +367,7 @@ The command name combines dependency and module.
 
 </details>
 
-### 101.1.17 — Which line suppresses automatic loading through aliases of `usb_storage`?
+### 101.1.23 — Which line suppresses automatic loading through aliases of `usb_storage`?
 
 <details>
 <summary>Show hint</summary>
@@ -387,7 +387,7 @@ A configuration directive rather than a shell command.
 
 </details>
 
-### 101.1.18 — How do you persistently set the `snd_hda_intel` parameter `power_save` to `1`?
+### 101.1.24 — How do you persistently set the `snd_hda_intel` parameter `power_save` to `1`?
 
 <details>
 <summary>Show hint</summary>
@@ -407,7 +407,7 @@ Use the module configuration directive for parameters.
 
 </details>
 
-### 101.1.35 — How do you load a module with a parameter for the current load?
+### 101.1.25 — How do you load a module with a parameter for the current load?
 
 <details>
 <summary>Show answer</summary>
@@ -420,7 +420,7 @@ Use the module configuration directive for parameters.
 
 </details>
 
-### 101.1.36 — Where can an administrator configure modules to load at boot?
+### 101.1.26 — Where can an administrator configure modules to load at boot?
 
 <details>
 <summary>Show answer</summary>
@@ -437,7 +437,7 @@ Use the module configuration directive for parameters.
 
 ## Device files and storage
 
-### 101.1.23 — What do `b` and `c` mean at the start of `ls -l` output for device nodes?
+### 101.1.27 — What do `b` and `c` mean at the start of `ls -l` output for device nodes?
 
 <details>
 <summary>Show answer</summary>
@@ -450,7 +450,7 @@ Use the module configuration directive for parameters.
 
 </details>
 
-### 101.1.37 — What are major and minor device numbers?
+### 101.1.28 — What are major and minor device numbers?
 
 <details>
 <summary>Show hint</summary>
@@ -470,7 +470,7 @@ Two numbers replace the size field.
 
 </details>
 
-### 101.1.20 — How are common mass storage devices named in Linux?
+### 101.1.29 — How are common mass storage devices named in Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -483,7 +483,7 @@ Two numbers replace the size field.
 
 </details>
 
-### 101.1.21 — What is the first partition of the first NVMe namespace?
+### 101.1.30 — What is the first partition of the first NVMe namespace?
 
 <details>
 <summary>Show hint</summary>
@@ -503,7 +503,7 @@ The disk name already ends in a digit.
 
 </details>
 
-### 101.1.22 — What do the legacy device names `/dev/hda`, `/dev/hdc` and `/dev/fd0` mean?
+### 101.1.31 — What do the legacy device names `/dev/hda`, `/dev/hdc` and `/dev/fd0` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -514,7 +514,7 @@ The disk name already ends in a digit.
 
 </details>
 
-### 101.1.38 — Which commands identify block devices, filesystem types, labels and UUIDs?
+### 101.1.32 — Which commands identify block devices, filesystem types, labels and UUIDs?
 
 <details>
 <summary>Show answer</summary>
@@ -527,7 +527,7 @@ The disk name already ends in a digit.
 
 </details>
 
-### 101.1.39 — Why are `/dev/disk/by-uuid/` and `/dev/disk/by-id/` useful?
+### 101.1.33 — Why are `/dev/disk/by-uuid/` and `/dev/disk/by-id/` useful?
 
 <details>
 <summary>Show answer</summary>
@@ -540,7 +540,7 @@ The disk name already ends in a digit.
 
 </details>
 
-### 101.1.40 — What is the difference between `/dev/null` and `/dev/zero`?
+### 101.1.34 — What is the difference between `/dev/null` and `/dev/zero`?
 
 <details>
 <summary>Show answer</summary>
@@ -557,7 +557,7 @@ The disk name already ends in a digit.
 
 ## udev, USB and D-Bus
 
-### 101.1.24 — What does udev do?
+### 101.1.35 — What does udev do?
 
 <details>
 <summary>Show answer</summary>
@@ -570,7 +570,7 @@ The disk name already ends in a digit.
 
 </details>
 
-### 101.1.01 — What happens when a USB storage device is plugged in?
+### 101.1.36 — What happens when a USB storage device is plugged in?
 
 <details>
 <summary>Show hint</summary>
@@ -590,7 +590,7 @@ Follow the path from the physical bus to user-space applications.
 
 </details>
 
-### 101.1.26 — What is the difference between hotplug and coldplug?
+### 101.1.37 — What is the difference between hotplug and coldplug?
 
 <details>
 <summary>Show answer</summary>
@@ -603,7 +603,7 @@ Follow the path from the physical bus to user-space applications.
 
 </details>
 
-### 101.1.25 — Where do custom udev rules belong?
+### 101.1.38 — Where do custom udev rules belong?
 
 <details>
 <summary>Show hint</summary>
@@ -623,7 +623,7 @@ Administrator rules belong under `/etc`.
 
 </details>
 
-### 101.1.41 — Which commands monitor device events and inspect udev attributes?
+### 101.1.39 — Which commands monitor device events and inspect udev attributes?
 
 <details>
 <summary>Show answer</summary>
@@ -636,7 +636,7 @@ Administrator rules belong under `/etc`.
 
 </details>
 
-### 101.1.42 — How do you reload udev rules and reprocess device events?
+### 101.1.40 — How do you reload udev rules and reprocess device events?
 
 <details>
 <summary>Show hint</summary>
@@ -654,7 +654,7 @@ First reload the configuration, then replay events.
 
 </details>
 
-### 101.1.27 — What is D-Bus, and how do its two common buses differ?
+### 101.1.41 — What is D-Bus, and how do its two common buses differ?
 
 <details>
 <summary>Show hint</summary>
@@ -674,7 +674,7 @@ Think of communication between processes.
 
 </details>
 
-### 101.1.28 — How can automatic USB storage driver loading be discouraged without disabling USB keyboards and mice?
+### 101.1.42 — How can automatic USB storage driver loading be discouraged without disabling USB keyboards and mice?
 
 <details>
 <summary>Show answer</summary>
@@ -687,7 +687,7 @@ Think of communication between processes.
 
 </details>
 
-### 101.1.44 — How do you safely remove a USB storage device?
+### 101.1.43 — How do you safely remove a USB storage device?
 
 <details>
 <summary>Show answer</summary>
@@ -700,7 +700,7 @@ Think of communication between processes.
 
 </details>
 
-### 101.1.43 — A device appears in `lspci`, but does not work. What should you check next?
+### 101.1.44 — A device appears in `lspci`, but does not work. What should you check next?
 
 <details>
 <summary>Show hint</summary>

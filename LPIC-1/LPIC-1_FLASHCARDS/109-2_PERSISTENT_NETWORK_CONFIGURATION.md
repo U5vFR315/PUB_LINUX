@@ -58,7 +58,7 @@
 
 </details>
 
-### 109.2.37 — Why does an address configured with `ip address add` disappear after reboot?
+### 109.2.05 — Why does an address configured with `ip address add` disappear after reboot?
 
 <details>
 <summary>Show answer</summary>
@@ -69,7 +69,7 @@
 
 </details>
 
-### 109.2.39 — Which three network managers commonly provide persistent configuration?
+### 109.2.06 — Which three network managers commonly provide persistent configuration?
 
 <details>
 <summary>Show answer</summary>
@@ -80,7 +80,7 @@
 
 </details>
 
-### 109.2.40 — How can you identify which network manager controls an interface?
+### 109.2.07 — How can you identify which network manager controls an interface?
 
 <details>
 <summary>Show answer</summary>
@@ -91,7 +91,7 @@
 
 </details>
 
-### 109.2.41 — On a Debian desktop with only loopback in `/etc/network/interfaces`, where should you configure Ethernet?
+### 109.2.08 — On a Debian desktop with only loopback in `/etc/network/interfaces`, where should you configure Ethernet?
 
 <details>
 <summary>Show answer</summary>
@@ -106,7 +106,7 @@
 
 ## Traditional interface configuration
 
-### 109.2.05 — Where does Debian ifupdown store interface configuration?
+### 109.2.09 — Where does Debian ifupdown store interface configuration?
 
 <details>
 <summary>Show answer</summary>
@@ -117,7 +117,7 @@
 
 </details>
 
-### 109.2.06 — How do you mark `enp0s3` for startup with ifupdown?
+### 109.2.10 — How do you mark `enp0s3` for startup with ifupdown?
 
 <details>
 <summary>Show answer</summary>
@@ -128,7 +128,7 @@
 
 </details>
 
-### 109.2.07 — Which ifupdown stanza enables IPv4 DHCP?
+### 109.2.11 — Which ifupdown stanza enables IPv4 DHCP?
 
 <details>
 <summary>Show answer</summary>
@@ -139,7 +139,7 @@
 
 </details>
 
-### 109.2.08 — How do you configure a static IPv4 address with ifupdown?
+### 109.2.12 — How do you configure a static IPv4 address with ifupdown?
 
 <details>
 <summary>Show answer</summary>
@@ -157,7 +157,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.09 — What do `ifup` and `ifdown` do?
+### 109.2.13 — What do `ifup` and `ifdown` do?
 
 <details>
 <summary>Show answer</summary>
@@ -168,7 +168,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.10 — Where are Red Hat network profiles stored?
+### 109.2.14 — Where are Red Hat network profiles stored?
 
 <details>
 <summary>Show answer</summary>
@@ -183,7 +183,7 @@ iface enp0s3 inet static
 
 ## Hostname and name resolution
 
-### 109.2.11 — Which file contains the static hostname?
+### 109.2.15 — Which file contains the static hostname?
 
 <details>
 <summary>Show answer</summary>
@@ -192,7 +192,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.12 — Set the hostname to `server1` immediately and persistently.
+### 109.2.16 — Set the hostname to `server1` immediately and persistently.
 
 <details>
 <summary>Show answer</summary>
@@ -203,7 +203,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.13 — What hostname types does hostnamectl distinguish?
+### 109.2.17 — What hostname types does hostnamectl distinguish?
 
 <details>
 <summary>Show answer</summary>
@@ -214,7 +214,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.14 — Set only the pretty hostname to `Anna's Laptop`.
+### 109.2.18 — Set only the pretty hostname to `Anna's Laptop`.
 
 <details>
 <summary>Show answer</summary>
@@ -225,7 +225,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.15 — How do you inspect hostname and basic system identity information?
+### 109.2.19 — How do you inspect hostname and basic system identity information?
 
 <details>
 <summary>Show answer</summary>
@@ -236,7 +236,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.16 — How does `hostname NAME` differ from `hostnamectl set-hostname NAME`?
+### 109.2.20 — How does `hostname NAME` differ from `hostnamectl set-hostname NAME`?
 
 <details>
 <summary>Show answer</summary>
@@ -247,7 +247,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.17 — Where can you define a static name-to-address mapping without DNS?
+### 109.2.21 — Where can you define a static name-to-address mapping without DNS?
 
 <details>
 <summary>Show answer</summary>
@@ -258,7 +258,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.18 — What is the format of an `/etc/hosts` entry?
+### 109.2.22 — What is the format of an `/etc/hosts` entry?
 
 <details>
 <summary>Show answer</summary>
@@ -269,7 +269,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.19 — Which file controls hostname lookup source order?
+### 109.2.23 — Which file controls hostname lookup source order?
 
 <details>
 <summary>Show answer</summary>
@@ -280,7 +280,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.20 — Where does a traditional resolver obtain its DNS server addresses?
+### 109.2.24 — Where does a traditional resolver obtain its DNS server addresses?
 
 <details>
 <summary>Show answer</summary>
@@ -291,7 +291,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.21 — What does `search example.test` in `/etc/resolv.conf` do?
+### 109.2.25 — What does `search example.test` in `/etc/resolv.conf` do?
 
 <details>
 <summary>Show answer</summary>
@@ -306,7 +306,7 @@ iface enp0s3 inet static
 
 ## NetworkManager profiles and Wi-Fi
 
-### 109.2.22 — What does NetworkManager manage?
+### 109.2.26 — What does NetworkManager manage?
 
 <details>
 <summary>Show answer</summary>
@@ -317,7 +317,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.23 — Which command opens the NetworkManager text user interface?
+### 109.2.27 — Which command opens the NetworkManager text user interface?
 
 <details>
 <summary>Show answer</summary>
@@ -328,7 +328,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.24 — What is the basic nmcli command structure?
+### 109.2.28 — What is the basic nmcli command structure?
 
 <details>
 <summary>Show answer</summary>
@@ -339,7 +339,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.25 — What does `portal` mean in NetworkManager's connectivity status?
+### 109.2.29 — What does `portal` mean in NetworkManager's connectivity status?
 
 <details>
 <summary>Show answer</summary>
@@ -350,7 +350,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.26 — How do device status and connection profiles differ?
+### 109.2.30 — How do device status and connection profiles differ?
 
 <details>
 <summary>Show answer</summary>
@@ -361,7 +361,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.27 — How do you discover available Wi-Fi networks?
+### 109.2.31 — How do you discover available Wi-Fi networks?
 
 <details>
 <summary>Show answer</summary>
@@ -372,7 +372,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.28 — How do you connect to a protected Wi-Fi network named `Office` using nmcli?
+### 109.2.32 — How do you connect to a protected Wi-Fi network named `Office` using nmcli?
 
 <details>
 <summary>Show answer</summary>
@@ -383,7 +383,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.29 — How do you disable and re-enable Wi-Fi radio using nmcli?
+### 109.2.33 — How do you disable and re-enable Wi-Fi radio using nmcli?
 
 <details>
 <summary>Show answer</summary>
@@ -392,7 +392,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.30 — How do you activate and deactivate an existing profile?
+### 109.2.34 — How do you activate and deactivate an existing profile?
 
 <details>
 <summary>Show answer</summary>
@@ -403,7 +403,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.31 — Does a NetworkManager profile UUID change when reactivated?
+### 109.2.35 — Does a NetworkManager profile UUID change when reactivated?
 
 <details>
 <summary>Show answer</summary>
@@ -414,7 +414,7 @@ iface enp0s3 inet static
 
 </details>
 
-### 109.2.32 — How do you change an existing Ethernet profile to a static IPv4 configuration?
+### 109.2.36 — How do you change an existing Ethernet profile to a static IPv4 configuration?
 
 <details>
 <summary>Show answer</summary>
@@ -432,7 +432,7 @@ nmcli connection up "Wired connection 1"
 
 </details>
 
-### 109.2.33 — How do you delete the saved profile `Hotel-Guest`?
+### 109.2.37 — How do you delete the saved profile `Hotel-Guest`?
 
 <details>
 <summary>Show answer</summary>
@@ -443,7 +443,7 @@ nmcli connection up "Wired connection 1"
 
 </details>
 
-### 109.2.42 — How do you create a new DHCP Ethernet profile?
+### 109.2.38 — How do you create a new DHCP Ethernet profile?
 
 <details>
 <summary>Show answer</summary>
@@ -454,7 +454,7 @@ nmcli connection up "Wired connection 1"
 
 </details>
 
-### 109.2.43 — How do you return an existing static IPv4 profile to DHCP?
+### 109.2.39 — How do you return an existing static IPv4 profile to DHCP?
 
 <details>
 <summary>Show answer</summary>
@@ -465,7 +465,7 @@ nmcli connection up "Wired connection 1"
 
 </details>
 
-### 109.2.44 — How do you override DHCP-provided IPv4 DNS servers persistently?
+### 109.2.40 — How do you override DHCP-provided IPv4 DNS servers persistently?
 
 <details>
 <summary>Show answer</summary>
@@ -476,7 +476,7 @@ nmcli connection up "Wired connection 1"
 
 </details>
 
-### 109.2.45 — How do you inspect one NetworkManager profile and control autoconnect?
+### 109.2.41 — How do you inspect one NetworkManager profile and control autoconnect?
 
 <details>
 <summary>Show answer</summary>
@@ -491,7 +491,7 @@ nmcli connection up "Wired connection 1"
 
 ## Systemd network configuration
 
-### 109.2.34 — What is systemd-networkd?
+### 109.2.42 — What is systemd-networkd?
 
 <details>
 <summary>Show answer</summary>
@@ -502,7 +502,7 @@ nmcli connection up "Wired connection 1"
 
 </details>
 
-### 109.2.35 — Where are administrator-defined systemd-networkd files placed?
+### 109.2.43 — Where are administrator-defined systemd-networkd files placed?
 
 <details>
 <summary>Show answer</summary>
@@ -513,7 +513,7 @@ nmcli connection up "Wired connection 1"
 
 </details>
 
-### 109.2.36 — Write a systemd-networkd configuration enabling DHCP on `enp0s3`.
+### 109.2.44 — Write a systemd-networkd configuration enabling DHCP on `enp0s3`.
 
 <details>
 <summary>Show answer</summary>
@@ -532,7 +532,7 @@ DHCP=yes
 
 </details>
 
-### 109.2.46 — How do you apply and inspect changed systemd-networkd configuration?
+### 109.2.45 — How do you apply and inspect changed systemd-networkd configuration?
 
 <details>
 <summary>Show answer</summary>

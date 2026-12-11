@@ -83,7 +83,7 @@
 
 </details>
 
-### 103.4.16 — Why is `ls missing.txt 2 > errors.txt` not a stderr redirection?
+### 103.4.07 — Why is `ls missing.txt 2 > errors.txt` not a stderr redirection?
 
 <details>
 <summary>Show answer</summary>
@@ -94,7 +94,7 @@
 
 </details>
 
-### 103.4.17 — Why does `wc -l < fruit.txt` omit the filename?
+### 103.4.08 — Why does `wc -l < fruit.txt` omit the filename?
 
 <details>
 <summary>Show answer</summary>
@@ -105,7 +105,7 @@
 
 </details>
 
-### 103.4.18 — How do you convert the ASCII lowercase letters in `fruit.txt` to uppercase using `tr` without a pipe?
+### 103.4.09 — How do you convert the ASCII lowercase letters in `fruit.txt` to uppercase using `tr` without a pipe?
 
 <details>
 <summary>Show answer</summary>
@@ -116,7 +116,7 @@
 
 </details>
 
-### 103.4.40 — How do you append only stderr from `./backup.sh` to `errors.log`?
+### 103.4.10 — How do you append only stderr from `./backup.sh` to `errors.log`?
 
 <details>
 <summary>Show answer</summary>
@@ -127,7 +127,7 @@
 
 </details>
 
-### 103.4.42 — How do you save stdout and stderr to different files?
+### 103.4.11 — How do you save stdout and stderr to different files?
 
 <details>
 <summary>Show answer</summary>
@@ -143,7 +143,7 @@
 
 ## Descriptor duplication and overwrite protection
 
-### 103.4.08 — What exactly does `2>&1` do?
+### 103.4.12 — What exactly does `2>&1` do?
 
 <details>
 <summary>Show answer</summary>
@@ -154,7 +154,7 @@
 
 </details>
 
-### 103.4.09 — Why do `cmd > result.log 2>&1` and `cmd 2>&1 > result.log` behave differently?
+### 103.4.13 — Why do `cmd > result.log 2>&1` and `cmd 2>&1 > result.log` behave differently?
 
 <details>
 <summary>Show answer</summary>
@@ -167,7 +167,7 @@
 
 </details>
 
-### 103.4.10 — How do you redirect both output streams of `./backup.sh` to `backup.log` using POSIX shell syntax?
+### 103.4.14 — How do you redirect both output streams of `./backup.sh` to `backup.log` using POSIX shell syntax?
 
 <details>
 <summary>Show answer</summary>
@@ -178,7 +178,7 @@
 
 </details>
 
-### 103.4.11 — What is the Bash shorthand for redirecting stdout and stderr to one file?
+### 103.4.15 — What is the Bash shorthand for redirecting stdout and stderr to one file?
 
 <details>
 <summary>Show answer</summary>
@@ -189,7 +189,7 @@
 
 </details>
 
-### 103.4.12 — How do you append both stdout and stderr to `backup.log`?
+### 103.4.16 — How do you append both stdout and stderr to `backup.log`?
 
 <details>
 <summary>Show answer</summary>
@@ -200,7 +200,7 @@
 
 </details>
 
-### 103.4.13 — How do you suppress both stdout and stderr using POSIX shell syntax?
+### 103.4.17 — How do you suppress both stdout and stderr using POSIX shell syntax?
 
 <details>
 <summary>Show answer</summary>
@@ -213,7 +213,7 @@
 
 </details>
 
-### 103.4.14 — How do you print `File missing` to stderr from a shell script?
+### 103.4.18 — How do you print `File missing` to stderr from a shell script?
 
 <details>
 <summary>Show answer</summary>
@@ -224,7 +224,7 @@
 
 </details>
 
-### 103.4.36 — How do you enable and disable noclobber in Bash?
+### 103.4.19 — How do you enable and disable noclobber in Bash?
 
 <details>
 <summary>Show answer</summary>
@@ -237,7 +237,7 @@
 
 </details>
 
-### 103.4.43 — How do you intentionally overwrite a file while noclobber is enabled?
+### 103.4.20 — How do you intentionally overwrite a file while noclobber is enabled?
 
 <details>
 <summary>Show answer</summary>
@@ -253,7 +253,7 @@
 
 ## Here-documents and here-strings
 
-### 103.4.19 — How do you use a here-document to write several lines into `greeting.txt`?
+### 103.4.21 — How do you use a here-document to write several lines into `greeting.txt`?
 
 <details>
 <summary>Show answer</summary>
@@ -271,7 +271,7 @@ EOF
 
 </details>
 
-### 103.4.20 — How do you count words in the variable `sentence` without a pipe or temporary file?
+### 103.4.22 — How do you count words in the variable `sentence` without a pipe or temporary file?
 
 <details>
 <summary>Show answer</summary>
@@ -282,7 +282,7 @@ EOF
 
 </details>
 
-### 103.4.44 — How do you prevent variable and command expansion in a here-document?
+### 103.4.23 — How do you prevent variable and command expansion in a here-document?
 
 <details>
 <summary>Show answer</summary>
@@ -305,7 +305,7 @@ EOF
 
 ## Pipelines and tee
 
-### 103.4.21 — What does a pipe connect?
+### 103.4.24 — What does a pipe connect?
 
 <details>
 <summary>Show answer</summary>
@@ -316,7 +316,7 @@ EOF
 
 </details>
 
-### 103.4.22 — How do you view both stdout and stderr from `./build.sh` in `less`?
+### 103.4.25 — How do you view both stdout and stderr from `./build.sh` in `less`?
 
 <details>
 <summary>Show answer</summary>
@@ -327,7 +327,7 @@ EOF
 
 </details>
 
-### 103.4.23 — Why does `echo hello | file.txt` usually fail?
+### 103.4.26 — Why does `echo hello | file.txt` usually fail?
 
 <details>
 <summary>Show answer</summary>
@@ -338,7 +338,7 @@ EOF
 
 </details>
 
-### 103.4.24 — What does `tee` do?
+### 103.4.27 — What does `tee` do?
 
 <details>
 <summary>Show answer</summary>
@@ -349,7 +349,7 @@ EOF
 
 </details>
 
-### 103.4.25 — How do you display the output of `ls -l` and also save it to `list.txt`?
+### 103.4.28 — How do you display the output of `ls -l` and also save it to `list.txt`?
 
 <details>
 <summary>Show answer</summary>
@@ -360,7 +360,7 @@ EOF
 
 </details>
 
-### 103.4.26 — How do you display the current date and append it to `activity.log`?
+### 103.4.29 — How do you display the current date and append it to `activity.log`?
 
 <details>
 <summary>Show answer</summary>
@@ -371,7 +371,7 @@ EOF
 
 </details>
 
-### 103.4.34 — In `ls 2>&1 | wc -l`, why does stderr enter the pipe?
+### 103.4.30 — In `ls 2>&1 | wc -l`, why does stderr enter the pipe?
 
 <details>
 <summary>Show answer</summary>
@@ -382,7 +382,7 @@ EOF
 
 </details>
 
-### 103.4.45 — What is the exit status of a Bash pipeline, and how can earlier failures be detected?
+### 103.4.31 — What is the exit status of a Bash pipeline, and how can earlier failures be detected?
 
 <details>
 <summary>Show answer</summary>
@@ -398,7 +398,7 @@ EOF
 
 ## Command substitution
 
-### 103.4.27 — What is command substitution, and which two syntaxes are supported?
+### 103.4.32 — What is command substitution, and which two syntaxes are supported?
 
 <details>
 <summary>Show answer</summary>
@@ -411,7 +411,7 @@ EOF
 
 </details>
 
-### 103.4.28 — How do you store the current date in YYYY-MM-DD format in `today`?
+### 103.4.33 — How do you store the current date in YYYY-MM-DD format in `today`?
 
 <details>
 <summary>Show answer</summary>
@@ -422,7 +422,7 @@ EOF
 
 </details>
 
-### 103.4.35 — How do command substitution and `xargs` differ?
+### 103.4.34 — How do command substitution and `xargs` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -438,7 +438,7 @@ EOF
 
 ## Building arguments with xargs
 
-### 103.4.29 — Why use `xargs` instead of a plain pipe?
+### 103.4.35 — Why use `xargs` instead of a plain pipe?
 
 <details>
 <summary>Show answer</summary>
@@ -449,7 +449,7 @@ EOF
 
 </details>
 
-### 103.4.30 — What do `xargs -n 2` and `xargs -I {}` do?
+### 103.4.36 — What do `xargs -n 2` and `xargs -I {}` do?
 
 <details>
 <summary>Show answer</summary>
@@ -460,7 +460,7 @@ EOF
 
 </details>
 
-### 103.4.31 — How do you remove files listed in `files.txt` using `xargs` and input redirection?
+### 103.4.37 — How do you remove files listed in `files.txt` using `xargs` and input redirection?
 
 <details>
 <summary>Show answer</summary>
@@ -471,7 +471,7 @@ EOF
 
 </details>
 
-### 103.4.32 — Why can `find . -name "*.log" | xargs ls -l` fail for filenames containing spaces?
+### 103.4.38 — Why can `find . -name "*.log" | xargs ls -l` fail for filenames containing spaces?
 
 <details>
 <summary>Show answer</summary>
@@ -482,7 +482,7 @@ EOF
 
 </details>
 
-### 103.4.33 — How do you delete regular `.log` files under the current directory using `find` and `xargs`, safely handling filename spaces?
+### 103.4.39 — How do you delete regular `.log` files under the current directory using `find` and `xargs`, safely handling filename spaces?
 
 <details>
 <summary>Show answer</summary>
@@ -495,7 +495,7 @@ Then: `find . -type f -name "*.log" -print0 | xargs -0 -r rm --`
 
 </details>
 
-### 103.4.46 — How do you prevent GNU `xargs` from running a command when its input is empty?
+### 103.4.40 — How do you prevent GNU `xargs` from running a command when its input is empty?
 
 <details>
 <summary>Show answer</summary>
@@ -506,7 +506,7 @@ Then: `find . -type f -name "*.log" -print0 | xargs -0 -r rm --`
 
 </details>
 
-### 103.4.47 — How do you tell GNU `xargs` to use newlines instead of whitespace as delimiters?
+### 103.4.41 — How do you tell GNU `xargs` to use newlines instead of whitespace as delimiters?
 
 <details>
 <summary>Show answer</summary>

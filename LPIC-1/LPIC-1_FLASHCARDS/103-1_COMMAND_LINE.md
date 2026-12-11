@@ -162,7 +162,7 @@ OS identification file.
 
 </details>
 
-### 103.1.44 — What happens when Bash processes a command line?
+### 103.1.09 — What happens when Bash processes a command line?
 
 <details>
 <summary>Show hint</summary>
@@ -180,7 +180,7 @@ Parsing comes before execution.
 
 </details>
 
-### 103.1.45 — What distinguishes a shell builtin from an external command?
+### 103.1.10 — What distinguishes a shell builtin from an external command?
 
 <details>
 <summary>Show hint</summary>
@@ -198,7 +198,7 @@ Current shell versus separate execution environment.
 
 </details>
 
-### 103.1.54 — How do you start Bash or run one command in a new Bash process?
+### 103.1.11 — How do you start Bash or run one command in a new Bash process?
 
 <details>
 <summary>Show hint</summary>
@@ -223,7 +223,7 @@ A command string option.
 
 ## Variables and shell environment
 
-### 103.1.09 — How do shell variables differ from environment variables?
+### 103.1.12 — How do shell variables differ from environment variables?
 
 <details>
 <summary>Show hint</summary>
@@ -241,7 +241,7 @@ Inheritance.
 
 </details>
 
-### 103.1.10 — What is the correct syntax for assigning and reading a variable?
+### 103.1.13 — What is the correct syntax for assigning and reading a variable?
 
 <details>
 <summary>Show hint</summary>
@@ -259,7 +259,7 @@ No spaces around the assignment operator.
 
 </details>
 
-### 103.1.11 — How do you export a variable or list exported variables?
+### 103.1.14 — How do you export a variable or list exported variables?
 
 <details>
 <summary>Show hint</summary>
@@ -277,7 +277,7 @@ Make it available to child processes.
 
 </details>
 
-### 103.1.13 — How do you run a command with a temporary environment variable?
+### 103.1.15 — How do you run a command with a temporary environment variable?
 
 <details>
 <summary>Show hint</summary>
@@ -295,7 +295,7 @@ Assignment before the command.
 
 </details>
 
-### 103.1.14 — What does `env -i` do?
+### 103.1.16 — What does `env -i` do?
 
 <details>
 <summary>Show hint</summary>
@@ -315,7 +315,7 @@ Ignore the inherited environment.
 
 </details>
 
-### 103.1.15 — What is the difference between `set`, `env` and `export -p`?
+### 103.1.17 — What is the difference between `set`, `env` and `export -p`?
 
 <details>
 <summary>Show hint</summary>
@@ -333,7 +333,7 @@ All shell variables versus exported variables.
 
 </details>
 
-### 103.1.17 — How do you remove a shell variable?
+### 103.1.18 — How do you remove a shell variable?
 
 <details>
 <summary>Show hint</summary>
@@ -351,7 +351,7 @@ Pass its name, not its value.
 
 </details>
 
-### 103.1.18 — How do you remove a shell function named greet?
+### 103.1.19 — How do you remove a shell function named greet?
 
 <details>
 <summary>Show hint</summary>
@@ -369,7 +369,7 @@ Function-specific option.
 
 </details>
 
-### 103.1.40 — What do HOME, USER, SHELL, PATH, PWD and OLDPWD represent?
+### 103.1.20 — What do HOME, USER, SHELL, PATH, PWD and OLDPWD represent?
 
 <details>
 <summary>Show hint</summary>
@@ -387,7 +387,7 @@ Identity, paths and shell.
 
 </details>
 
-### 103.1.55 — What do `set -x`, `set +x`, `set -u` and `set -e` do?
+### 103.1.21 — What do `set -x`, `set +x`, `set -u` and `set -e` do?
 
 <details>
 <summary>Show hint</summary>
@@ -410,7 +410,7 @@ Shell options, not variable listings.
 
 ## PATH and command resolution
 
-### 103.1.19 — How does Bash search PATH for external commands?
+### 103.1.22 — How does Bash search PATH for external commands?
 
 <details>
 <summary>Show hint</summary>
@@ -428,7 +428,7 @@ Colon-separated directories.
 
 </details>
 
-### 103.1.20 — Why can a script in the current directory produce command not found?
+### 103.1.23 — Why can a script in the current directory produce command not found?
 
 <details>
 <summary>Show hint</summary>
@@ -446,7 +446,7 @@ Current directory is not automatically searched.
 
 </details>
 
-### 103.1.21 — How do you give your home bin directory priority without losing PATH?
+### 103.1.24 — How do you give your home bin directory priority without losing PATH?
 
 <details>
 <summary>Show hint</summary>
@@ -464,7 +464,7 @@ Prepend, do not replace.
 
 </details>
 
-### 103.1.23 — What do `type -t` and `type -a` display?
+### 103.1.25 — What do `type -t` and `type -a` display?
 
 <details>
 <summary>Show hint</summary>
@@ -482,7 +482,7 @@ Type versus all matches.
 
 </details>
 
-### 103.1.24 — Why can `which cd` fail even though cd works?
+### 103.1.26 — Why can `which cd` fail even though cd works?
 
 <details>
 <summary>Show hint</summary>
@@ -500,7 +500,7 @@ Builtins are not executable files in PATH.
 
 </details>
 
-### 103.1.43 — How do you list every executable named uname in PATH?
+### 103.1.27 — How do you list every executable named uname in PATH?
 
 <details>
 <summary>Show hint</summary>
@@ -518,7 +518,7 @@ All matches.
 
 </details>
 
-### 103.1.39 — What does hashed mean in type output, and how do you clear the cache?
+### 103.1.28 — What does hashed mean in type output, and how do you clear the cache?
 
 <details>
 <summary>Show hint</summary>
@@ -536,7 +536,7 @@ Remembered executable paths.
 
 </details>
 
-### 103.1.56 — What is the normal Bash command resolution order?
+### 103.1.29 — What is the normal Bash command resolution order?
 
 <details>
 <summary>Show hint</summary>
@@ -559,7 +559,7 @@ Shell-defined names before external commands.
 
 ## Quoting and expansions
 
-### 103.1.26 — How do single quotes, double quotes and backslashes differ?
+### 103.1.30 — How do single quotes, double quotes and backslashes differ?
 
 <details>
 <summary>Show hint</summary>
@@ -577,7 +577,7 @@ Literal versus expandable text.
 
 </details>
 
-### 103.1.27 — How do you pass a filename containing spaces as one argument?
+### 103.1.31 — How do you pass a filename containing spaces as one argument?
 
 <details>
 <summary>Show hint</summary>
@@ -595,7 +595,7 @@ Protect word boundaries.
 
 </details>
 
-### 103.1.41 — What does an unquoted backslash immediately before a newline do?
+### 103.1.32 — What does an unquoted backslash immediately before a newline do?
 
 <details>
 <summary>Show hint</summary>
@@ -613,7 +613,7 @@ Continue the command.
 
 </details>
 
-### 103.1.57 — How do you substitute the output of a command into another command?
+### 103.1.33 — How do you substitute the output of a command into another command?
 
 <details>
 <summary>Show hint</summary>
@@ -633,7 +633,7 @@ Dollar sign and parentheses.
 
 </details>
 
-### 103.1.58 — What is the difference between tilde, glob and arithmetic expansion?
+### 103.1.34 — What is the difference between tilde, glob and arithmetic expansion?
 
 <details>
 <summary>Show hint</summary>
@@ -656,7 +656,7 @@ Home directory, filenames, integer calculation.
 
 ## Command history and line editing
 
-### 103.1.28 — What do HISTSIZE, HISTFILESIZE and HISTFILE control?
+### 103.1.35 — What do HISTSIZE, HISTFILESIZE and HISTFILE control?
 
 <details>
 <summary>Show hint</summary>
@@ -674,7 +674,7 @@ Memory versus disk.
 
 </details>
 
-### 103.1.29 — How do you display and repeat a numbered history entry?
+### 103.1.36 — How do you display and repeat a numbered history entry?
 
 <details>
 <summary>Show hint</summary>
@@ -692,7 +692,7 @@ History list and exclamation mark.
 
 </details>
 
-### 103.1.30 — When does Bash save its command history?
+### 103.1.37 — When does Bash save its command history?
 
 <details>
 <summary>Show hint</summary>
@@ -710,7 +710,7 @@ Session memory versus persistent file.
 
 </details>
 
-### 103.1.31 — How do you repeat the previous command or a command by prefix?
+### 103.1.38 — How do you repeat the previous command or a command by prefix?
 
 <details>
 <summary>Show hint</summary>
@@ -728,7 +728,7 @@ History event designators.
 
 </details>
 
-### 103.1.51 — How do you search and edit the command line interactively?
+### 103.1.39 — How do you search and edit the command line interactively?
 
 <details>
 <summary>Show hint</summary>
@@ -746,7 +746,7 @@ Readline shortcuts.
 
 </details>
 
-### 103.1.59 — How do you manage Bash history explicitly?
+### 103.1.40 — How do you manage Bash history explicitly?
 
 <details>
 <summary>Show hint</summary>
@@ -769,7 +769,7 @@ Append, read, write, clear.
 
 ## Manuals and help
 
-### 103.1.32 — What are the main man page section numbers?
+### 103.1.41 — What are the main man page section numbers?
 
 <details>
 <summary>Show hint</summary>
@@ -787,7 +787,7 @@ Commands, formats, administration.
 
 </details>
 
-### 103.1.33 — How do you open the manual for the passwd file format?
+### 103.1.42 — How do you open the manual for the passwd file format?
 
 <details>
 <summary>Show hint</summary>
@@ -805,7 +805,7 @@ Section before name.
 
 </details>
 
-### 103.1.34 — How do you find a command using a keyword or obtain its short description?
+### 103.1.43 — How do you find a command using a keyword or obtain its short description?
 
 <details>
 <summary>Show hint</summary>
@@ -823,7 +823,7 @@ Search versus exact-name description.
 
 </details>
 
-### 103.1.42 — How do you navigate a man page using the usual less pager?
+### 103.1.44 — How do you navigate a man page using the usual less pager?
 
 <details>
 <summary>Show hint</summary>
@@ -841,7 +841,7 @@ Quit, search, repeat.
 
 </details>
 
-### 103.1.49 — What do NAME, SYNOPSIS, DESCRIPTION and SEE ALSO mean in a man page?
+### 103.1.45 — What do NAME, SYNOPSIS, DESCRIPTION and SEE ALSO mean in a man page?
 
 <details>
 <summary>Show hint</summary>
@@ -859,7 +859,7 @@ Manual structure.
 
 </details>
 
-### 103.1.60 — Which help tools are useful besides man?
+### 103.1.46 — Which help tools are useful besides man?
 
 <details>
 <summary>Show hint</summary>
@@ -882,7 +882,7 @@ Builtins, GNU manuals, quick options.
 
 ## Command sequences and exit status
 
-### 103.1.35 — How do `;`, `&&` and `||` differ between commands?
+### 103.1.47 — How do `;`, `&&` and `||` differ between commands?
 
 <details>
 <summary>Show hint</summary>
@@ -902,7 +902,7 @@ Unconditional, success, failure.
 
 </details>
 
-### 103.1.37 — What does `$?` contain, and when must you read it?
+### 103.1.48 — What does `$?` contain, and when must you read it?
 
 <details>
 <summary>Show hint</summary>
@@ -920,7 +920,7 @@ Previous exit status.
 
 </details>
 
-### 103.1.53 — How do you print an error message only if a script returns nonzero?
+### 103.1.49 — How do you print an error message only if a script returns nonzero?
 
 <details>
 <summary>Show hint</summary>
@@ -938,7 +938,7 @@ Conditional OR.
 
 </details>
 
-### 103.1.61 — What do exit statuses 126 and 127 normally mean in Bash?
+### 103.1.50 — What do exit statuses 126 and 127 normally mean in Bash?
 
 <details>
 <summary>Show hint</summary>
@@ -956,7 +956,7 @@ Found but unusable versus not found.
 
 </details>
 
-### 103.1.62 — How do you group commands in the current shell versus a subshell?
+### 103.1.51 — How do you group commands in the current shell versus a subshell?
 
 <details>
 <summary>Show hint</summary>

@@ -109,7 +109,7 @@ The standard filename contains the architecture.
 
 </details>
 
-### 102.2.44 — What files are normally stored in /boot?
+### 102.2.06 — What files are normally stored in /boot?
 
 <details>
 <summary>Show answer</summary>
@@ -128,7 +128,7 @@ The standard filename contains the architecture.
 
 ## GRUB 2 configuration
 
-### 102.2.06 — What is the main GRUB 2 configuration file on Debian and Ubuntu?
+### 102.2.07 — What is the main GRUB 2 configuration file on Debian and Ubuntu?
 
 <details>
 <summary>Show answer</summary>
@@ -143,7 +143,7 @@ The standard filename contains the architecture.
 
 </details>
 
-### 102.2.07 — Where is the main GRUB 2 configuration on current RHEL and Rocky Linux systems?
+### 102.2.08 — Where is the main GRUB 2 configuration on current RHEL and Rocky Linux systems?
 
 <details>
 <summary>Show answer</summary>
@@ -158,7 +158,7 @@ The standard filename contains the architecture.
 
 </details>
 
-### 102.2.08 — Why should you avoid editing grub.cfg directly?
+### 102.2.09 — Why should you avoid editing grub.cfg directly?
 
 <details>
 <summary>Show hint</summary>
@@ -180,7 +180,7 @@ Is this file an input or generated output?
 
 </details>
 
-### 102.2.09 — Which file contains GRUB_TIMEOUT and GRUB_DEFAULT?
+### 102.2.10 — Which file contains GRUB_TIMEOUT and GRUB_DEFAULT?
 
 <details>
 <summary>Show answer</summary>
@@ -195,7 +195,7 @@ Is this file an input or generated output?
 
 </details>
 
-### 102.2.10 — What values can GRUB_DEFAULT contain?
+### 102.2.11 — What values can GRUB_DEFAULT contain?
 
 <details>
 <summary>Show hint</summary>
@@ -217,7 +217,7 @@ Think of zero-based indexes and the environment block.
 
 </details>
 
-### 102.2.11 — What do GRUB_TIMEOUT=0 and GRUB_TIMEOUT=-1 mean?
+### 102.2.12 — What do GRUB_TIMEOUT=0 and GRUB_TIMEOUT=-1 mean?
 
 <details>
 <summary>Show answer</summary>
@@ -232,7 +232,7 @@ Think of zero-based indexes and the environment block.
 
 </details>
 
-### 102.2.12 — How do GRUB_CMDLINE_LINUX and GRUB_CMDLINE_LINUX_DEFAULT differ?
+### 102.2.13 — How do GRUB_CMDLINE_LINUX and GRUB_CMDLINE_LINUX_DEFAULT differ?
 
 <details>
 <summary>Show hint</summary>
@@ -254,7 +254,7 @@ Think of regular versus recovery entries.
 
 </details>
 
-### 102.2.13 — How do you permanently set the GRUB menu timeout to ten seconds on Debian?
+### 102.2.14 — How do you permanently set the GRUB menu timeout to ten seconds on Debian?
 
 <details>
 <summary>Show answer</summary>
@@ -269,7 +269,7 @@ Think of regular versus recovery entries.
 
 </details>
 
-### 102.2.14 — Which command explicitly generates the Debian GRUB 2 configuration at its normal location?
+### 102.2.15 — Which command explicitly generates the Debian GRUB 2 configuration at its normal location?
 
 <details>
 <summary>Show hint</summary>
@@ -291,7 +291,7 @@ The option stands for output.
 
 </details>
 
-### 102.2.15 — What does update-grub do on Debian and Ubuntu?
+### 102.2.16 — What does update-grub do on Debian and Ubuntu?
 
 <details>
 <summary>Show answer</summary>
@@ -306,7 +306,7 @@ The option stands for output.
 
 </details>
 
-### 102.2.16 — Which command regenerates the main GRUB configuration on modern Rocky Linux?
+### 102.2.17 — Which command regenerates the main GRUB configuration on modern Rocky Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -321,7 +321,7 @@ The option stands for output.
 
 </details>
 
-### 102.2.17 — What is /etc/grub.d/ used for?
+### 102.2.18 — What is /etc/grub.d/ used for?
 
 <details>
 <summary>Show answer</summary>
@@ -336,7 +336,7 @@ The option stands for output.
 
 </details>
 
-### 102.2.18 — Where should custom GRUB 2 menu entries normally be added on Debian?
+### 102.2.19 — Where should custom GRUB 2 menu entries normally be added on Debian?
 
 <details>
 <summary>Show answer</summary>
@@ -351,7 +351,7 @@ The option stands for output.
 
 </details>
 
-### 102.2.19 — What are the essential commands in a typical GRUB 2 Linux menu entry?
+### 102.2.20 — What are the essential commands in a typical GRUB 2 Linux menu entry?
 
 <details>
 <summary>Show hint</summary>
@@ -381,7 +381,7 @@ menuentry 'Linux' {
 
 </details>
 
-### 102.2.20 — How does GRUB's root variable differ from the Linux kernel parameter root=?
+### 102.2.21 — How does GRUB's root variable differ from the Linux kernel parameter root=?
 
 <details>
 <summary>Show hint</summary>
@@ -403,7 +403,7 @@ One is a GRUB variable; the other is a kernel argument.
 
 </details>
 
-### 102.2.21 — Why might GRUB use /vmlinuz-VERSION instead of /boot/vmlinuz-VERSION?
+### 102.2.22 — Why might GRUB use /vmlinuz-VERSION instead of /boot/vmlinuz-VERSION?
 
 <details>
 <summary>Show answer</summary>
@@ -418,7 +418,7 @@ One is a GRUB variable; the other is a kernel argument.
 
 </details>
 
-### 102.2.22 — How does GRUB 2 number disks and partitions compared with GRUB Legacy?
+### 102.2.23 — How does GRUB 2 number disks and partitions compared with GRUB Legacy?
 
 <details>
 <summary>Show hint</summary>
@@ -440,7 +440,7 @@ Disk numbering is unchanged; partition numbering differs.
 
 </details>
 
-### 102.2.36 — Why might Windows be missing from a generated GRUB menu?
+### 102.2.24 — Why might Windows be missing from a generated GRUB menu?
 
 <details>
 <summary>Show answer</summary>
@@ -455,7 +455,7 @@ Disk numbering is unchanged; partition numbering differs.
 
 </details>
 
-### 102.2.48 — How do you set a saved default or request a one-time GRUB boot entry?
+### 102.2.25 — How do you set a saved default or request a one-time GRUB boot entry?
 
 <details>
 <summary>Show answer</summary>
@@ -470,7 +470,7 @@ Disk numbering is unchanged; partition numbering differs.
 
 </details>
 
-### 102.2.51 — Which utility checks the syntax of a GRUB 2 configuration file?
+### 102.2.26 — Which utility checks the syntax of a GRUB 2 configuration file?
 
 <details>
 <summary>Show answer</summary>
@@ -489,7 +489,7 @@ Disk numbering is unchanged; partition numbering differs.
 
 ## GRUB installation and boot recovery
 
-### 102.2.23 — Which keys control the GRUB 2 boot menu and entry editor?
+### 102.2.27 — Which keys control the GRUB 2 boot menu and entry editor?
 
 <details>
 <summary>Show answer</summary>
@@ -504,7 +504,7 @@ Disk numbering is unchanged; partition numbering differs.
 
 </details>
 
-### 102.2.24 — How long do changes made with e in the GRUB menu last?
+### 102.2.28 — How long do changes made with e in the GRUB menu last?
 
 <details>
 <summary>Show answer</summary>
@@ -519,7 +519,7 @@ Disk numbering is unchanged; partition numbering differs.
 
 </details>
 
-### 102.2.25 — Which kernel parameter requests systemd rescue mode from GRUB?
+### 102.2.29 — Which kernel parameter requests systemd rescue mode from GRUB?
 
 <details>
 <summary>Show answer</summary>
@@ -534,7 +534,7 @@ Disk numbering is unchanged; partition numbering differs.
 
 </details>
 
-### 102.2.26 — What is the command sequence to boot Linux manually from grub>?
+### 102.2.30 — What is the command sequence to boot Linux manually from grub>?
 
 <details>
 <summary>Show hint</summary>
@@ -563,7 +563,7 @@ boot
 
 </details>
 
-### 102.2.27 — How can grub rescue> be returned to normal GRUB mode?
+### 102.2.31 — How can grub rescue> be returned to normal GRUB mode?
 
 <details>
 <summary>Show hint</summary>
@@ -592,7 +592,7 @@ normal
 
 </details>
 
-### 102.2.28 — Which command installs GRUB 2 on the first SATA disk of a BIOS-based x86 system?
+### 102.2.32 — Which command installs GRUB 2 on the first SATA disk of a BIOS-based x86 system?
 
 <details>
 <summary>Show hint</summary>
@@ -614,7 +614,7 @@ Target a disk, not a partition.
 
 </details>
 
-### 102.2.29 — What does grub-install do, and does it generate the main boot menu?
+### 102.2.33 — What does grub-install do, and does it generate the main boot menu?
 
 <details>
 <summary>Show answer</summary>
@@ -629,7 +629,7 @@ Target a disk, not a partition.
 
 </details>
 
-### 102.2.30 — How do you install BIOS GRUB using a target system's /boot mounted at /mnt/boot?
+### 102.2.34 — How do you install BIOS GRUB using a target system's /boot mounted at /mnt/boot?
 
 <details>
 <summary>Show hint</summary>
@@ -651,7 +651,7 @@ Specify the target boot directory.
 
 </details>
 
-### 102.2.31 — What should you try first if a newly installed Linux kernel fails to boot?
+### 102.2.35 — What should you try first if a newly installed Linux kernel fails to boot?
 
 <details>
 <summary>Show answer</summary>
@@ -666,7 +666,7 @@ Specify the target boot directory.
 
 </details>
 
-### 102.2.40 — Which operation changes GRUB's installation, permanent menu settings, or only the current boot?
+### 102.2.36 — Which operation changes GRUB's installation, permanent menu settings, or only the current boot?
 
 <details>
 <summary>Show answer</summary>
@@ -681,7 +681,7 @@ Specify the target boot directory.
 
 </details>
 
-### 102.2.45 — How is GRUB 2 installed in x86-64 UEFI mode on a typical Debian-style system?
+### 102.2.37 — How is GRUB 2 installed in x86-64 UEFI mode on a typical Debian-style system?
 
 <details>
 <summary>Show hint</summary>
@@ -703,7 +703,7 @@ Select the EFI platform and the mounted ESP.
 
 </details>
 
-### 102.2.46 — Which Linux command displays UEFI boot entries and their order?
+### 102.2.38 — Which Linux command displays UEFI boot entries and their order?
 
 <details>
 <summary>Show answer</summary>
@@ -718,7 +718,7 @@ Select the EFI platform and the mounted ESP.
 
 </details>
 
-### 102.2.47 — What alternative boot locations or backup boot options should an administrator prepare?
+### 102.2.39 — What alternative boot locations or backup boot options should an administrator prepare?
 
 <details>
 <summary>Show answer</summary>
@@ -737,7 +737,7 @@ Select the EFI platform and the mounted ESP.
 
 ## GRUB Legacy and chainloading
 
-### 102.2.32 — Which configuration files are associated with GRUB Legacy?
+### 102.2.40 — Which configuration files are associated with GRUB Legacy?
 
 <details>
 <summary>Show answer</summary>
@@ -752,7 +752,7 @@ Select the EFI platform and the mounted ESP.
 
 </details>
 
-### 102.2.33 — What does a typical GRUB Legacy Linux menu entry look like?
+### 102.2.41 — What does a typical GRUB Legacy Linux menu entry look like?
 
 <details>
 <summary>Show answer</summary>
@@ -776,7 +776,7 @@ title Linux
 
 </details>
 
-### 102.2.34 — Which GRUB Legacy shell commands install GRUB into the MBR of the first disk?
+### 102.2.42 — Which GRUB Legacy shell commands install GRUB into the MBR of the first disk?
 
 <details>
 <summary>Show hint</summary>
@@ -804,7 +804,7 @@ quit
 
 </details>
 
-### 102.2.35 — What does chainloader +1 do?
+### 102.2.43 — What does chainloader +1 do?
 
 <details>
 <summary>Show answer</summary>
@@ -819,7 +819,7 @@ quit
 
 </details>
 
-### 102.2.49 — What are stage1, stage1.5 and stage2 in GRUB Legacy?
+### 102.2.44 — What are stage1, stage1.5 and stage2 in GRUB Legacy?
 
 <details>
 <summary>Show answer</summary>
@@ -834,7 +834,7 @@ quit
 
 </details>
 
-### 102.2.50 — How do you manually boot Linux from the GRUB Legacy command line?
+### 102.2.45 — How do you manually boot Linux from the GRUB Legacy command line?
 
 <details>
 <summary>Show hint</summary>

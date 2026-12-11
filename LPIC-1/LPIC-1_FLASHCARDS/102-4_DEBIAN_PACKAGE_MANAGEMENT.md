@@ -125,7 +125,7 @@ Index, search, download, configure.
 
 </details>
 
-### 102.4.35 — When should you use `apt` instead of `apt-get`?
+### 102.4.06 — When should you use `apt` instead of `apt-get`?
 
 <details>
 <summary>Show hint</summary>
@@ -147,7 +147,7 @@ Interactive use versus scripting.
 
 </details>
 
-### 102.4.39 — Where are dpkg records and APT package indexes stored?
+### 102.4.07 — Where are dpkg records and APT package indexes stored?
 
 <details>
 <summary>Show hint</summary>
@@ -173,7 +173,7 @@ Both are under `/var/lib`.
 
 ## APT repositories and authentication
 
-### 102.4.06 — Which traditional file defines APT repositories?
+### 102.4.08 — Which traditional file defines APT repositories?
 
 <details>
 <summary>Show hint</summary>
@@ -195,7 +195,7 @@ The file is under `/etc/apt`.
 
 </details>
 
-### 102.4.07 — What are the fields in `deb http://deb.debian.org/debian trixie main contrib`?
+### 102.4.09 — What are the fields in `deb http://deb.debian.org/debian trixie main contrib`?
 
 <details>
 <summary>Show hint</summary>
@@ -217,7 +217,7 @@ Type, address, release, sections.
 
 </details>
 
-### 102.4.08 — What are the Debian repository components?
+### 102.4.10 — What are the Debian repository components?
 
 <details>
 <summary>Show hint</summary>
@@ -239,7 +239,7 @@ Consider licensing and firmware.
 
 </details>
 
-### 102.4.09 — Is `trixie-security` a repository component?
+### 102.4.11 — Is `trixie-security` a repository component?
 
 <details>
 <summary>Show hint</summary>
@@ -261,7 +261,7 @@ Look at its position in a source line.
 
 </details>
 
-### 102.4.10 — Where should additional APT repository files be placed?
+### 102.4.12 — Where should additional APT repository files be placed?
 
 <details>
 <summary>Show hint</summary>
@@ -283,7 +283,7 @@ The main filename plus `.d`.
 
 </details>
 
-### 102.4.11 — Which command refreshes APT package indexes?
+### 102.4.13 — Which command refreshes APT package indexes?
 
 <details>
 <summary>Show hint</summary>
@@ -305,7 +305,7 @@ Refresh metadata, not installed software.
 
 </details>
 
-### 102.4.40 — How does a deb822 `.sources` file describe a repository?
+### 102.4.14 — How does a deb822 `.sources` file describe a repository?
 
 <details>
 <summary>Show hint</summary>
@@ -333,7 +333,7 @@ Named fields rather than one long line.
 
 </details>
 
-### 102.4.41 — How does APT authenticate repository packages?
+### 102.4.15 — How does APT authenticate repository packages?
 
 <details>
 <summary>Show hint</summary>
@@ -359,7 +359,7 @@ Signed metadata and a chain of hashes.
 
 ## Package installation and repair
 
-### 102.4.15 — How do you install `cowsay` from configured repositories?
+### 102.4.16 — How do you install `cowsay` from configured repositories?
 
 <details>
 <summary>Show hint</summary>
@@ -381,7 +381,7 @@ Use the high-level package manager.
 
 </details>
 
-### 102.4.16 — How do you install a local `.deb` using dpkg?
+### 102.4.17 — How do you install a local `.deb` using dpkg?
 
 <details>
 <summary>Show hint</summary>
@@ -403,7 +403,7 @@ Lowercase install option.
 
 </details>
 
-### 102.4.17 — What happens when `dpkg -i` encounters missing dependencies?
+### 102.4.18 — What happens when `dpkg -i` encounters missing dependencies?
 
 <details>
 <summary>Show hint</summary>
@@ -425,7 +425,7 @@ Unpacking and configuration are separate.
 
 </details>
 
-### 102.4.18 — How do you repair broken package dependencies?
+### 102.4.19 — How do you repair broken package dependencies?
 
 <details>
 <summary>Show hint</summary>
@@ -447,7 +447,7 @@ The option means fix broken.
 
 </details>
 
-### 102.4.34 — How do you rerun the configuration questions for `tzdata`?
+### 102.4.20 — How do you rerun the configuration questions for `tzdata`?
 
 <details>
 <summary>Show hint</summary>
@@ -469,7 +469,7 @@ Use the debconf reconfiguration tool.
 
 </details>
 
-### 102.4.37 — How do you install a local `.deb` and resolve dependencies using APT?
+### 102.4.21 — How do you install a local `.deb` and resolve dependencies using APT?
 
 <details>
 <summary>Show hint</summary>
@@ -491,7 +491,7 @@ Give APT a file path.
 
 </details>
 
-### 102.4.42 — How do you configure every unpacked but unconfigured package?
+### 102.4.22 — How do you configure every unpacked but unconfigured package?
 
 <details>
 <summary>Show hint</summary>
@@ -513,7 +513,7 @@ Use dpkg with configure and all pending packages.
 
 </details>
 
-### 102.4.43 — How do you reinstall an installed package from repositories?
+### 102.4.23 — How do you reinstall an installed package from repositories?
 
 <details>
 <summary>Show hint</summary>
@@ -535,7 +535,7 @@ Add the reinstall option.
 
 </details>
 
-### 102.4.44 — How do you check for incomplete dpkg installations or broken APT dependencies?
+### 102.4.24 — How do you check for incomplete dpkg installations or broken APT dependencies?
 
 <details>
 <summary>Show hint</summary>
@@ -563,7 +563,7 @@ Two diagnostic tools.
 
 ## Package queries and file ownership
 
-### 102.4.13 — How do you search repository package names and descriptions for `cowsay`?
+### 102.4.25 — How do you search repository package names and descriptions for `cowsay`?
 
 <details>
 <summary>Show hint</summary>
@@ -585,7 +585,7 @@ Search the APT metadata cache.
 
 </details>
 
-### 102.4.14 — How do you display repository metadata for package `sl`, even if not installed?
+### 102.4.26 — How do you display repository metadata for package `sl`, even if not installed?
 
 <details>
 <summary>Show hint</summary>
@@ -607,7 +607,7 @@ Show, not status.
 
 </details>
 
-### 102.4.19 — How do you inspect metadata in a local `package.deb` without installing it?
+### 102.4.27 — How do you inspect metadata in a local `package.deb` without installing it?
 
 <details>
 <summary>Show hint</summary>
@@ -629,7 +629,7 @@ Uppercase I.
 
 </details>
 
-### 102.4.20 — How do you list files inside a local `.deb` archive?
+### 102.4.28 — How do you list files inside a local `.deb` archive?
 
 <details>
 <summary>Show hint</summary>
@@ -651,7 +651,7 @@ Contents option.
 
 </details>
 
-### 102.4.21 — How do you list files registered to installed package `cowsay`?
+### 102.4.29 — How do you list files registered to installed package `cowsay`?
 
 <details>
 <summary>Show hint</summary>
@@ -673,7 +673,7 @@ Uppercase L.
 
 </details>
 
-### 102.4.22 — How do you find which installed package owns `/usr/games/cowsay`?
+### 102.4.30 — How do you find which installed package owns `/usr/games/cowsay`?
 
 <details>
 <summary>Show hint</summary>
@@ -695,7 +695,7 @@ Uppercase S for search.
 
 </details>
 
-### 102.4.23 — How do you find a repository package providing `/usr/games/sl` when it is not installed?
+### 102.4.31 — How do you find a repository package providing `/usr/games/sl` when it is not installed?
 
 <details>
 <summary>Show hint</summary>
@@ -721,7 +721,7 @@ Search repository file indexes.
 
 </details>
 
-### 102.4.24 — What do `ii`, `rc`, `un` and `iU` mean in `dpkg -l`?
+### 102.4.32 — What do `ii`, `rc`, `un` and `iU` mean in `dpkg -l`?
 
 <details>
 <summary>Show hint</summary>
@@ -743,7 +743,7 @@ Desired state then actual state.
 
 </details>
 
-### 102.4.25 — How do you display local package status and metadata for `cowsay`?
+### 102.4.33 — How do you display local package status and metadata for `cowsay`?
 
 <details>
 <summary>Show hint</summary>
@@ -765,7 +765,7 @@ Lowercase s.
 
 </details>
 
-### 102.4.38 — What does `dpkg --get-selections` display?
+### 102.4.34 — What does `dpkg --get-selections` display?
 
 <details>
 <summary>Show hint</summary>
@@ -787,7 +787,7 @@ Desired states, not versions.
 
 </details>
 
-### 102.4.45 — How do you display installed and candidate versions of a package?
+### 102.4.35 — How do you display installed and candidate versions of a package?
 
 <details>
 <summary>Show hint</summary>
@@ -809,7 +809,7 @@ APT policy information.
 
 </details>
 
-### 102.4.46 — How do you inspect dependencies and reverse dependencies?
+### 102.4.36 — How do you inspect dependencies and reverse dependencies?
 
 <details>
 <summary>Show hint</summary>
@@ -831,7 +831,7 @@ Who is required versus who requires?
 
 </details>
 
-### 102.4.47 — How can you list installed packages and their versions in a script?
+### 102.4.37 — How can you list installed packages and their versions in a script?
 
 <details>
 <summary>Show hint</summary>
@@ -857,7 +857,7 @@ Use a formatted dpkg query.
 
 ## Upgrades removal and cache management
 
-### 102.4.12 — What is the difference between `apt-get update` and `apt-get upgrade`?
+### 102.4.38 — What is the difference between `apt-get update` and `apt-get upgrade`?
 
 <details>
 <summary>Show hint</summary>
@@ -879,7 +879,7 @@ Indexes versus installed packages.
 
 </details>
 
-### 102.4.28 — How do `apt-get upgrade` and `apt-get dist-upgrade` differ?
+### 102.4.39 — How do `apt-get upgrade` and `apt-get dist-upgrade` differ?
 
 <details>
 <summary>Show hint</summary>
@@ -901,7 +901,7 @@ Can dependencies change?
 
 </details>
 
-### 102.4.29 — How do you upgrade only the installed package `cowsay`?
+### 102.4.40 — How do you upgrade only the installed package `cowsay`?
 
 <details>
 <summary>Show hint</summary>
@@ -923,7 +923,7 @@ Use install with an upgrade restriction.
 
 </details>
 
-### 102.4.30 — What is the difference between remove and purge?
+### 102.4.41 — What is the difference between remove and purge?
 
 <details>
 <summary>Show hint</summary>
@@ -945,7 +945,7 @@ What happens to system configuration?
 
 </details>
 
-### 102.4.31 — How do you remove `cowsay` and its package configuration using APT?
+### 102.4.42 — How do you remove `cowsay` and its package configuration using APT?
 
 <details>
 <summary>Show hint</summary>
@@ -967,7 +967,7 @@ Use purge.
 
 </details>
 
-### 102.4.32 — How do you purge `sl` using dpkg?
+### 102.4.43 — How do you purge `sl` using dpkg?
 
 <details>
 <summary>Show hint</summary>
@@ -989,7 +989,7 @@ Uppercase P.
 
 </details>
 
-### 102.4.33 — Why can `dpkg -r libtext-charwidth-perl` fail?
+### 102.4.44 — Why can `dpkg -r libtext-charwidth-perl` fail?
 
 <details>
 <summary>Show hint</summary>
@@ -1011,7 +1011,7 @@ Check packages depending on it.
 
 </details>
 
-### 102.4.36 — Where are downloaded APT archives stored and how do you clear them?
+### 102.4.45 — Where are downloaded APT archives stored and how do you clear them?
 
 <details>
 <summary>Show hint</summary>
@@ -1033,7 +1033,7 @@ Archive cache under `/var/cache`.
 
 </details>
 
-### 102.4.48 — How do clean, autoclean and autoremove differ?
+### 102.4.46 — How do clean, autoclean and autoremove differ?
 
 <details>
 <summary>Show hint</summary>
@@ -1055,7 +1055,7 @@ Archives versus installed dependencies.
 
 </details>
 
-### 102.4.49 — How do you preview an APT operation without applying it?
+### 102.4.47 — How do you preview an APT operation without applying it?
 
 <details>
 <summary>Show hint</summary>
@@ -1077,7 +1077,7 @@ Simulation option.
 
 </details>
 
-### 102.4.50 — How do you hold a package to prevent normal automatic upgrades?
+### 102.4.48 — How do you hold a package to prevent normal automatic upgrades?
 
 <details>
 <summary>Show hint</summary>
@@ -1105,7 +1105,7 @@ Use apt-mark.
 
 ## Package integrity and verification
 
-### 102.4.26 — How do you verify installed files belonging to `cowsay`?
+### 102.4.49 — How do you verify installed files belonging to `cowsay`?
 
 <details>
 <summary>Show hint</summary>
@@ -1127,7 +1127,7 @@ Uppercase V.
 
 </details>
 
-### 102.4.27 — What does `??5?????? c /etc/apt/apt.conf.d/50apt-file.conf` mean?
+### 102.4.50 — What does `??5?????? c /etc/apt/apt.conf.d/50apt-file.conf` mean?
 
 <details>
 <summary>Show hint</summary>

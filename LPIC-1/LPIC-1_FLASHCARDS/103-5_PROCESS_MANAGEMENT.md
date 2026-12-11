@@ -28,7 +28,7 @@
 
 </details>
 
-### 103.5.03 — What is PID 1 and what does it do?
+### 103.5.02 — What is PID 1 and what does it do?
 
 <details>
 <summary>Show answer</summary>
@@ -41,7 +41,7 @@
 
 </details>
 
-### 103.5.09 — What do process states `R`, `S` and `D` mean?
+### 103.5.03 — What do process states `R`, `S` and `D` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -52,7 +52,7 @@
 
 </details>
 
-### 103.5.10 — What do `T` and `Z` mean in `ps`?
+### 103.5.04 — What do `T` and `Z` mean in `ps`?
 
 <details>
 <summary>Show answer</summary>
@@ -65,7 +65,7 @@
 
 </details>
 
-### 103.5.11 — What do the additional STAT flags `+`, `N`, `<` and `s` mean?
+### 103.5.05 — What do the additional STAT flags `+`, `N`, `<` and `s` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -81,7 +81,7 @@
 
 ## Process listing and selection with ps
 
-### 103.5.04 — What does `ps` display without options?
+### 103.5.06 — What does `ps` display without options?
 
 <details>
 <summary>Show answer</summary>
@@ -92,7 +92,7 @@
 
 </details>
 
-### 103.5.05 — How do `ps aux` and `ps -ef` differ?
+### 103.5.07 — How do `ps aux` and `ps -ef` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -105,7 +105,7 @@
 
 </details>
 
-### 103.5.13 — How do you display only PID, PPID, state and command line for PID 1234?
+### 103.5.08 — How do you display only PID, PPID, state and command line for PID 1234?
 
 <details>
 <summary>Show answer</summary>
@@ -116,7 +116,7 @@
 
 </details>
 
-### 103.5.14 — How do you list processes by descending memory usage and show the first ten output lines?
+### 103.5.09 — How do you list processes by descending memory usage and show the first ten output lines?
 
 <details>
 <summary>Show answer</summary>
@@ -127,7 +127,7 @@
 
 </details>
 
-### 103.5.15 — How do you display only processes belonging to user `bernd`?
+### 103.5.10 — How do you display only processes belonging to user `bernd`?
 
 <details>
 <summary>Show answer</summary>
@@ -143,7 +143,7 @@
 
 ## Live monitoring and resource usage
 
-### 103.5.16 — How does `top` differ from `ps`, and how do you exit it?
+### 103.5.11 — How does `top` differ from `ps`, and how do you exit it?
 
 <details>
 <summary>Show answer</summary>
@@ -154,7 +154,7 @@
 
 </details>
 
-### 103.5.17 — Which interactive keys control sorting and processes in `top`?
+### 103.5.12 — Which interactive keys control sorting and processes in `top`?
 
 <details>
 <summary>Show answer</summary>
@@ -165,7 +165,7 @@
 
 </details>
 
-### 103.5.18 — How do you start `top` sorted by memory usage?
+### 103.5.13 — How do you start `top` sorted by memory usage?
 
 <details>
 <summary>Show answer</summary>
@@ -176,7 +176,7 @@
 
 </details>
 
-### 103.5.58 — How do you capture a single non-interactive snapshot using `top`?
+### 103.5.14 — How do you capture a single non-interactive snapshot using `top`?
 
 <details>
 <summary>Show answer</summary>
@@ -187,7 +187,7 @@
 
 </details>
 
-### 103.5.19 — What do the CPU fields `us`, `sy`, `ni`, `id`, `wa`, `hi`, `si` and `st` mean?
+### 103.5.15 — What do the CPU fields `us`, `sy`, `ni`, `id`, `wa`, `hi`, `si` and `st` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -198,7 +198,7 @@
 
 </details>
 
-### 103.5.20 — What does `uptime` show, and what are the three load averages?
+### 103.5.16 — What does `uptime` show, and what are the three load averages?
 
 <details>
 <summary>Show answer</summary>
@@ -211,7 +211,7 @@
 
 </details>
 
-### 103.5.22 — How do you display RAM and swap usage?
+### 103.5.17 — How do you display RAM and swap usage?
 
 <details>
 <summary>Show answer</summary>
@@ -222,7 +222,7 @@
 
 </details>
 
-### 103.5.23 — Which `free` field best estimates RAM available for new applications?
+### 103.5.18 — Which `free` field best estimates RAM available for new applications?
 
 <details>
 <summary>Show answer</summary>
@@ -235,7 +235,7 @@
 
 </details>
 
-### 103.5.24 — What does `watch` do and what is its default interval?
+### 103.5.19 — What does `watch` do and what is its default interval?
 
 <details>
 <summary>Show answer</summary>
@@ -246,7 +246,7 @@
 
 </details>
 
-### 103.5.25 — How do you run `free` every five seconds using `watch`?
+### 103.5.20 — How do you run `free` every five seconds using `watch`?
 
 <details>
 <summary>Show answer</summary>
@@ -257,7 +257,7 @@
 
 </details>
 
-### 103.5.56 — Where does `top` show the number of zombie processes?
+### 103.5.21 — Where does `top` show the number of zombie processes?
 
 <details>
 <summary>Show answer</summary>
@@ -273,7 +273,7 @@
 
 ## Signals and process termination
 
-### 103.5.26 — What is a signal, and which two signals cannot be caught, blocked or ignored?
+### 103.5.22 — What is a signal, and which two signals cannot be caught, blocked or ignored?
 
 <details>
 <summary>Show answer</summary>
@@ -284,7 +284,7 @@
 
 </details>
 
-### 103.5.27 — What are the numbers and usual purposes of SIGHUP, SIGINT, SIGKILL and SIGTERM?
+### 103.5.23 — What are the numbers and usual purposes of SIGHUP, SIGINT, SIGKILL and SIGTERM?
 
 <details>
 <summary>Show answer</summary>
@@ -295,7 +295,7 @@
 
 </details>
 
-### 103.5.28 — Which signals stop and resume a process?
+### 103.5.24 — Which signals stop and resume a process?
 
 <details>
 <summary>Show answer</summary>
@@ -306,7 +306,7 @@
 
 </details>
 
-### 103.5.29 — Why should SIGTERM precede SIGKILL?
+### 103.5.25 — Why should SIGTERM precede SIGKILL?
 
 <details>
 <summary>Show answer</summary>
@@ -319,7 +319,7 @@
 
 </details>
 
-### 103.5.30 — How do you send SIGKILL to PID 4711 by signal name?
+### 103.5.26 — How do you send SIGKILL to PID 4711 by signal name?
 
 <details>
 <summary>Show answer</summary>
@@ -330,7 +330,7 @@
 
 </details>
 
-### 103.5.31 — How do you list signal names and numbers?
+### 103.5.27 — How do you list signal names and numbers?
 
 <details>
 <summary>Show answer</summary>
@@ -341,7 +341,7 @@
 
 </details>
 
-### 103.5.59 — What does `kill -0 PID` do?
+### 103.5.28 — What does `kill -0 PID` do?
 
 <details>
 <summary>Show answer</summary>
@@ -357,7 +357,7 @@
 
 ## Finding and signaling processes by name
 
-### 103.5.32 — What does `pgrep sleep` match, and how do you require an exact name?
+### 103.5.29 — What does `pgrep sleep` match, and how do you require an exact name?
 
 <details>
 <summary>Show answer</summary>
@@ -370,7 +370,7 @@
 
 </details>
 
-### 103.5.34 — How do `pkill` and `killall` differ on Linux?
+### 103.5.30 — How do `pkill` and `killall` differ on Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -383,7 +383,7 @@
 
 </details>
 
-### 103.5.35 — How do you send SIGHUP to processes whose names match `sshd`?
+### 103.5.31 — How do you send SIGHUP to processes whose names match `sshd`?
 
 <details>
 <summary>Show answer</summary>
@@ -394,7 +394,7 @@
 
 </details>
 
-### 103.5.36 — How do you send SIGKILL to all processes named `firefox`?
+### 103.5.32 — How do you send SIGKILL to all processes named `firefox`?
 
 <details>
 <summary>Show answer</summary>
@@ -405,7 +405,7 @@
 
 </details>
 
-### 103.5.60 — How do you match full command lines or restrict `pgrep` to a user?
+### 103.5.33 — How do you match full command lines or restrict `pgrep` to a user?
 
 <details>
 <summary>Show answer</summary>
@@ -421,7 +421,7 @@
 
 ## Shell job control
 
-### 103.5.02 — How do you display the PID of the most recently started background command?
+### 103.5.34 — How do you display the PID of the most recently started background command?
 
 <details>
 <summary>Show answer</summary>
@@ -432,7 +432,7 @@
 
 </details>
 
-### 103.5.37 — What is a shell job, and how do `kill %1` and `kill 1` differ?
+### 103.5.35 — What is a shell job, and how do `kill %1` and `kill 1` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -443,7 +443,7 @@
 
 </details>
 
-### 103.5.38 — How do you start `./backup.sh` in the background?
+### 103.5.36 — How do you start `./backup.sh` in the background?
 
 <details>
 <summary>Show answer</summary>
@@ -454,7 +454,7 @@
 
 </details>
 
-### 103.5.39 — How do you move a running foreground job to the background?
+### 103.5.37 — How do you move a running foreground job to the background?
 
 <details>
 <summary>Show answer</summary>
@@ -465,7 +465,7 @@
 
 </details>
 
-### 103.5.40 — How do you bring job 2 into the foreground?
+### 103.5.38 — How do you bring job 2 into the foreground?
 
 <details>
 <summary>Show answer</summary>
@@ -476,7 +476,7 @@
 
 </details>
 
-### 103.5.41 — What do `+` and `-` mean in `jobs`, and how do you display job PIDs?
+### 103.5.39 — What do `+` and `-` mean in `jobs`, and how do you display job PIDs?
 
 <details>
 <summary>Show answer</summary>
@@ -487,7 +487,7 @@
 
 </details>
 
-### 103.5.61 — How do you wait for a background job and obtain its exit status?
+### 103.5.40 — How do you wait for a background job and obtain its exit status?
 
 <details>
 <summary>Show answer</summary>
@@ -503,7 +503,7 @@
 
 ## Keeping processes running after logout
 
-### 103.5.42 — Why can background jobs terminate when you disconnect from a terminal?
+### 103.5.41 — Why can background jobs terminate when you disconnect from a terminal?
 
 <details>
 <summary>Show answer</summary>
@@ -514,7 +514,7 @@
 
 </details>
 
-### 103.5.43 — What does `nohup` do, and where does it write output?
+### 103.5.42 — What does `nohup` do, and where does it write output?
 
 <details>
 <summary>Show answer</summary>
@@ -527,7 +527,7 @@
 
 </details>
 
-### 103.5.44 — How do you start `./backup.sh` in the background, ignoring SIGHUP and logging both output streams?
+### 103.5.43 — How do you start `./backup.sh` in the background, ignoring SIGHUP and logging both output streams?
 
 <details>
 <summary>Show answer</summary>
@@ -538,7 +538,7 @@
 
 </details>
 
-### 103.5.62 — How can Bash stop forwarding SIGHUP to an already running job?
+### 103.5.44 — How can Bash stop forwarding SIGHUP to an already running job?
 
 <details>
 <summary>Show answer</summary>
@@ -587,7 +587,7 @@
 
 </details>
 
-### 103.5.51 — Where are the user and system-wide tmux configuration files?
+### 103.5.48 — Where are the user and system-wide tmux configuration files?
 
 <details>
 <summary>Show answer</summary>
@@ -598,7 +598,7 @@
 
 </details>
 
-### 103.5.52 — Where are the user and system-wide GNU Screen configuration files?
+### 103.5.49 — Where are the user and system-wide GNU Screen configuration files?
 
 <details>
 <summary>Show answer</summary>
@@ -611,7 +611,7 @@
 
 </details>
 
-### 103.5.57 — In the tmux status line `[lpi] 0:start- 1:editor*`, which window is active?
+### 103.5.50 — In the tmux status line `[lpi] 0:start- 1:editor*`, which window is active?
 
 <details>
 <summary>Show answer</summary>

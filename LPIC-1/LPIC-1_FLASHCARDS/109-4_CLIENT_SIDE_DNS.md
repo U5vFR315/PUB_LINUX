@@ -44,7 +44,7 @@
 
 </details>
 
-### 109.4.05 — Configure NSS to check files before DNS.
+### 109.4.04 — Configure NSS to check files before DNS.
 
 <details>
 <summary>Show answer</summary>
@@ -55,7 +55,7 @@
 
 </details>
 
-### 109.4.06 — How do you check DNS before local host-file entries?
+### 109.4.05 — How do you check DNS before local host-file entries?
 
 <details>
 <summary>Show answer</summary>
@@ -66,7 +66,7 @@
 
 </details>
 
-### 109.4.07 — What does `[NOTFOUND=return]` mean in an NSS hosts line?
+### 109.4.06 — What does `[NOTFOUND=return]` mean in an NSS hosts line?
 
 <details>
 <summary>Show answer</summary>
@@ -77,7 +77,7 @@
 
 </details>
 
-### 109.4.08 — How do you map `nas` to `192.168.1.30` locally?
+### 109.4.07 — How do you map `nas` to `192.168.1.30` locally?
 
 <details>
 <summary>Show answer</summary>
@@ -88,7 +88,7 @@
 
 </details>
 
-### 109.4.14 — How do you test resolution through the system NSS path?
+### 109.4.08 — How do you test resolution through the system NSS path?
 
 <details>
 <summary>Show answer</summary>
@@ -99,7 +99,7 @@
 
 </details>
 
-### 109.4.15 — How do you query only the NSS files backend?
+### 109.4.09 — How do you query only the NSS files backend?
 
 <details>
 <summary>Show answer</summary>
@@ -114,7 +114,7 @@
 
 ## Resolver configuration
 
-### 109.4.09 — Configure a traditional resolver to use DNS server `192.168.1.1`.
+### 109.4.10 — Configure a traditional resolver to use DNS server `192.168.1.1`.
 
 <details>
 <summary>Show answer</summary>
@@ -125,7 +125,7 @@
 
 </details>
 
-### 109.4.10 — How do you configure DNS suffix search for short names?
+### 109.4.11 — How do you configure DNS suffix search for short names?
 
 <details>
 <summary>Show answer</summary>
@@ -136,7 +136,7 @@
 
 </details>
 
-### 109.4.11 — How many nameserver entries does the traditional glibc resolver use?
+### 109.4.12 — How many nameserver entries does the traditional glibc resolver use?
 
 <details>
 <summary>Show answer</summary>
@@ -147,7 +147,7 @@
 
 </details>
 
-### 109.4.12 — How do you set a two-second resolver timeout?
+### 109.4.13 — How do you set a two-second resolver timeout?
 
 <details>
 <summary>Show answer</summary>
@@ -158,7 +158,7 @@
 
 </details>
 
-### 109.4.13 — Why might manual edits to `/etc/resolv.conf` disappear?
+### 109.4.14 — Why might manual edits to `/etc/resolv.conf` disappear?
 
 <details>
 <summary>Show answer</summary>
@@ -169,7 +169,7 @@
 
 </details>
 
-### 109.4.32 — What does `options ndots:1` control?
+### 109.4.15 — What does `options ndots:1` control?
 
 <details>
 <summary>Show answer</summary>
@@ -294,7 +294,7 @@
 
 </details>
 
-### 109.4.31 — Which packages provide host and dig?
+### 109.4.26 — Which packages provide host and dig?
 
 <details>
 <summary>Show answer</summary>
@@ -305,7 +305,7 @@
 
 </details>
 
-### 109.4.33 — How do you force TCP DNS queries and follow delegation with dig?
+### 109.4.27 — How do you force TCP DNS queries and follow delegation with dig?
 
 <details>
 <summary>Show answer</summary>
@@ -320,7 +320,7 @@
 
 ## Systemd-resolved and DNS troubleshooting
 
-### 109.4.26 — What is systemd-resolved and what is its typical stub address?
+### 109.4.28 — What is systemd-resolved and what is its typical stub address?
 
 <details>
 <summary>Show answer</summary>
@@ -331,7 +331,7 @@
 
 </details>
 
-### 109.4.27 — Where can you configure global DNS servers for systemd-resolved?
+### 109.4.29 — Where can you configure global DNS servers for systemd-resolved?
 
 <details>
 <summary>Show answer</summary>
@@ -342,7 +342,7 @@
 
 </details>
 
-### 109.4.29 — Why might getent and host return different addresses for the same name?
+### 109.4.30 — Why might getent and host return different addresses for the same name?
 
 <details>
 <summary>Show answer</summary>
@@ -353,7 +353,7 @@
 
 </details>
 
-### 109.4.30 — Why might an FQDN resolve but its short name fail?
+### 109.4.31 — Why might an FQDN resolve but its short name fail?
 
 <details>
 <summary>Show answer</summary>
@@ -364,7 +364,7 @@
 
 </details>
 
-### 109.4.34 — How do you inspect systemd-resolved settings and query its resolver?
+### 109.4.32 — How do you inspect systemd-resolved settings and query its resolver?
 
 <details>
 <summary>Show answer</summary>
@@ -375,7 +375,7 @@
 
 </details>
 
-### 109.4.35 — How do you clear the systemd-resolved cache?
+### 109.4.33 — How do you clear the systemd-resolved cache?
 
 <details>
 <summary>Show answer</summary>

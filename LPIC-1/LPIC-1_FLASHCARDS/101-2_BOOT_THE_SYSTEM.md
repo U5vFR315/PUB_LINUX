@@ -36,7 +36,7 @@ Firmware → bootloader → kernel → init.
 
 </details>
 
-### 101.2.03 — What is POST?
+### 101.2.02 — What is POST?
 
 <details>
 <summary>Show answer</summary>
@@ -49,7 +49,7 @@ Firmware → bootloader → kernel → init.
 
 </details>
 
-### 101.2.04 — How does a traditional BIOS start Linux?
+### 101.2.03 — How does a traditional BIOS start Linux?
 
 <details>
 <summary>Show hint</summary>
@@ -69,7 +69,7 @@ Think of the first disk sector.
 
 </details>
 
-### 101.2.05 — How does UEFI locate the bootloader?
+### 101.2.04 — How does UEFI locate the bootloader?
 
 <details>
 <summary>Show hint</summary>
@@ -91,7 +91,7 @@ NVRAM and ESP.
 
 </details>
 
-### 101.2.06 — Where is the EFI System Partition commonly mounted on Debian?
+### 101.2.05 — Where is the EFI System Partition commonly mounted on Debian?
 
 <details>
 <summary>Show answer</summary>
@@ -106,7 +106,7 @@ NVRAM and ESP.
 
 </details>
 
-### 101.2.07 — What does UEFI Secure Boot do?
+### 101.2.06 — What does UEFI Secure Boot do?
 
 <details>
 <summary>Show answer</summary>
@@ -121,7 +121,7 @@ NVRAM and ESP.
 
 </details>
 
-### 101.2.39 — How can you check whether Linux booted in UEFI mode?
+### 101.2.07 — How can you check whether Linux booted in UEFI mode?
 
 <details>
 <summary>Show answer</summary>
@@ -306,7 +306,7 @@ One boot versus future boots.
 
 </details>
 
-### 101.2.36 — How do you regenerate the GRUB configuration on Debian or Ubuntu?
+### 101.2.19 — How do you regenerate the GRUB configuration on Debian or Ubuntu?
 
 <details>
 <summary>Show answer</summary>
@@ -321,7 +321,7 @@ One boot versus future boots.
 
 </details>
 
-### 101.2.40 — Which GRUB commands are used to manually select and start a Linux kernel?
+### 101.2.20 — Which GRUB commands are used to manually select and start a Linux kernel?
 
 <details>
 <summary>Show hint</summary>
@@ -343,7 +343,7 @@ Think of locating files, setting the root and loading the images.
 
 </details>
 
-### 101.2.41 — Which GRUB menu key opens the command line, and how do you return?
+### 101.2.21 — Which GRUB menu key opens the command line, and how do you return?
 
 <details>
 <summary>Show answer</summary>
@@ -362,7 +362,7 @@ Think of locating files, setting the root and loading the images.
 
 ## Kernel and initramfs
 
-### 101.2.19 — Why is an initramfs used during boot?
+### 101.2.22 — Why is an initramfs used during boot?
 
 <details>
 <summary>Show hint</summary>
@@ -382,7 +382,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.20 — What are the usual initramfs filenames on Debian and RHEL-family systems?
+### 101.2.23 — What are the usual initramfs filenames on Debian and RHEL-family systems?
 
 <details>
 <summary>Show answer</summary>
@@ -397,7 +397,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.35 — What is the usual filename of the Linux kernel image in `/boot`?
+### 101.2.24 — What is the usual filename of the Linux kernel image in `/boot`?
 
 <details>
 <summary>Show answer</summary>
@@ -412,7 +412,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.42 — What is the difference between initrd and initramfs?
+### 101.2.25 — What is the difference between initrd and initramfs?
 
 <details>
 <summary>Show answer</summary>
@@ -425,7 +425,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.43 — What happens when early userspace switches to the real root filesystem?
+### 101.2.26 — What happens when early userspace switches to the real root filesystem?
 
 <details>
 <summary>Show answer</summary>
@@ -442,7 +442,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 ## Init systems and boot completion
 
-### 101.2.22 — What is init and what is its PID?
+### 101.2.27 — What is init and what is its PID?
 
 <details>
 <summary>Show answer</summary>
@@ -457,7 +457,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.23 — How do SysVinit, Upstart and systemd differ?
+### 101.2.28 — How do SysVinit, Upstart and systemd differ?
 
 <details>
 <summary>Show answer</summary>
@@ -470,7 +470,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.24 — When is a normal Linux boot considered complete?
+### 101.2.29 — When is a normal Linux boot considered complete?
 
 <details>
 <summary>Show answer</summary>
@@ -483,7 +483,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.25 — Which component processes `/etc/fstab` during normal startup?
+### 101.2.30 — Which component processes `/etc/fstab` during normal startup?
 
 <details>
 <summary>Show answer</summary>
@@ -498,7 +498,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.38 — Which command shows systemd's configured default boot target?
+### 101.2.31 — Which command shows systemd's configured default boot target?
 
 <details>
 <summary>Show answer</summary>
@@ -513,7 +513,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.44 — Which files and directories are associated with SysVinit?
+### 101.2.32 — Which files and directories are associated with SysVinit?
 
 <details>
 <summary>Show answer</summary>
@@ -526,7 +526,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.45 — What is the difference between a systemd service unit and a target unit?
+### 101.2.33 — What is the difference between a systemd service unit and a target unit?
 
 <details>
 <summary>Show answer</summary>
@@ -545,7 +545,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 ## Boot logs and troubleshooting
 
-### 101.2.02 — What is the difference between `dmesg` and `journalctl`?
+### 101.2.34 — What is the difference between `dmesg` and `journalctl`?
 
 <details>
 <summary>Show answer</summary>
@@ -560,7 +560,7 @@ How can Linux read the root filesystem before its storage drivers are available?
 
 </details>
 
-### 101.2.21 — What does an `(initramfs)` emergency prompt usually indicate during boot?
+### 101.2.35 — What does an `(initramfs)` emergency prompt usually indicate during boot?
 
 <details>
 <summary>Show hint</summary>
@@ -582,7 +582,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.26 — Which command reads the current kernel ring buffer?
+### 101.2.36 — Which command reads the current kernel ring buffer?
 
 <details>
 <summary>Show answer</summary>
@@ -597,7 +597,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.27 — Which `dmesg` option clears the kernel ring buffer?
+### 101.2.37 — Which `dmesg` option clears the kernel ring buffer?
 
 <details>
 <summary>Show answer</summary>
@@ -610,7 +610,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.28 — Which command displays journal entries from the current boot?
+### 101.2.38 — Which command displays journal entries from the current boot?
 
 <details>
 <summary>Show answer</summary>
@@ -625,7 +625,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.29 — Which command displays kernel journal messages for the current boot?
+### 101.2.39 — Which command displays kernel journal messages for the current boot?
 
 <details>
 <summary>Show answer</summary>
@@ -640,7 +640,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.30 — How do you view journal messages from the previous boot?
+### 101.2.40 — How do you view journal messages from the previous boot?
 
 <details>
 <summary>Show answer</summary>
@@ -655,7 +655,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.31 — Which command lists all boot sessions available in the journal?
+### 101.2.41 — Which command lists all boot sessions available in the journal?
 
 <details>
 <summary>Show answer</summary>
@@ -668,7 +668,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.32 — How do you read the journal from another system mounted under `/mnt`?
+### 101.2.42 — How do you read the journal from another system mounted under `/mnt`?
 
 <details>
 <summary>Show answer</summary>
@@ -683,7 +683,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.33 — Where are persistent and volatile systemd journals stored?
+### 101.2.43 — Where are persistent and volatile systemd journals stored?
 
 <details>
 <summary>Show answer</summary>
@@ -696,7 +696,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.34 — Which traditional text log files may contain boot and system messages?
+### 101.2.44 — Which traditional text log files may contain boot and system messages?
 
 <details>
 <summary>Show answer</summary>
@@ -711,7 +711,7 @@ Which stage has already succeeded?
 
 </details>
 
-### 101.2.37 — Which `dmesg` options improve timestamp readability?
+### 101.2.45 — Which `dmesg` options improve timestamp readability?
 
 <details>
 <summary>Show answer</summary>

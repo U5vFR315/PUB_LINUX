@@ -91,7 +91,7 @@
 
 </details>
 
-### 108.1.35 — How do you set only the RTC to a specific date and time?
+### 108.1.08 — How do you set only the RTC to a specific date and time?
 
 <details>
 <summary>Show answer</summary>
@@ -102,7 +102,7 @@
 
 </details>
 
-### 108.1.37 — What is stored in /etc/adjtime?
+### 108.1.09 — What is stored in /etc/adjtime?
 
 <details>
 <summary>Show answer</summary>
@@ -118,7 +118,7 @@
 
 ## Setting and displaying time
 
-### 108.1.08 — How do you manually set the system date and time?
+### 108.1.10 — How do you manually set the system date and time?
 
 <details>
 <summary>Show answer</summary>
@@ -129,7 +129,7 @@
 
 </details>
 
-### 108.1.09 — What is the difference between date -d and date -s?
+### 108.1.11 — What is the difference between date -d and date -s?
 
 <details>
 <summary>Show answer</summary>
@@ -140,7 +140,7 @@
 
 </details>
 
-### 108.1.10 — How do you display seconds since the Unix epoch?
+### 108.1.12 — How do you display seconds since the Unix epoch?
 
 <details>
 <summary>Show answer</summary>
@@ -151,7 +151,7 @@
 
 </details>
 
-### 108.1.11 — How do you display the current time in UTC?
+### 108.1.13 — How do you display the current time in UTC?
 
 <details>
 <summary>Show answer</summary>
@@ -162,7 +162,7 @@
 
 </details>
 
-### 108.1.12 — How do you manually set time with timedatectl when network synchronization is enabled?
+### 108.1.14 — How do you manually set time with timedatectl when network synchronization is enabled?
 
 <details>
 <summary>Show answer</summary>
@@ -173,7 +173,7 @@
 
 </details>
 
-### 108.1.13 — How do you disable or enable automatic time synchronization with timedatectl?
+### 108.1.15 — How do you disable or enable automatic time synchronization with timedatectl?
 
 <details>
 <summary>Show answer</summary>
@@ -184,7 +184,7 @@
 
 </details>
 
-### 108.1.19 — How do you interpret the output of timedatectl status?
+### 108.1.16 — How do you interpret the output of timedatectl status?
 
 <details>
 <summary>Show answer</summary>
@@ -195,7 +195,7 @@
 
 </details>
 
-### 108.1.38 — How do you convert a Unix timestamp to a readable UTC date?
+### 108.1.17 — How do you convert a Unix timestamp to a readable UTC date?
 
 <details>
 <summary>Show answer</summary>
@@ -211,7 +211,7 @@
 
 ## Timezone configuration
 
-### 108.1.14 — How do you set the system timezone to Europe/Berlin?
+### 108.1.18 — How do you set the system timezone to Europe/Berlin?
 
 <details>
 <summary>Show answer</summary>
@@ -222,7 +222,7 @@
 
 </details>
 
-### 108.1.15 — How do you list supported timezone names?
+### 108.1.19 — How do you list supported timezone names?
 
 <details>
 <summary>Show answer</summary>
@@ -233,7 +233,7 @@
 
 </details>
 
-### 108.1.16 — What is the difference between /etc/localtime and /etc/timezone?
+### 108.1.20 — What is the difference between /etc/localtime and /etc/timezone?
 
 <details>
 <summary>Show answer</summary>
@@ -244,7 +244,7 @@
 
 </details>
 
-### 108.1.17 — How do you manually configure a timezone using a symbolic link?
+### 108.1.21 — How do you manually configure a timezone using a symbolic link?
 
 <details>
 <summary>Show answer</summary>
@@ -255,7 +255,7 @@
 
 </details>
 
-### 108.1.18 — Where are timezone data files stored?
+### 108.1.22 — Where are timezone data files stored?
 
 <details>
 <summary>Show answer</summary>
@@ -271,7 +271,7 @@
 
 ## NTP fundamentals and configuration
 
-### 108.1.20 — Which transport and port does NTP use?
+### 108.1.23 — Which transport and port does NTP use?
 
 <details>
 <summary>Show answer</summary>
@@ -282,7 +282,7 @@
 
 </details>
 
-### 108.1.21 — What is an NTP stratum?
+### 108.1.24 — What is an NTP stratum?
 
 <details>
 <summary>Show answer</summary>
@@ -293,7 +293,7 @@
 
 </details>
 
-### 108.1.22 — What is the difference between server and pool directives in NTP configuration?
+### 108.1.25 — What is the difference between server and pool directives in NTP configuration?
 
 <details>
 <summary>Show answer</summary>
@@ -304,7 +304,7 @@
 
 </details>
 
-### 108.1.23 — Where is classic ntpd configured?
+### 108.1.26 — Where is classic ntpd configured?
 
 <details>
 <summary>Show answer</summary>
@@ -315,7 +315,7 @@
 
 </details>
 
-### 108.1.24 — Where is chronyd configured?
+### 108.1.27 — Where is chronyd configured?
 
 <details>
 <summary>Show answer</summary>
@@ -326,7 +326,7 @@
 
 </details>
 
-### 108.1.25 — What is pool.ntp.org, and why use numbered pool hostnames?
+### 108.1.28 — What is pool.ntp.org, and why use numbered pool hostnames?
 
 <details>
 <summary>Show answer</summary>
@@ -337,7 +337,7 @@
 
 </details>
 
-### 108.1.26 — What is the difference between ntpd and ntpdate?
+### 108.1.29 — What is the difference between ntpd and ntpdate?
 
 <details>
 <summary>Show answer</summary>
@@ -348,7 +348,7 @@
 
 </details>
 
-### 108.1.27 — How do you perform a one-time synchronization using legacy ntpdate?
+### 108.1.30 — How do you perform a one-time synchronization using legacy ntpdate?
 
 <details>
 <summary>Show answer</summary>
@@ -359,7 +359,7 @@
 
 </details>
 
-### 108.1.28 — What does ntpq -p show, and what does an asterisk mean?
+### 108.1.31 — What does ntpq -p show, and what does an asterisk mean?
 
 <details>
 <summary>Show answer</summary>
@@ -370,7 +370,7 @@
 
 </details>
 
-### 108.1.36 — What are offset, delay and jitter in NTP?
+### 108.1.32 — What are offset, delay and jitter in NTP?
 
 <details>
 <summary>Show answer</summary>
@@ -381,7 +381,7 @@
 
 </details>
 
-### 108.1.39 — How do you configure chrony to serve time to an internal subnet?
+### 108.1.33 — How do you configure chrony to serve time to an internal subnet?
 
 <details>
 <summary>Show answer</summary>
@@ -397,7 +397,7 @@
 
 ## Chrony and systemd time synchronization
 
-### 108.1.29 — How do chronyd and chronyc differ?
+### 108.1.34 — How do chronyd and chronyc differ?
 
 <details>
 <summary>Show answer</summary>
@@ -408,7 +408,7 @@
 
 </details>
 
-### 108.1.30 — How do you check chrony's clock synchronization status?
+### 108.1.35 — How do you check chrony's clock synchronization status?
 
 <details>
 <summary>Show answer</summary>
@@ -419,7 +419,7 @@
 
 </details>
 
-### 108.1.31 — How do you list chrony's time sources?
+### 108.1.36 — How do you list chrony's time sources?
 
 <details>
 <summary>Show answer</summary>
@@ -430,7 +430,7 @@
 
 </details>
 
-### 108.1.32 — How do you force chrony to apply its remaining correction immediately?
+### 108.1.37 — How do you force chrony to apply its remaining correction immediately?
 
 <details>
 <summary>Show answer</summary>
@@ -441,7 +441,7 @@
 
 </details>
 
-### 108.1.33 — What is systemd-timesyncd?
+### 108.1.38 — What is systemd-timesyncd?
 
 <details>
 <summary>Show answer</summary>
@@ -452,7 +452,7 @@
 
 </details>
 
-### 108.1.34 — Which time services are commonly used by Debian and Red Hat systems?
+### 108.1.39 — Which time services are commonly used by Debian and Red Hat systems?
 
 <details>
 <summary>Show answer</summary>

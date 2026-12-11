@@ -39,7 +39,7 @@
 
 </details>
 
-### 105.1.04 — Why can creating `~/.bash_profile` make settings in `~/.profile` disappear?
+### 105.1.03 — Why can creating `~/.bash_profile` make settings in `~/.profile` disappear?
 
 <details>
 <summary>Show answer</summary>
@@ -50,7 +50,7 @@
 
 </details>
 
-### 105.1.05 — Which files does an interactive non-login Bash read?
+### 105.1.04 — Which files does an interactive non-login Bash read?
 
 <details>
 <summary>Show answer</summary>
@@ -63,7 +63,7 @@
 
 </details>
 
-### 105.1.09 — Which startup files does an ordinary non-interactive Bash script read?
+### 105.1.05 — Which startup files does an ordinary non-interactive Bash script read?
 
 <details>
 <summary>Show answer</summary>
@@ -76,7 +76,7 @@
 
 </details>
 
-### 105.1.10 — When does Bash execute `~/.bash_logout`?
+### 105.1.06 — When does Bash execute `~/.bash_logout`?
 
 <details>
 <summary>Show answer</summary>
@@ -87,7 +87,7 @@
 
 </details>
 
-### 105.1.34 — What does `echo "$0"` reveal about a login shell?
+### 105.1.07 — What does `echo "$0"` reveal about a login shell?
 
 <details>
 <summary>Show answer</summary>
@@ -98,7 +98,7 @@
 
 </details>
 
-### 105.1.43 — How can you reliably check whether Bash is a login or interactive shell?
+### 105.1.08 — How can you reliably check whether Bash is a login or interactive shell?
 
 <details>
 <summary>Show answer</summary>
@@ -114,7 +114,7 @@ shopt -q login_shell && echo "Login shell"
 
 </details>
 
-### 105.1.35 — How do `su - ben`, `su ben`, `sudo -i` and `sudo -s` differ?
+### 105.1.09 — How do `su - ben`, `su ben`, `sudo -i` and `sudo -s` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -125,7 +125,7 @@ shopt -q login_shell && echo "Login shell"
 
 </details>
 
-### 105.1.40 — Which shell types are typical for console logins, SSH and graphical terminals?
+### 105.1.10 — Which shell types are typical for console logins, SSH and graphical terminals?
 
 <details>
 <summary>Show answer</summary>
@@ -136,7 +136,7 @@ shopt -q login_shell && echo "Login shell"
 
 </details>
 
-### 105.1.41 — Whose password is normally requested by `su -` and `sudo -i`?
+### 105.1.11 — Whose password is normally requested by `su -` and `sudo -i`?
 
 <details>
 <summary>Show answer</summary>
@@ -234,7 +234,7 @@ echo "$SITE"
 
 ## Environment variables and command search path
 
-### 105.1.22 — What do `env`, `set` and `printenv` display?
+### 105.1.18 — What do `env`, `set` and `printenv` display?
 
 <details>
 <summary>Show answer</summary>
@@ -245,7 +245,7 @@ echo "$SITE"
 
 </details>
 
-### 105.1.44 — How do you create, export, unexport and remove a shell variable?
+### 105.1.19 — How do you create, export, unexport and remove a shell variable?
 
 <details>
 <summary>Show answer</summary>
@@ -265,7 +265,7 @@ unset SITE
 
 </details>
 
-### 105.1.45 — How can you run a command with a temporary or cleared environment?
+### 105.1.20 — How can you run a command with a temporary or cleared environment?
 
 <details>
 <summary>Show answer</summary>
@@ -281,7 +281,7 @@ env -i PATH=/usr/bin:/bin /usr/bin/env
 
 </details>
 
-### 105.1.18 — How do you append or prepend `$HOME/bin` to PATH without losing existing entries?
+### 105.1.21 — How do you append or prepend `$HOME/bin` to PATH without losing existing entries?
 
 <details>
 <summary>Show answer</summary>
@@ -292,7 +292,7 @@ env -i PATH=/usr/bin:/bin /usr/bin/env
 
 </details>
 
-### 105.1.19 — Why does the order of PATH entries matter?
+### 105.1.22 — Why does the order of PATH entries matter?
 
 <details>
 <summary>Show answer</summary>
@@ -303,7 +303,7 @@ env -i PATH=/usr/bin:/bin /usr/bin/env
 
 </details>
 
-### 105.1.20 — Why can `PATH=$HOME/bin` make `ls` fail, and how can you recover?
+### 105.1.23 — Why can `PATH=$HOME/bin` make `ls` fail, and how can you recover?
 
 <details>
 <summary>Show answer</summary>
@@ -314,7 +314,7 @@ env -i PATH=/usr/bin:/bin /usr/bin/env
 
 </details>
 
-### 105.1.21 — Why should `.` and empty PATH entries be avoided?
+### 105.1.24 — Why should `.` and empty PATH entries be avoided?
 
 <details>
 <summary>Show answer</summary>
@@ -325,7 +325,7 @@ env -i PATH=/usr/bin:/bin /usr/bin/env
 
 </details>
 
-### 105.1.38 — What do common Bash and session variables represent?
+### 105.1.25 — What do common Bash and session variables represent?
 
 <details>
 <summary>Show answer</summary>
@@ -336,7 +336,7 @@ env -i PATH=/usr/bin:/bin /usr/bin/env
 
 </details>
 
-### 105.1.50 — What do `PS1` and `PS2` control?
+### 105.1.26 — What do `PS1` and `PS2` control?
 
 <details>
 <summary>Show answer</summary>
@@ -359,7 +359,7 @@ PS2='> '
 
 ## Aliases
 
-### 105.1.23 — How do you define and inspect an alias?
+### 105.1.27 — How do you define and inspect an alias?
 
 <details>
 <summary>Show answer</summary>
@@ -370,7 +370,7 @@ PS2='> '
 
 </details>
 
-### 105.1.24 — How do you remove an alias?
+### 105.1.28 — How do you remove an alias?
 
 <details>
 <summary>Show answer</summary>
@@ -381,7 +381,7 @@ PS2='> '
 
 </details>
 
-### 105.1.25 — Where can aliases be stored persistently?
+### 105.1.29 — Where can aliases be stored persistently?
 
 <details>
 <summary>Show answer</summary>
@@ -392,7 +392,7 @@ PS2='> '
 
 </details>
 
-### 105.1.26 — How can you invoke `ls` without its alias?
+### 105.1.30 — How can you invoke `ls` without its alias?
 
 <details>
 <summary>Show answer</summary>
@@ -403,7 +403,7 @@ PS2='> '
 
 </details>
 
-### 105.1.27 — How do single and double quotes affect alias definitions?
+### 105.1.31 — How do single and double quotes affect alias definitions?
 
 <details>
 <summary>Show answer</summary>
@@ -420,7 +420,7 @@ alias later='echo $PWD'
 
 </details>
 
-### 105.1.28 — Why does `alias ls='ls -l'` not expand forever?
+### 105.1.32 — Why does `alias ls='ls -l'` not expand forever?
 
 <details>
 <summary>Show answer</summary>
@@ -431,7 +431,7 @@ alias later='echo $PWD'
 
 </details>
 
-### 105.1.49 — Are aliases expanded in non-interactive Bash scripts?
+### 105.1.33 — Are aliases expanded in non-interactive Bash scripts?
 
 <details>
 <summary>Show answer</summary>
@@ -447,7 +447,7 @@ alias later='echo $PWD'
 
 ## Shell functions
 
-### 105.1.29 — What are the two common Bash function definition forms?
+### 105.1.34 — What are the two common Bash function definition forms?
 
 <details>
 <summary>Show answer</summary>
@@ -458,7 +458,7 @@ alias later='echo $PWD'
 
 </details>
 
-### 105.1.30 — How do you write a function that prints its first argument?
+### 105.1.35 — How do you write a function that prints its first argument?
 
 <details>
 <summary>Show answer</summary>
@@ -469,7 +469,7 @@ alias later='echo $PWD'
 
 </details>
 
-### 105.1.31 — When is a function preferable to an alias?
+### 105.1.36 — When is a function preferable to an alias?
 
 <details>
 <summary>Show answer</summary>
@@ -487,7 +487,7 @@ mkcd project
 
 </details>
 
-### 105.1.32 — Can a Bash function change variables in its calling shell?
+### 105.1.37 — Can a Bash function change variables in its calling shell?
 
 <details>
 <summary>Show answer</summary>
@@ -498,7 +498,7 @@ mkcd project
 
 </details>
 
-### 105.1.46 — How do you restrict a variable to a Bash function?
+### 105.1.38 — How do you restrict a variable to a Bash function?
 
 <details>
 <summary>Show answer</summary>
@@ -516,7 +516,7 @@ echo "$count"  # 1
 
 </details>
 
-### 105.1.33 — How do you inspect and remove a function?
+### 105.1.39 — How do you inspect and remove a function?
 
 <details>
 <summary>Show answer</summary>
@@ -527,7 +527,7 @@ echo "$count"  # 1
 
 </details>
 
-### 105.1.47 — How can a Bash function be inherited by a child Bash?
+### 105.1.40 — How can a Bash function be inherited by a child Bash?
 
 <details>
 <summary>Show answer</summary>
@@ -551,7 +551,7 @@ bash -c greet
 
 ## Skeleton directories and new users
 
-### 105.1.36 — What is `/etc/skel`, and when is its content copied?
+### 105.1.41 — What is `/etc/skel`, and when is its content copied?
 
 <details>
 <summary>Show answer</summary>
@@ -562,7 +562,7 @@ bash -c greet
 
 </details>
 
-### 105.1.48 — How do you select an alternative skeleton directory for a new user?
+### 105.1.42 — How do you select an alternative skeleton directory for a new user?
 
 <details>
 <summary>Show answer</summary>

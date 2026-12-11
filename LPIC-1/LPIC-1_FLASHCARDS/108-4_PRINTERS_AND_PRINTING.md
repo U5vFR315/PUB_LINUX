@@ -78,7 +78,7 @@
 
 </details>
 
-### 108.4.23 — What is a PPD file?
+### 108.4.07 — What is a PPD file?
 
 <details>
 <summary>Show answer</summary>
@@ -89,7 +89,7 @@
 
 </details>
 
-### 108.4.28 — Which Debian package provides the Berkeley-compatible print commands?
+### 108.4.08 — Which Debian package provides the Berkeley-compatible print commands?
 
 <details>
 <summary>Show answer</summary>
@@ -100,7 +100,7 @@
 
 </details>
 
-### 108.4.29 — Which commands are Berkeley/LPD-compatible and which are System V-style?
+### 108.4.09 — Which commands are Berkeley/LPD-compatible and which are System V-style?
 
 <details>
 <summary>Show answer</summary>
@@ -116,7 +116,7 @@
 
 ## Submitting and managing print jobs
 
-### 108.4.07 — How do you print a file using the default queue?
+### 108.4.10 — How do you print a file using the default queue?
 
 <details>
 <summary>Show answer</summary>
@@ -127,7 +127,7 @@
 
 </details>
 
-### 108.4.08 — How do you print to a specific queue named WAREHOUSE using lpr or lp?
+### 108.4.11 — How do you print to a specific queue named WAREHOUSE using lpr or lp?
 
 <details>
 <summary>Show answer</summary>
@@ -138,7 +138,7 @@
 
 </details>
 
-### 108.4.10 — How do you request two printed copies?
+### 108.4.12 — How do you request two printed copies?
 
 <details>
 <summary>Show answer</summary>
@@ -149,7 +149,7 @@
 
 </details>
 
-### 108.4.11 — How is a CUPS job identifier represented?
+### 108.4.13 — How is a CUPS job identifier represented?
 
 <details>
 <summary>Show answer</summary>
@@ -160,7 +160,7 @@
 
 </details>
 
-### 108.4.12 — How do you inspect a print queue with lpq?
+### 108.4.14 — How do you inspect a print queue with lpq?
 
 <details>
 <summary>Show answer</summary>
@@ -171,7 +171,7 @@
 
 </details>
 
-### 108.4.13 — What does active mean in the Rank column of lpq?
+### 108.4.15 — What does active mean in the Rank column of lpq?
 
 <details>
 <summary>Show answer</summary>
@@ -182,7 +182,7 @@
 
 </details>
 
-### 108.4.14 — What does lpstat display, and how do you select different status views?
+### 108.4.16 — What does lpstat display, and how do you select different status views?
 
 <details>
 <summary>Show answer</summary>
@@ -193,7 +193,7 @@
 
 </details>
 
-### 108.4.16 — How do you cancel print job number 7 using lprm?
+### 108.4.17 — How do you cancel print job number 7 using lprm?
 
 <details>
 <summary>Show answer</summary>
@@ -204,7 +204,7 @@
 
 </details>
 
-### 108.4.17 — How do you cancel the job OFFICE-7 using System V syntax?
+### 108.4.18 — How do you cancel the job OFFICE-7 using System V syntax?
 
 <details>
 <summary>Show answer</summary>
@@ -215,7 +215,7 @@
 
 </details>
 
-### 108.4.18 — What does lprm - do, and why should you use it carefully?
+### 108.4.19 — What does lprm - do, and why should you use it carefully?
 
 <details>
 <summary>Show answer</summary>
@@ -226,7 +226,7 @@
 
 </details>
 
-### 108.4.19 — How do you move job WAREHOUSE-2 to queue OFFICE?
+### 108.4.20 — How do you move job WAREHOUSE-2 to queue OFFICE?
 
 <details>
 <summary>Show answer</summary>
@@ -237,7 +237,7 @@
 
 </details>
 
-### 108.4.30 — How do you hold and release an existing CUPS job?
+### 108.4.21 — How do you hold and release an existing CUPS job?
 
 <details>
 <summary>Show answer</summary>
@@ -248,7 +248,7 @@
 
 </details>
 
-### 108.4.31 — How do you print double-sided or select pages?
+### 108.4.22 — How do you print double-sided or select pages?
 
 <details>
 <summary>Show answer</summary>
@@ -264,7 +264,7 @@
 
 ## Printer administration and troubleshooting
 
-### 108.4.20 — How do you add and enable an IPP Everywhere queue?
+### 108.4.23 — How do you add and enable an IPP Everywhere queue?
 
 <details>
 <summary>Show answer</summary>
@@ -275,7 +275,7 @@
 
 </details>
 
-### 108.4.21 — How do you remove a configured print queue?
+### 108.4.24 — How do you remove a configured print queue?
 
 <details>
 <summary>Show answer</summary>
@@ -286,7 +286,7 @@
 
 </details>
 
-### 108.4.22 — What is the device URI of a print queue?
+### 108.4.25 — What is the device URI of a print queue?
 
 <details>
 <summary>Show answer</summary>
@@ -297,7 +297,7 @@
 
 </details>
 
-### 108.4.24 — How do you set a personal default printer versus a server default?
+### 108.4.26 — How do you set a personal default printer versus a server default?
 
 <details>
 <summary>Show answer</summary>
@@ -308,7 +308,7 @@
 
 </details>
 
-### 108.4.25 — What is the difference between rejecting jobs and disabling printing?
+### 108.4.27 — What is the difference between rejecting jobs and disabling printing?
 
 <details>
 <summary>Show answer</summary>
@@ -319,7 +319,7 @@
 
 </details>
 
-### 108.4.27 — What is a practical troubleshooting sequence when a printer does not print?
+### 108.4.28 — What is a practical troubleshooting sequence when a printer does not print?
 
 <details>
 <summary>Show answer</summary>
@@ -330,7 +330,7 @@
 
 </details>
 
-### 108.4.32 — How do you query or submit jobs to a remote CUPS server?
+### 108.4.29 — How do you query or submit jobs to a remote CUPS server?
 
 <details>
 <summary>Show answer</summary>
@@ -341,7 +341,7 @@
 
 </details>
 
-### 108.4.33 — Where are CUPS queued job files stored?
+### 108.4.30 — Where are CUPS queued job files stored?
 
 <details>
 <summary>Show answer</summary>

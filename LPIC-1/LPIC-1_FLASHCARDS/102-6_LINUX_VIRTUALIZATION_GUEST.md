@@ -154,7 +154,7 @@ Hypervisor integration.
 
 </details>
 
-### 102.6.20 — What is live migration?
+### 102.6.08 — What is live migration?
 
 <details>
 <summary>Show hint</summary>
@@ -172,7 +172,7 @@ Moving a running VM.
 
 </details>
 
-### 102.6.21 — Which command detects whether Linux runs in a VM or container?
+### 102.6.09 — Which command detects whether Linux runs in a VM or container?
 
 <details>
 <summary>Show hint</summary>
@@ -196,7 +196,7 @@ A systemd utility.
 
 ## Cloning and system identity
 
-### 102.6.08 — Which properties must be unique when cloning Linux guests?
+### 102.6.10 — Which properties must be unique when cloning Linux guests?
 
 <details>
 <summary>Show hint</summary>
@@ -216,7 +216,7 @@ Network and system identity.
 
 </details>
 
-### 102.6.09 — Where is the Linux machine ID stored?
+### 102.6.11 — Where is the Linux machine ID stored?
 
 <details>
 <summary>Show hint</summary>
@@ -238,7 +238,7 @@ A file directly under /etc.
 
 </details>
 
-### 102.6.10 — How is a fresh machine ID initialized on a cloned system?
+### 102.6.12 — How is a fresh machine ID initialized on a cloned system?
 
 <details>
 <summary>Show hint</summary>
@@ -258,7 +258,7 @@ systemd and traditional D-Bus tools.
 
 </details>
 
-### 102.6.11 — Why must cloned SSH servers have different host keys?
+### 102.6.13 — Why must cloned SSH servers have different host keys?
 
 <details>
 <summary>Show hint</summary>
@@ -276,7 +276,7 @@ Server authentication.
 
 </details>
 
-### 102.6.12 — Where are SSH server host keys stored?
+### 102.6.14 — Where are SSH server host keys stored?
 
 <details>
 <summary>Show hint</summary>
@@ -296,7 +296,7 @@ System-wide SSH configuration.
 
 </details>
 
-### 102.6.13 — How do you generate missing SSH host keys?
+### 102.6.15 — How do you generate missing SSH host keys?
 
 <details>
 <summary>Show hint</summary>
@@ -318,7 +318,7 @@ The uppercase option for all missing keys.
 
 </details>
 
-### 102.6.14 — How do SSH host keys differ from user keys?
+### 102.6.16 — How do SSH host keys differ from user keys?
 
 <details>
 <summary>Show hint</summary>
@@ -342,7 +342,7 @@ Server versus client authentication.
 
 ## Images and deployment
 
-### 102.6.15 — What are images and templates used for?
+### 102.6.17 — What are images and templates used for?
 
 <details>
 <summary>Show hint</summary>
@@ -362,7 +362,7 @@ Reusable deployment sources.
 
 </details>
 
-### 102.6.16 — How do you turn a template into an independent guest?
+### 102.6.18 — How do you turn a template into an independent guest?
 
 <details>
 <summary>Show hint</summary>
@@ -384,7 +384,7 @@ Copy, individualize, initialize.
 
 ## Cloud computing and cloud-init
 
-### 102.6.17 — What are the three core IaaS infrastructure components?
+### 102.6.19 — What are the three core IaaS infrastructure components?
 
 <details>
 <summary>Show hint</summary>
@@ -402,7 +402,7 @@ Compute, storage and connectivity.
 
 </details>
 
-### 102.6.18 — What does cloud-init do?
+### 102.6.20 — What does cloud-init do?
 
 <details>
 <summary>Show hint</summary>
@@ -422,7 +422,7 @@ Automated instance initialization.
 
 </details>
 
-### 102.6.19 — What is the first line of a cloud-config file?
+### 102.6.21 — What is the first line of a cloud-config file?
 
 <details>
 <summary>Show hint</summary>

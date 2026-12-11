@@ -57,7 +57,7 @@ When is library code incorporated?
 
 </details>
 
-### 102.3.05 — What is a SONAME?
+### 102.3.03 — What is a SONAME?
 
 <details>
 <summary>Show hint</summary>
@@ -79,7 +79,7 @@ Think of a stable runtime dependency name.
 
 </details>
 
-### 102.3.06 — What loads shared libraries when a dynamic ELF executable starts?
+### 102.3.04 — What loads shared libraries when a dynamic ELF executable starts?
 
 <details>
 <summary>Show answer</summary>
@@ -94,7 +94,7 @@ Think of a stable runtime dependency name.
 
 </details>
 
-### 102.3.19 — What is the sequence when a dynamically linked program starts?
+### 102.3.05 — What is the sequence when a dynamically linked program starts?
 
 <details>
 <summary>Show answer</summary>
@@ -109,7 +109,7 @@ Think of a stable runtime dependency name.
 
 </details>
 
-### 102.3.30 — Can a missing library major version be fixed by symlinking to an incompatible major version?
+### 102.3.06 — Can a missing library major version be fixed by symlinking to an incompatible major version?
 
 <details>
 <summary>Show answer</summary>
@@ -124,7 +124,7 @@ Think of a stable runtime dependency name.
 
 </details>
 
-### 102.3.31 — What is the difference between the linker name, SONAME and real library filename?
+### 102.3.07 — What is the difference between the linker name, SONAME and real library filename?
 
 <details>
 <summary>Show answer</summary>
@@ -143,7 +143,7 @@ Think of a stable runtime dependency name.
 
 ## Library locations and dependencies
 
-### 102.3.07 — Where are shared libraries typically stored on Linux?
+### 102.3.08 — Where are shared libraries typically stored on Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -158,7 +158,7 @@ Think of a stable runtime dependency name.
 
 </details>
 
-### 102.3.08 — Which directory commonly holds native 64-bit libraries on RHEL and Rocky Linux x86-64?
+### 102.3.09 — Which directory commonly holds native 64-bit libraries on RHEL and Rocky Linux x86-64?
 
 <details>
 <summary>Show answer</summary>
@@ -171,7 +171,7 @@ Think of a stable runtime dependency name.
 
 </details>
 
-### 102.3.03 — Which command lists shared-library dependencies of `/usr/bin/ls`?
+### 102.3.10 — Which command lists shared-library dependencies of `/usr/bin/ls`?
 
 <details>
 <summary>Show hint</summary>
@@ -193,7 +193,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.26 — Why does `ldd ls` usually fail, and how can you fix it?
+### 102.3.11 — Why does `ldd ls` usually fail, and how can you fix it?
 
 <details>
 <summary>Show answer</summary>
@@ -208,7 +208,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.04 — What does `=> not found` in `ldd` output mean?
+### 102.3.12 — What does `=> not found` in `ldd` output mean?
 
 <details>
 <summary>Show answer</summary>
@@ -223,7 +223,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.22 — What can `ldd` report for a statically linked executable?
+### 102.3.13 — What can `ldd` report for a statically linked executable?
 
 <details>
 <summary>Show answer</summary>
@@ -238,7 +238,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.23 — Why can `linux-vdso.so.1` and the loader appear without `=>` in `ldd` output?
+### 102.3.14 — Why can `linux-vdso.so.1` and the loader appear without `=>` in `ldd` output?
 
 <details>
 <summary>Show answer</summary>
@@ -251,7 +251,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.29 — Should you run `ldd` on an untrusted executable?
+### 102.3.15 — Should you run `ldd` on an untrusted executable?
 
 <details>
 <summary>Show answer</summary>
@@ -270,7 +270,7 @@ List dynamic dependencies.
 
 ## System-wide configuration and cache
 
-### 102.3.09 — Which file defines additional library search directories for `ldconfig`?
+### 102.3.16 — Which file defines additional library search directories for `ldconfig`?
 
 <details>
 <summary>Show answer</summary>
@@ -285,7 +285,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.10 — Where should an administrator register a custom library directory using a drop-in file?
+### 102.3.17 — Where should an administrator register a custom library directory using a drop-in file?
 
 <details>
 <summary>Show answer</summary>
@@ -300,7 +300,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.11 — What does `ldconfig` do?
+### 102.3.18 — What does `ldconfig` do?
 
 <details>
 <summary>Show answer</summary>
@@ -315,7 +315,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.12 — What is the difference between `ldd` and `ldconfig`?
+### 102.3.19 — What is the difference between `ldd` and `ldconfig`?
 
 <details>
 <summary>Show answer</summary>
@@ -328,7 +328,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.13 — What is `/etc/ld.so.cache`?
+### 102.3.20 — What is `/etc/ld.so.cache`?
 
 <details>
 <summary>Show answer</summary>
@@ -343,7 +343,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.14 — Which command applies changes to `/etc/ld.so.conf.d/app.conf`?
+### 102.3.21 — Which command applies changes to `/etc/ld.so.conf.d/app.conf`?
 
 <details>
 <summary>Show answer</summary>
@@ -356,7 +356,7 @@ List dynamic dependencies.
 
 </details>
 
-### 102.3.15 — How do you make `/opt/app/lib` available through the system-wide loader cache?
+### 102.3.22 — How do you make `/opt/app/lib` available through the system-wide loader cache?
 
 <details>
 <summary>Show hint</summary>
@@ -384,7 +384,7 @@ ldconfig -p | grep libapp
 
 </details>
 
-### 102.3.20 — Which option prints the current shared-library cache?
+### 102.3.23 — Which option prints the current shared-library cache?
 
 <details>
 <summary>Show answer</summary>
@@ -399,7 +399,7 @@ ldconfig -p | grep libapp
 
 </details>
 
-### 102.3.21 — What does `ldconfig -v` do?
+### 102.3.24 — What does `ldconfig -v` do?
 
 <details>
 <summary>Show answer</summary>
@@ -414,7 +414,7 @@ ldconfig -p | grep libapp
 
 </details>
 
-### 102.3.28 — How do you resolve a genuinely missing system shared library?
+### 102.3.25 — How do you resolve a genuinely missing system shared library?
 
 <details>
 <summary>Show answer</summary>
@@ -433,7 +433,7 @@ ldconfig -p | grep libapp
 
 ## Environment variables and runtime search order
 
-### 102.3.16 — How can you run `/opt/gruss/bin/gruss` once using `/opt/gruss/neu` as an additional library search directory?
+### 102.3.26 — How can you run `/opt/gruss/bin/gruss` once using `/opt/gruss/neu` as an additional library search directory?
 
 <details>
 <summary>Show answer</summary>
@@ -446,7 +446,7 @@ ldconfig -p | grep libapp
 
 </details>
 
-### 102.3.17 — Why might a standalone `LD_LIBRARY_PATH=...` assignment not affect the next command?
+### 102.3.27 — Why might a standalone `LD_LIBRARY_PATH=...` assignment not affect the next command?
 
 <details>
 <summary>Show answer</summary>
@@ -466,7 +466,7 @@ export LD_LIBRARY_PATH=/opt/gruss/lib
 
 </details>
 
-### 102.3.25 — How do you specify two library directories in `LD_LIBRARY_PATH`?
+### 102.3.28 — How do you specify two library directories in `LD_LIBRARY_PATH`?
 
 <details>
 <summary>Show answer</summary>
@@ -481,7 +481,7 @@ export LD_LIBRARY_PATH=/opt/gruss/lib
 
 </details>
 
-### 102.3.18 — What is the normal shared-library search order for a glibc ELF dependency without a slash in its name?
+### 102.3.29 — What is the normal shared-library search order for a glibc ELF dependency without a slash in its name?
 
 <details>
 <summary>Show hint</summary>
@@ -501,7 +501,7 @@ First distinguish the basic exam model from embedded search paths.
 
 </details>
 
-### 102.3.24 — Why might setting `LD_LIBRARY_PATH` in `~/.bashrc` not fix a systemd service?
+### 102.3.30 — Why might setting `LD_LIBRARY_PATH` in `~/.bashrc` not fix a systemd service?
 
 <details>
 <summary>Show answer</summary>
@@ -516,7 +516,7 @@ First distinguish the basic exam model from embedded search paths.
 
 </details>
 
-### 102.3.27 — How do you remove `LD_LIBRARY_PATH` from the current shell environment?
+### 102.3.31 — How do you remove `LD_LIBRARY_PATH` from the current shell environment?
 
 <details>
 <summary>Show answer</summary>

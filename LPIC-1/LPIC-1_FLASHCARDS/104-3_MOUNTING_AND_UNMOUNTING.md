@@ -121,7 +121,7 @@
 
 </details>
 
-### 104.3.44 — How do you check whether a directory is a mount point or identify the filesystem containing a path?
+### 104.3.10 — How do you check whether a directory is a mount point or identify the filesystem containing a path?
 
 <details>
 <summary>Show answer</summary>
@@ -132,7 +132,7 @@
 
 </details>
 
-### 104.3.45 — Which alternative to lsof identifies processes using an entire mounted filesystem?
+### 104.3.11 — Which alternative to lsof identifies processes using an entire mounted filesystem?
 
 <details>
 <summary>Show answer</summary>
@@ -143,7 +143,7 @@
 
 </details>
 
-### 104.3.46 — How do you expose an existing directory at another location without copying its contents?
+### 104.3.12 — How do you expose an existing directory at another location without copying its contents?
 
 <details>
 <summary>Show answer</summary>
@@ -154,7 +154,7 @@
 
 </details>
 
-### 104.3.47 — How do you mount a filesystem image stored in a regular file?
+### 104.3.13 — How do you mount a filesystem image stored in a regular file?
 
 <details>
 <summary>Show answer</summary>
@@ -165,7 +165,7 @@
 
 </details>
 
-### 104.3.48 — What is the difference between lazy and forced unmounting?
+### 104.3.14 — What is the difference between lazy and forced unmounting?
 
 <details>
 <summary>Show answer</summary>
@@ -180,7 +180,7 @@
 
 ## Mount options and removable media
 
-### 104.3.10 — Which traditional mount options are represented by `defaults`?
+### 104.3.15 — Which traditional mount options are represented by `defaults`?
 
 <details>
 <summary>Show answer</summary>
@@ -191,7 +191,7 @@
 
 </details>
 
-### 104.3.11 — What do `noexec`, `nosuid`, `nodev` and `noatime` do?
+### 104.3.16 — What do `noexec`, `nosuid`, `nodev` and `noatime` do?
 
 <details>
 <summary>Show answer</summary>
@@ -209,7 +209,7 @@
 
 </details>
 
-### 104.3.24 — What is the difference between `nouser`, `user` and `users`?
+### 104.3.17 — What is the difference between `nouser`, `user` and `users`?
 
 <details>
 <summary>Show answer</summary>
@@ -224,7 +224,7 @@
 
 </details>
 
-### 104.3.25 — Which security options are implied by `user` and `users`?
+### 104.3.18 — Which security options are implied by `user` and `users`?
 
 <details>
 <summary>Show answer</summary>
@@ -235,7 +235,7 @@
 
 </details>
 
-### 104.3.26 — Which fstab entry allows users to manually mount a VFAT stick labeled STICK?
+### 104.3.19 — Which fstab entry allows users to manually mount a VFAT stick labeled STICK?
 
 <details>
 <summary>Show answer</summary>
@@ -246,7 +246,7 @@
 
 </details>
 
-### 104.3.27 — Where are removable filesystems normally mounted, and what is `/mnt` for?
+### 104.3.20 — Where are removable filesystems normally mounted, and what is `/mnt` for?
 
 <details>
 <summary>Show answer</summary>
@@ -261,7 +261,7 @@
 
 ## Filesystem identification
 
-### 104.3.12 — Why prefer UUID or LABEL over `/dev/sdb1` in fstab?
+### 104.3.21 — Why prefer UUID or LABEL over `/dev/sdb1` in fstab?
 
 <details>
 <summary>Show answer</summary>
@@ -272,7 +272,7 @@
 
 </details>
 
-### 104.3.13 — How do you read the filesystem type, label and UUID of `/dev/sdb1`?
+### 104.3.22 — How do you read the filesystem type, label and UUID of `/dev/sdb1`?
 
 <details>
 <summary>Show answer</summary>
@@ -283,7 +283,7 @@
 
 </details>
 
-### 104.3.14 — How do you resolve a filesystem label or UUID to a device path?
+### 104.3.23 — How do you resolve a filesystem label or UUID to a device path?
 
 <details>
 <summary>Show answer</summary>
@@ -294,7 +294,7 @@
 
 </details>
 
-### 104.3.15 — How do you display the block device tree with filesystem identifiers and mount points?
+### 104.3.24 — How do you display the block device tree with filesystem identifiers and mount points?
 
 <details>
 <summary>Show answer</summary>
@@ -305,7 +305,7 @@
 
 </details>
 
-### 104.3.16 — How do you mount by filesystem label or UUID instead of a device path?
+### 104.3.25 — How do you mount by filesystem label or UUID instead of a device path?
 
 <details>
 <summary>Show answer</summary>
@@ -316,7 +316,7 @@
 
 </details>
 
-### 104.3.40 — Which persistent device symlinks can be used as mount sources?
+### 104.3.26 — Which persistent device symlinks can be used as mount sources?
 
 <details>
 <summary>Show answer</summary>
@@ -331,7 +331,7 @@
 
 ## Persistent mounting with fstab
 
-### 104.3.17 — What are the six fields in `/etc/fstab`?
+### 104.3.27 — What are the six fields in `/etc/fstab`?
 
 <details>
 <summary>Show answer</summary>
@@ -342,7 +342,7 @@
 
 </details>
 
-### 104.3.18 — What do the dump and pass fields in fstab mean?
+### 104.3.28 — What do the dump and pass fields in fstab mean?
 
 <details>
 <summary>Show answer</summary>
@@ -353,7 +353,7 @@
 
 </details>
 
-### 104.3.19 — Which fstab entry mounts an ext4 filesystem labeled data at `/mnt/data` on boot and enables checking?
+### 104.3.29 — Which fstab entry mounts an ext4 filesystem labeled data at `/mnt/data` on boot and enables checking?
 
 <details>
 <summary>Show answer</summary>
@@ -364,7 +364,7 @@
 
 </details>
 
-### 104.3.20 — How do you mount all eligible filesystems listed in fstab?
+### 104.3.30 — How do you mount all eligible filesystems listed in fstab?
 
 <details>
 <summary>Show answer</summary>
@@ -377,7 +377,7 @@
 
 </details>
 
-### 104.3.21 — What is a safe workflow for editing fstab on a systemd system?
+### 104.3.31 — What is a safe workflow for editing fstab on a systemd system?
 
 <details>
 <summary>Show answer</summary>
@@ -397,7 +397,7 @@ Review validation errors before proceeding. Check the resulting mounts with `fin
 
 </details>
 
-### 104.3.22 — How do you mount a single filesystem already configured in fstab?
+### 104.3.32 — How do you mount a single filesystem already configured in fstab?
 
 <details>
 <summary>Show answer</summary>
@@ -408,7 +408,7 @@ Review validation errors before proceeding. Check the resulting mounts with `fin
 
 </details>
 
-### 104.3.23 — How do `noauto` and `nofail` differ?
+### 104.3.33 — How do `noauto` and `nofail` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -441,7 +441,7 @@ Review validation errors before proceeding. Check the resulting mounts with `fin
 
 </details>
 
-### 104.3.41 — How do you validate fstab without performing mounts?
+### 104.3.36 — How do you validate fstab without performing mounts?
 
 <details>
 <summary>Show answer</summary>
@@ -456,7 +456,7 @@ Review validation errors before proceeding. Check the resulting mounts with `fin
 
 ## Systemd mount and automount units
 
-### 104.3.28 — How are systemd mount units named?
+### 104.3.37 — How are systemd mount units named?
 
 <details>
 <summary>Show answer</summary>
@@ -467,7 +467,7 @@ Review validation errors before proceeding. Check the resulting mounts with `fin
 
 </details>
 
-### 104.3.29 — Where do you place a custom mount unit for `/srv/backup`?
+### 104.3.38 — Where do you place a custom mount unit for `/srv/backup`?
 
 <details>
 <summary>Show answer</summary>
@@ -478,7 +478,7 @@ Review validation errors before proceeding. Check the resulting mounts with `fin
 
 </details>
 
-### 104.3.30 — What does a custom systemd mount unit contain?
+### 104.3.39 — What does a custom systemd mount unit contain?
 
 <details>
 <summary>Show answer</summary>
@@ -504,7 +504,7 @@ Avoid defining conflicting native units and fstab entries for the same target.
 
 </details>
 
-### 104.3.31 — How do you reload, start, enable and stop a custom mount unit?
+### 104.3.40 — How do you reload, start, enable and stop a custom mount unit?
 
 <details>
 <summary>Show answer</summary>
@@ -520,7 +520,7 @@ Avoid defining conflicting native units and fstab entries for the same target.
 
 </details>
 
-### 104.3.32 — What does a systemd `.automount` unit do?
+### 104.3.41 — What does a systemd `.automount` unit do?
 
 <details>
 <summary>Show answer</summary>

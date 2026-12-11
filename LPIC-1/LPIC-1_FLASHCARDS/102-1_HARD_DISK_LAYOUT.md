@@ -79,7 +79,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.38 — Where might a desktop automatically mount a USB drive labelled FOTOS for user anna?
+### 102.1.05 — Where might a desktop automatically mount a USB drive labelled FOTOS for user anna?
 
 <details>
 <summary>Show answer</summary>
@@ -92,7 +92,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.39 — Which directory is conventionally reserved for temporary manual mounts?
+### 102.1.06 — Which directory is conventionally reserved for temporary manual mounts?
 
 <details>
 <summary>Show answer</summary>
@@ -107,7 +107,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.42 — What is the home directory of the root user?
+### 102.1.07 — What is the home directory of the root user?
 
 <details>
 <summary>Show answer</summary>
@@ -120,7 +120,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.41 — Which command displays filesystem types, UUIDs and mount points for /dev/sda as a tree?
+### 102.1.08 — Which command displays filesystem types, UUIDs and mount points for /dev/sda as a tree?
 
 <details>
 <summary>Show answer</summary>
@@ -135,7 +135,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.43 — What is the difference between a partition, a filesystem and a mount point?
+### 102.1.09 — What is the difference between a partition, a filesystem and a mount point?
 
 <details>
 <summary>Show answer</summary>
@@ -154,7 +154,7 @@ Think of a filesystem attached to a directory.
 
 ## Partition planning and isolation
 
-### 102.1.05 — Why split a Linux installation across separate filesystems?
+### 102.1.10 — Why split a Linux installation across separate filesystems?
 
 <details>
 <summary>Show answer</summary>
@@ -167,7 +167,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.06 — Why is /home often placed on a separate filesystem?
+### 102.1.11 — Why is /home often placed on a separate filesystem?
 
 <details>
 <summary>Show answer</summary>
@@ -180,7 +180,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.07 — Why is a separate /var useful on mail, web and database servers?
+### 102.1.12 — Why is a separate /var useful on mail, web and database servers?
 
 <details>
 <summary>Show answer</summary>
@@ -195,7 +195,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.08 — What happens when the root filesystem runs out of space?
+### 102.1.13 — What happens when the root filesystem runs out of space?
 
 <details>
 <summary>Show answer</summary>
@@ -210,7 +210,7 @@ Think of a filesystem attached to a directory.
 
 </details>
 
-### 102.1.22 — How should disk layouts differ for a database server, a shared workstation and a laptop?
+### 102.1.14 — How should disk layouts differ for a database server, a shared workstation and a laptop?
 
 <details>
 <summary>Show hint</summary>
@@ -230,7 +230,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.44 — Which mount options can help restrict a separate data filesystem?
+### 102.1.15 — Which mount options can help restrict a separate data filesystem?
 
 <details>
 <summary>Show answer</summary>
@@ -245,7 +245,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.45 — What is the key partition-table difference between MBR and GPT?
+### 102.1.16 — What is the key partition-table difference between MBR and GPT?
 
 <details>
 <summary>Show answer</summary>
@@ -264,7 +264,7 @@ Which data grows fastest on each machine?
 
 ## Swap space
 
-### 102.1.09 — Is swap a normal filesystem, and does it need a mount point?
+### 102.1.17 — Is swap a normal filesystem, and does it need a mount point?
 
 <details>
 <summary>Show answer</summary>
@@ -277,7 +277,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.10 — How much swap should a Linux system with 4 GiB RAM have?
+### 102.1.18 — How much swap should a Linux system with 4 GiB RAM have?
 
 <details>
 <summary>Show answer</summary>
@@ -290,7 +290,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.11 — Why does hibernation affect swap sizing?
+### 102.1.19 — Why does hibernation affect swap sizing?
 
 <details>
 <summary>Show answer</summary>
@@ -303,7 +303,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.37 — What mount point and filesystem type are used for swap in /etc/fstab?
+### 102.1.20 — What mount point and filesystem type are used for swap in /etc/fstab?
 
 <details>
 <summary>Show answer</summary>
@@ -318,7 +318,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.46 — Which commands initialize, enable, disable and inspect swap?
+### 102.1.21 — Which commands initialize, enable, disable and inspect swap?
 
 <details>
 <summary>Show answer</summary>
@@ -337,7 +337,7 @@ Which data grows fastest on each machine?
 
 ## Boot partitions and firmware requirements
 
-### 102.1.12 — Which files are normally stored in /boot?
+### 102.1.22 — Which files are normally stored in /boot?
 
 <details>
 <summary>Show answer</summary>
@@ -352,7 +352,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.13 — When is a separate /boot filesystem needed?
+### 102.1.23 — When is a separate /boot filesystem needed?
 
 <details>
 <summary>Show answer</summary>
@@ -365,7 +365,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.14 — How should the size of /boot be chosen?
+### 102.1.24 — How should the size of /boot be chosen?
 
 <details>
 <summary>Show answer</summary>
@@ -380,7 +380,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.15 — Why did older systems place /boot near the start of the disk?
+### 102.1.25 — Why did older systems place /boot near the start of the disk?
 
 <details>
 <summary>Show answer</summary>
@@ -393,7 +393,7 @@ Which data grows fastest on each machine?
 
 </details>
 
-### 102.1.16 — What partition does GRUB need for a normal BIOS installation on a GPT disk?
+### 102.1.26 — What partition does GRUB need for a normal BIOS installation on a GPT disk?
 
 <details>
 <summary>Show hint</summary>
@@ -413,7 +413,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.17 — Where is the EFI System Partition commonly mounted on Linux?
+### 102.1.27 — Where is the EFI System Partition commonly mounted on Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -426,7 +426,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.18 — What is the GPT type code for an EFI System Partition in gdisk?
+### 102.1.28 — What is the GPT type code for an EFI System Partition in gdisk?
 
 <details>
 <summary>Show answer</summary>
@@ -439,7 +439,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.19 — What is the MBR partition type for an EFI System Partition?
+### 102.1.29 — What is the MBR partition type for an EFI System Partition?
 
 <details>
 <summary>Show answer</summary>
@@ -452,7 +452,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.20 — Which filesystem is normally used on the ESP, and what does it contain?
+### 102.1.30 — Which filesystem is normally used on the ESP, and what does it contain?
 
 <details>
 <summary>Show answer</summary>
@@ -467,7 +467,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.21 — Does a Windows/Linux UEFI dual-boot system require two ESPs?
+### 102.1.31 — Does a Windows/Linux UEFI dual-boot system require two ESPs?
 
 <details>
 <summary>Show answer</summary>
@@ -508,7 +508,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.36 — Where are GRUB 2 support files commonly located on Debian versus Red Hat-based systems?
+### 102.1.34 — Where are GRUB 2 support files commonly located on Debian versus Red Hat-based systems?
 
 <details>
 <summary>Show answer</summary>
@@ -521,7 +521,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.47 — Which boot partition is needed for BIOS/MBR, BIOS/GPT and UEFI/GPT?
+### 102.1.35 — Which boot partition is needed for BIOS/MBR, BIOS/GPT and UEFI/GPT?
 
 <details>
 <summary>Show answer</summary>
@@ -538,7 +538,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 ## Logical Volume Management (LVM)
 
-### 102.1.23 — What problem does LVM solve compared with fixed disk partitions?
+### 102.1.36 — What problem does LVM solve compared with fixed disk partitions?
 
 <details>
 <summary>Show answer</summary>
@@ -551,7 +551,7 @@ BIOS + GPT needs a place for GRUB core.img.
 
 </details>
 
-### 102.1.24 — What are PV, VG and LV in LVM?
+### 102.1.37 — What are PV, VG and LV in LVM?
 
 <details>
 <summary>Show hint</summary>
@@ -573,7 +573,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.25 — How large is an LV with 512 extents if each extent is 4 MiB?
+### 102.1.38 — How large is an LV with 512 extents if each extent is 4 MiB?
 
 <details>
 <summary>Show answer</summary>
@@ -586,7 +586,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.26 — What is the default LVM physical extent size?
+### 102.1.39 — What is the default LVM physical extent size?
 
 <details>
 <summary>Show answer</summary>
@@ -599,7 +599,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.27 — What is the /dev/mapper path for VG daten-vg and LV home?
+### 102.1.40 — What is the /dev/mapper path for VG daten-vg and LV home?
 
 <details>
 <summary>Show answer</summary>
@@ -612,7 +612,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.28 — What is the simpler LVM device path for VG daten-vg and LV home?
+### 102.1.41 — What is the simpler LVM device path for VG daten-vg and LV home?
 
 <details>
 <summary>Show answer</summary>
@@ -625,7 +625,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.29 — In which order should an LV and its filesystem be grown or shrunk?
+### 102.1.42 — In which order should an LV and its filesystem be grown or shrunk?
 
 <details>
 <summary>Show answer</summary>
@@ -640,7 +640,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.30 — What partition type identifies Linux LVM in MBR and gdisk?
+### 102.1.43 — What partition type identifies Linux LVM in MBR and gdisk?
 
 <details>
 <summary>Show answer</summary>
@@ -653,7 +653,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.34 — How can you grow an LV when its VG has no free extents?
+### 102.1.44 — How can you grow an LV when its VG has no free extents?
 
 <details>
 <summary>Show answer</summary>
@@ -668,7 +668,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.48 — Which commands show LVM physical volumes, volume groups and logical volumes?
+### 102.1.45 — Which commands show LVM physical volumes, volume groups and logical volumes?
 
 <details>
 <summary>Show answer</summary>
@@ -683,7 +683,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.49 — Which commands create the three basic LVM layers?
+### 102.1.46 — Which commands create the three basic LVM layers?
 
 <details>
 <summary>Show answer</summary>
@@ -698,7 +698,7 @@ Physical storage, shared pool, logical device.
 
 </details>
 
-### 102.1.50 — Does a linear LVM volume spanning multiple disks protect against a disk failure?
+### 102.1.47 — Does a linear LVM volume spanning multiple disks protect against a disk failure?
 
 <details>
 <summary>Show answer</summary>

@@ -39,7 +39,7 @@
 
 </details>
 
-### 104.7.43 — How does the FHS classify data as static, variable, shareable or unshareable?
+### 104.7.03 — How does the FHS classify data as static, variable, shareable or unshareable?
 
 <details>
 <summary>Show answer</summary>
@@ -61,7 +61,7 @@
 
 </details>
 
-### 104.7.10 — What is the difference between `/`, `/root` and `/home`?
+### 104.7.05 — What is the difference between `/`, `/root` and `/home`?
 
 <details>
 <summary>Show answer</summary>
@@ -72,7 +72,7 @@
 
 </details>
 
-### 104.7.13 — Where do boot files, device nodes and service data belong?
+### 104.7.06 — Where do boot files, device nodes and service data belong?
 
 <details>
 <summary>Show answer</summary>
@@ -83,7 +83,7 @@
 
 </details>
 
-### 104.7.09 — What are `/proc` and `/sys`?
+### 104.7.07 — What are `/proc` and `/sys`?
 
 <details>
 <summary>Show answer</summary>
@@ -94,7 +94,7 @@
 
 </details>
 
-### 104.7.40 — Where are essential shared libraries and loadable kernel modules located?
+### 104.7.08 — Where are essential shared libraries and loadable kernel modules located?
 
 <details>
 <summary>Show answer</summary>
@@ -105,7 +105,7 @@
 
 </details>
 
-### 104.7.37 — How does `/dev` differ from `/sys` and `/media`?
+### 104.7.09 — How does `/dev` differ from `/sys` and `/media`?
 
 <details>
 <summary>Show answer</summary>
@@ -120,7 +120,7 @@
 
 ## Placing software and service data
 
-### 104.7.05 — Where should locally installed software and self-contained add-on packages go?
+### 104.7.10 — Where should locally installed software and self-contained add-on packages go?
 
 <details>
 <summary>Show answer</summary>
@@ -131,7 +131,7 @@
 
 </details>
 
-### 104.7.06 — Where should an administrator install a locally written command for all users?
+### 104.7.11 — Where should an administrator install a locally written command for all users?
 
 <details>
 <summary>Show answer</summary>
@@ -142,7 +142,7 @@
 
 </details>
 
-### 104.7.44 — What belongs in `/usr/bin`, `/usr/sbin`, `/usr/lib`, `/usr/include` and `/usr/share`?
+### 104.7.12 — What belongs in `/usr/bin`, `/usr/sbin`, `/usr/lib`, `/usr/include` and `/usr/share`?
 
 <details>
 <summary>Show answer</summary>
@@ -159,7 +159,7 @@
 
 </details>
 
-### 104.7.45 — Where should configuration and variable data for an add-on package in `/opt/acme` go?
+### 104.7.13 — Where should configuration and variable data for an add-on package in `/opt/acme` go?
 
 <details>
 <summary>Show answer</summary>
@@ -170,7 +170,7 @@
 
 </details>
 
-### 104.7.11 — Where are manual pages and package documentation normally installed?
+### 104.7.14 — Where are manual pages and package documentation normally installed?
 
 <details>
 <summary>Show answer</summary>
@@ -181,7 +181,7 @@
 
 </details>
 
-### 104.7.35 — What distinguishes `/srv` from `/var/lib`?
+### 104.7.15 — What distinguishes `/srv` from `/var/lib`?
 
 <details>
 <summary>Show answer</summary>
@@ -196,7 +196,7 @@
 
 ## Variable data and mount locations
 
-### 104.7.03 — Where are system log files normally stored?
+### 104.7.16 — Where are system log files normally stored?
 
 <details>
 <summary>Show answer</summary>
@@ -207,7 +207,7 @@
 
 </details>
 
-### 104.7.07 — What distinguishes `/tmp`, `/var/tmp` and `/run`?
+### 104.7.17 — What distinguishes `/tmp`, `/var/tmp` and `/run`?
 
 <details>
 <summary>Show answer</summary>
@@ -220,7 +220,7 @@
 
 </details>
 
-### 104.7.08 — What distinguishes `/media` from `/mnt`?
+### 104.7.18 — What distinguishes `/media` from `/mnt`?
 
 <details>
 <summary>Show answer</summary>
@@ -231,7 +231,7 @@
 
 </details>
 
-### 104.7.12 — What belongs in `/var/spool`, `/var/cache` and `/var/lib`?
+### 104.7.19 — What belongs in `/var/spool`, `/var/cache` and `/var/lib`?
 
 <details>
 <summary>Show answer</summary>
@@ -246,7 +246,7 @@
 
 ## Finding files with find
 
-### 104.7.14 — How do you find regular files under `/home` owned by user `alex`?
+### 104.7.20 — How do you find regular files under `/home` owned by user `alex`?
 
 <details>
 <summary>Show answer</summary>
@@ -257,7 +257,7 @@
 
 </details>
 
-### 104.7.15 — What is the difference between `-perm 644`, `-perm -644` and `-perm /022`?
+### 104.7.21 — What is the difference between `-perm 644`, `-perm -644` and `-perm /022`?
 
 <details>
 <summary>Show answer</summary>
@@ -270,7 +270,7 @@
 
 </details>
 
-### 104.7.16 — How do you find regular files with SUID set?
+### 104.7.22 — How do you find regular files with SUID set?
 
 <details>
 <summary>Show answer</summary>
@@ -283,7 +283,7 @@
 
 </details>
 
-### 104.7.17 — What does `find -xdev` do?
+### 104.7.23 — What does `find -xdev` do?
 
 <details>
 <summary>Show answer</summary>
@@ -294,7 +294,7 @@
 
 </details>
 
-### 104.7.46 — How do you find regular configuration files by name, ignoring case?
+### 104.7.24 — How do you find regular configuration files by name, ignoring case?
 
 <details>
 <summary>Show answer</summary>
@@ -305,7 +305,7 @@
 
 </details>
 
-### 104.7.47 — How do you find log files larger than 100 MiB, modified within the last seven 24-hour periods?
+### 104.7.25 — How do you find log files larger than 100 MiB, modified within the last seven 24-hour periods?
 
 <details>
 <summary>Show answer</summary>
@@ -320,7 +320,7 @@
 
 ## Indexed searches with locate and updatedb
 
-### 104.7.18 — How does `locate` differ from `find`?
+### 104.7.26 — How does `locate` differ from `find`?
 
 <details>
 <summary>Show answer</summary>
@@ -331,7 +331,7 @@
 
 </details>
 
-### 104.7.19 — How do you refresh the system-wide locate database?
+### 104.7.27 — How do you refresh the system-wide locate database?
 
 <details>
 <summary>Show answer</summary>
@@ -342,7 +342,7 @@
 
 </details>
 
-### 104.7.20 — Why might `locate` miss a newly created file?
+### 104.7.28 — Why might `locate` miss a newly created file?
 
 <details>
 <summary>Show answer</summary>
@@ -353,7 +353,7 @@
 
 </details>
 
-### 104.7.21 — Which four settings control exclusions in `/etc/updatedb.conf`?
+### 104.7.29 — Which four settings control exclusions in `/etc/updatedb.conf`?
 
 <details>
 <summary>Show answer</summary>
@@ -369,7 +369,7 @@
 
 </details>
 
-### 104.7.41 — Which configuration file controls the paths and filesystem types indexed by updatedb?
+### 104.7.30 — Which configuration file controls the paths and filesystem types indexed by updatedb?
 
 <details>
 <summary>Show answer</summary>
@@ -380,7 +380,7 @@
 
 </details>
 
-### 104.7.24 — How do you search the locate database for `readme`, ignoring case?
+### 104.7.31 — How do you search the locate database for `readme`, ignoring case?
 
 <details>
 <summary>Show answer</summary>
@@ -391,7 +391,7 @@
 
 </details>
 
-### 104.7.25 — What do `locate -e` and `locate -c` do?
+### 104.7.32 — What do `locate -e` and `locate -c` do?
 
 <details>
 <summary>Show answer</summary>
@@ -402,7 +402,7 @@
 
 </details>
 
-### 104.7.30 — Where are locate databases commonly stored?
+### 104.7.33 — Where are locate databases commonly stored?
 
 <details>
 <summary>Show answer</summary>
@@ -413,7 +413,7 @@
 
 </details>
 
-### 104.7.48 — How do you restrict a locate search to the basename rather than the complete path?
+### 104.7.34 — How do you restrict a locate search to the basename rather than the complete path?
 
 <details>
 <summary>Show answer</summary>
@@ -428,7 +428,7 @@
 
 ## Finding commands and documentation
 
-### 104.7.26 — What distinguishes `which`, `type` and `whereis`?
+### 104.7.35 — What distinguishes `which`, `type` and `whereis`?
 
 <details>
 <summary>Show answer</summary>
@@ -439,7 +439,7 @@
 
 </details>
 
-### 104.7.27 — How do you use whereis to locate only man pages, binaries or source files?
+### 104.7.36 — How do you use whereis to locate only man pages, binaries or source files?
 
 <details>
 <summary>Show answer</summary>
@@ -450,7 +450,7 @@
 
 </details>
 
-### 104.7.28 — How do you list all PATH matches for `passwd` rather than only the first?
+### 104.7.37 — How do you list all PATH matches for `passwd` rather than only the first?
 
 <details>
 <summary>Show answer</summary>
@@ -461,7 +461,7 @@
 
 </details>
 
-### 104.7.29 — What does `type -t` output in Bash?
+### 104.7.38 — What does `type -t` output in Bash?
 
 <details>
 <summary>Show answer</summary>

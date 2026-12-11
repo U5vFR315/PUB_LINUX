@@ -106,7 +106,7 @@
 
 </details>
 
-### 104.5.14 — What is the difference between `Permission denied` and `Operation not permitted`?
+### 104.5.09 — What is the difference between `Permission denied` and `Operation not permitted`?
 
 <details>
 <summary>Show answer</summary>
@@ -119,7 +119,7 @@
 
 </details>
 
-### 104.5.42 — Why is membership in the `disk` group security-sensitive?
+### 104.5.10 — Why is membership in the `disk` group security-sensitive?
 
 <details>
 <summary>Show answer</summary>
@@ -130,7 +130,7 @@
 
 </details>
 
-### 104.5.44 — Where are a file’s owner, group and mode stored?
+### 104.5.11 — Where are a file’s owner, group and mode stored?
 
 <details>
 <summary>Show answer</summary>
@@ -141,7 +141,7 @@
 
 </details>
 
-### 104.5.47 — How do you display both numeric and symbolic permissions, owner and group?
+### 104.5.12 — How do you display both numeric and symbolic permissions, owner and group?
 
 <details>
 <summary>Show answer</summary>
@@ -157,7 +157,7 @@
 
 ## Changing permissions with chmod
 
-### 104.5.09 — How do you add group write permission without changing other permissions?
+### 104.5.13 — How do you add group write permission without changing other permissions?
 
 <details>
 <summary>Show answer</summary>
@@ -168,7 +168,7 @@
 
 </details>
 
-### 104.5.10 — How do you remove all ordinary permissions for others?
+### 104.5.14 — How do you remove all ordinary permissions for others?
 
 <details>
 <summary>Show answer</summary>
@@ -179,7 +179,7 @@
 
 </details>
 
-### 104.5.11 — How do `chmod a=r` and `chmod a+r` differ?
+### 104.5.15 — How do `chmod a=r` and `chmod a+r` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -190,7 +190,7 @@
 
 </details>
 
-### 104.5.12 — What permissions does mode `640` represent?
+### 104.5.16 — What permissions does mode `640` represent?
 
 <details>
 <summary>Show answer</summary>
@@ -201,7 +201,7 @@
 
 </details>
 
-### 104.5.13 — How do you set `rwxr-x---` on `archive` using octal notation?
+### 104.5.17 — How do you set `rwxr-x---` on `archive` using octal notation?
 
 <details>
 <summary>Show answer</summary>
@@ -212,7 +212,7 @@
 
 </details>
 
-### 104.5.15 — How do you recursively remove group and other access from `archive`?
+### 104.5.18 — How do you recursively remove group and other access from `archive`?
 
 <details>
 <summary>Show answer</summary>
@@ -223,7 +223,7 @@
 
 </details>
 
-### 104.5.46 — How does `chmod +x script.sh` differ from `chmod a+x script.sh`?
+### 104.5.19 — How does `chmod +x script.sh` differ from `chmod a+x script.sh`?
 
 <details>
 <summary>Show answer</summary>
@@ -234,7 +234,7 @@
 
 </details>
 
-### 104.5.48 — How do you grant group read and directory traversal recursively without making ordinary non-executable files executable?
+### 104.5.20 — How do you grant group read and directory traversal recursively without making ordinary non-executable files executable?
 
 <details>
 <summary>Show answer</summary>
@@ -247,7 +247,7 @@
 
 </details>
 
-### 104.5.49 — How do you copy permission bits from an existing file without copying its contents?
+### 104.5.21 — How do you copy permission bits from an existing file without copying its contents?
 
 <details>
 <summary>Show answer</summary>
@@ -263,7 +263,7 @@
 
 ## Ownership and group access
 
-### 104.5.16 — How do you change only the owner of `report.txt` to `ben`?
+### 104.5.22 — How do you change only the owner of `report.txt` to `ben`?
 
 <details>
 <summary>Show answer</summary>
@@ -274,7 +274,7 @@
 
 </details>
 
-### 104.5.17 — What are the four common `chown` forms?
+### 104.5.23 — What are the four common `chown` forms?
 
 <details>
 <summary>Show answer</summary>
@@ -285,7 +285,7 @@
 
 </details>
 
-### 104.5.18 — How do you change only the group of `report.txt` to `project` with the dedicated command?
+### 104.5.24 — How do you change only the group of `report.txt` to `project` with the dedicated command?
 
 <details>
 <summary>Show answer</summary>
@@ -296,7 +296,7 @@
 
 </details>
 
-### 104.5.19 — Which groups may an ordinary file owner assign to their file?
+### 104.5.25 — Which groups may an ordinary file owner assign to their file?
 
 <details>
 <summary>Show answer</summary>
@@ -307,7 +307,7 @@
 
 </details>
 
-### 104.5.20 — How can Anna allow members of `project` to read `plan.txt` but deny access to others?
+### 104.5.26 — How can Anna allow members of `project` to read `plan.txt` but deny access to others?
 
 <details>
 <summary>Show answer</summary>
@@ -318,7 +318,7 @@
 
 </details>
 
-### 104.5.21 — How do you inspect the groups of user `ben` and the group record for `project`?
+### 104.5.27 — How do you inspect the groups of user `ben` and the group record for `project`?
 
 <details>
 <summary>Show answer</summary>
@@ -329,7 +329,7 @@
 
 </details>
 
-### 104.5.43 — Where are local group definitions stored?
+### 104.5.28 — Where are local group definitions stored?
 
 <details>
 <summary>Show answer</summary>
@@ -345,7 +345,7 @@
 
 ## Default permissions and umask
 
-### 104.5.22 — How does umask `022` produce file mode `644` and directory mode `755`?
+### 104.5.29 — How does umask `022` produce file mode `644` and directory mode `755`?
 
 <details>
 <summary>Show answer</summary>
@@ -356,7 +356,7 @@
 
 </details>
 
-### 104.5.23 — What modes result from umask `027` for typical new files and directories?
+### 104.5.30 — What modes result from umask `027` for typical new files and directories?
 
 <details>
 <summary>Show answer</summary>
@@ -367,7 +367,7 @@
 
 </details>
 
-### 104.5.24 — How do you set private default permissions of `600` for files and `700` for directories?
+### 104.5.31 — How do you set private default permissions of `600` for files and `700` for directories?
 
 <details>
 <summary>Show answer</summary>
@@ -378,7 +378,7 @@
 
 </details>
 
-### 104.5.25 — How do you display the current umask in symbolic form?
+### 104.5.32 — How do you display the current umask in symbolic form?
 
 <details>
 <summary>Show answer</summary>
@@ -389,7 +389,7 @@
 
 </details>
 
-### 104.5.26 — How long does a setting such as `umask 027` apply?
+### 104.5.33 — How long does a setting such as `umask 027` apply?
 
 <details>
 <summary>Show answer</summary>
@@ -405,7 +405,7 @@
 
 ## Special permissions and security
 
-### 104.5.27 — What does SUID do on a root-owned executable such as `/usr/bin/passwd`?
+### 104.5.34 — What does SUID do on a root-owned executable such as `/usr/bin/passwd`?
 
 <details>
 <summary>Show answer</summary>
@@ -418,7 +418,7 @@
 
 </details>
 
-### 104.5.28 — What does SGID do on an executable and on a directory?
+### 104.5.35 — What does SGID do on an executable and on a directory?
 
 <details>
 <summary>Show answer</summary>
@@ -429,7 +429,7 @@
 
 </details>
 
-### 104.5.29 — What does the sticky bit do on `/tmp`, and what is its usual mode?
+### 104.5.36 — What does the sticky bit do on `/tmp`, and what is its usual mode?
 
 <details>
 <summary>Show answer</summary>
@@ -440,7 +440,7 @@
 
 </details>
 
-### 104.5.30 — How do you set or remove SGID on directory `team` symbolically?
+### 104.5.37 — How do you set or remove SGID on directory `team` symbolically?
 
 <details>
 <summary>Show answer</summary>
@@ -451,7 +451,7 @@
 
 </details>
 
-### 104.5.31 — How do you set or remove the sticky bit symbolically?
+### 104.5.38 — How do you set or remove the sticky bit symbolically?
 
 <details>
 <summary>Show answer</summary>
@@ -462,7 +462,7 @@
 
 </details>
 
-### 104.5.32 — What do the modes `4755`, `2770`, `1777` and `3770` mean?
+### 104.5.39 — What do the modes `4755`, `2770`, `1777` and `3770` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -473,7 +473,7 @@
 
 </details>
 
-### 104.5.33 — What is the difference between lowercase `s`/`t` and uppercase `S`/`T` in `ls -l`?
+### 104.5.40 — What is the difference between lowercase `s`/`t` and uppercase `S`/`T` in `ls -l`?
 
 <details>
 <summary>Show answer</summary>
@@ -484,7 +484,7 @@
 
 </details>
 
-### 104.5.34 — How do you set SUID and mode `755` on an executable named `tool`?
+### 104.5.41 — How do you set SUID and mode `755` on an executable named `tool`?
 
 <details>
 <summary>Show answer</summary>
@@ -495,7 +495,7 @@
 
 </details>
 
-### 104.5.38 — Which special permission changes execution identity, group inheritance or deletion rules?
+### 104.5.42 — Which special permission changes execution identity, group inheritance or deletion rules?
 
 <details>
 <summary>Show answer</summary>
@@ -506,7 +506,7 @@
 
 </details>
 
-### 104.5.50 — How can you find SUID or SGID regular files for a local permission audit?
+### 104.5.43 — How can you find SUID or SGID regular files for a local permission audit?
 
 <details>
 <summary>Show answer</summary>
@@ -517,7 +517,7 @@
 
 </details>
 
-### 104.5.51 — How do you explicitly clear SUID and SGID on a directory with GNU chmod?
+### 104.5.44 — How do you explicitly clear SUID and SGID on a directory with GNU chmod?
 
 <details>
 <summary>Show answer</summary>

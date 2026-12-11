@@ -46,7 +46,7 @@
 
 </details>
 
-### 103.6.31 — How do normal and real-time scheduling differ, and what is preemption?
+### 103.6.04 — How do normal and real-time scheduling differ, and what is preemption?
 
 <details>
 <summary>Show answer</summary>
@@ -63,7 +63,7 @@
 
 ## Starting commands with nice
 
-### 103.6.04 — How do you start ./backup.sh with the lowest normal scheduling priority, assuming current nice is 0?
+### 103.6.05 — How do you start ./backup.sh with the lowest normal scheduling priority, assuming current nice is 0?
 
 <details>
 <summary>Show answer</summary>
@@ -74,7 +74,7 @@
 
 </details>
 
-### 103.6.05 — What does nice COMMAND do without an explicit adjustment?
+### 103.6.06 — What does nice COMMAND do without an explicit adjustment?
 
 <details>
 <summary>Show answer</summary>
@@ -85,7 +85,7 @@
 
 </details>
 
-### 103.6.06 — What is the difference between nice -5 COMMAND and nice --5 COMMAND?
+### 103.6.07 — What is the difference between nice -5 COMMAND and nice --5 COMMAND?
 
 <details>
 <summary>Show answer</summary>
@@ -96,7 +96,7 @@
 
 </details>
 
-### 103.6.07 — What does nice display when called without a command?
+### 103.6.08 — What does nice display when called without a command?
 
 <details>
 <summary>Show answer</summary>
@@ -107,7 +107,7 @@
 
 </details>
 
-### 103.6.08 — What happens if GNU nice cannot apply a negative adjustment due to insufficient privileges?
+### 103.6.09 — What happens if GNU nice cannot apply a negative adjustment due to insufficient privileges?
 
 <details>
 <summary>Show answer</summary>
@@ -120,7 +120,7 @@
 
 </details>
 
-### 103.6.09 — A shell at nice 0 starts nice -n 10 ./backup.sh. What nice value do its child processes inherit?
+### 103.6.10 — A shell at nice 0 starts nice -n 10 ./backup.sh. What nice value do its child processes inherit?
 
 <details>
 <summary>Show answer</summary>
@@ -131,7 +131,7 @@
 
 </details>
 
-### 103.6.17 — How do you start ./service at nice -20 from a shell at nice 0 with sufficient privileges?
+### 103.6.11 — How do you start ./service at nice -20 from a shell at nice 0 with sufficient privileges?
 
 <details>
 <summary>Show answer</summary>
@@ -148,7 +148,7 @@
 
 ## Changing running processes with renice
 
-### 103.6.10 — How do you set the nice value of PID 2345 to 10?
+### 103.6.12 — How do you set the nice value of PID 2345 to 10?
 
 <details>
 <summary>Show answer</summary>
@@ -159,7 +159,7 @@
 
 </details>
 
-### 103.6.11 — A process has nice 5. What is its new value after renice -n 12 -p PID?
+### 103.6.13 — A process has nice 5. What is its new value after renice -n 12 -p PID?
 
 <details>
 <summary>Show answer</summary>
@@ -172,7 +172,7 @@
 
 </details>
 
-### 103.6.12 — How do you set all processes owned by user bernd to nice 5?
+### 103.6.14 — How do you set all processes owned by user bernd to nice 5?
 
 <details>
 <summary>Show answer</summary>
@@ -183,7 +183,7 @@
 
 </details>
 
-### 103.6.13 — How do you set the nice value of process group 900 to 15?
+### 103.6.15 — How do you set the nice value of process group 900 to 15?
 
 <details>
 <summary>Show answer</summary>
@@ -194,7 +194,7 @@
 
 </details>
 
-### 103.6.14 — Why does renice -n 10 -p %1 fail?
+### 103.6.16 — Why does renice -n 10 -p %1 fail?
 
 <details>
 <summary>Show answer</summary>
@@ -205,7 +205,7 @@
 
 </details>
 
-### 103.6.15 — What nice changes can an ordinary user make?
+### 103.6.17 — What nice changes can an ordinary user make?
 
 <details>
 <summary>Show answer</summary>
@@ -218,7 +218,7 @@
 
 </details>
 
-### 103.6.23 — What is the difference between nice and renice?
+### 103.6.18 — What is the difference between nice and renice?
 
 <details>
 <summary>Show answer</summary>
@@ -233,7 +233,7 @@
 
 ## Inspecting and adjusting priorities with ps and top
 
-### 103.6.18 — In top, what do NI and PR represent?
+### 103.6.19 — In top, what do NI and PR represent?
 
 <details>
 <summary>Show answer</summary>
@@ -244,7 +244,7 @@
 
 </details>
 
-### 103.6.19 — How do you display only the PID and nice value of process 1234?
+### 103.6.20 — How do you display only the PID and nice value of process 1234?
 
 <details>
 <summary>Show answer</summary>
@@ -255,7 +255,7 @@
 
 </details>
 
-### 103.6.20 — What do N and < mean in the STAT column of ps?
+### 103.6.21 — What do N and < mean in the STAT column of ps?
 
 <details>
 <summary>Show answer</summary>
@@ -266,7 +266,7 @@
 
 </details>
 
-### 103.6.21 — Which key changes a task’s nice value in interactive top?
+### 103.6.22 — Which key changes a task’s nice value in interactive top?
 
 <details>
 <summary>Show answer</summary>
@@ -277,7 +277,7 @@
 
 </details>
 
-### 103.6.26 — In the standard procps UNIX long format (ps -l), what PRI corresponds to NI 15?
+### 103.6.23 — In the standard procps UNIX long format (ps -l), what PRI corresponds to NI 15?
 
 <details>
 <summary>Show answer</summary>
@@ -288,7 +288,7 @@
 
 </details>
 
-### 103.6.27 — How do you list all processes using the long ps format, including PRI and NI?
+### 103.6.24 — How do you list all processes using the long ps format, including PRI and NI?
 
 <details>
 <summary>Show answer</summary>
@@ -299,7 +299,7 @@
 
 </details>
 
-### 103.6.28 — What is the difference between ni in the CPU summary of top and NI in the process list?
+### 103.6.25 — What is the difference between ni in the CPU summary of top and NI in the process list?
 
 <details>
 <summary>Show answer</summary>
@@ -308,7 +308,7 @@
 
 </details>
 
-### 103.6.29 — What does rt in the PR column of top mean?
+### 103.6.26 — What does rt in the PR column of top mean?
 
 <details>
 <summary>Show answer</summary>
@@ -319,7 +319,7 @@
 
 </details>
 
-### 103.6.22 — How do you inspect and lower the scheduling priority of a CPU-heavy running process?
+### 103.6.27 — How do you inspect and lower the scheduling priority of a CPU-heavy running process?
 
 <details>
 <summary>Show answer</summary>

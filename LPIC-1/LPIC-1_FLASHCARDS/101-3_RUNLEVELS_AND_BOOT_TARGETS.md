@@ -15,7 +15,7 @@
 
 ## SysVinit and runlevels
 
-### 101.3.03 — What do SysVinit runlevels 0–6 mean?
+### 101.3.01 — What do SysVinit runlevels 0–6 mean?
 
 <details>
 <summary>Show hint</summary>
@@ -35,7 +35,7 @@
 
 </details>
 
-### 101.3.04 — Which file defines the default SysVinit runlevel?
+### 101.3.02 — Which file defines the default SysVinit runlevel?
 
 <details>
 <summary>Show answer</summary>
@@ -50,7 +50,7 @@
 
 </details>
 
-### 101.3.05 — Which inittab entry sets runlevel 3 as the default?
+### 101.3.03 — Which inittab entry sets runlevel 3 as the default?
 
 <details>
 <summary>Show hint</summary>
@@ -70,7 +70,7 @@ The action is initdefault.
 
 </details>
 
-### 101.3.06 — Why must runlevel 0 or 6 not be the default?
+### 101.3.04 — Why must runlevel 0 or 6 not be the default?
 
 <details>
 <summary>Show answer</summary>
@@ -83,7 +83,7 @@ The action is initdefault.
 
 </details>
 
-### 101.3.07 — What is the four-field syntax of an inittab entry?
+### 101.3.05 — What is the four-field syntax of an inittab entry?
 
 <details>
 <summary>Show answer</summary>
@@ -98,7 +98,7 @@ The action is initdefault.
 
 </details>
 
-### 101.3.08 — What do the inittab actions sysinit, wait, respawn and ctrlaltdel do?
+### 101.3.06 — What do the inittab actions sysinit, wait, respawn and ctrlaltdel do?
 
 <details>
 <summary>Show hint</summary>
@@ -118,7 +118,7 @@ Early initialization, blocking, restarting, keyboard event.
 
 </details>
 
-### 101.3.09 — How do you make SysVinit reread /etc/inittab?
+### 101.3.07 — How do you make SysVinit reread /etc/inittab?
 
 <details>
 <summary>Show answer</summary>
@@ -133,7 +133,7 @@ Early initialization, blocking, restarting, keyboard event.
 
 </details>
 
-### 101.3.10 — How do you switch a running SysVinit system to runlevel 3?
+### 101.3.08 — How do you switch a running SysVinit system to runlevel 3?
 
 <details>
 <summary>Show answer</summary>
@@ -148,7 +148,7 @@ Early initialization, blocking, restarting, keyboard event.
 
 </details>
 
-### 101.3.11 — Which command shows the previous and current runlevel?
+### 101.3.09 — Which command shows the previous and current runlevel?
 
 <details>
 <summary>Show hint</summary>
@@ -168,7 +168,7 @@ The command is named after the state it reports.
 
 </details>
 
-### 101.3.12 — How do SysVinit scripts and runlevel directories work together?
+### 101.3.10 — How do SysVinit scripts and runlevel directories work together?
 
 <details>
 <summary>Show answer</summary>
@@ -183,7 +183,7 @@ The command is named after the state it reports.
 
 </details>
 
-### 101.3.13 — Where are traditional service scripts stored?
+### 101.3.11 — Where are traditional service scripts stored?
 
 <details>
 <summary>Show answer</summary>
@@ -196,7 +196,7 @@ The command is named after the state it reports.
 
 </details>
 
-### 101.3.36 — Which other command can display the recorded current runlevel?
+### 101.3.12 — Which other command can display the recorded current runlevel?
 
 <details>
 <summary>Show answer</summary>
@@ -209,7 +209,7 @@ The command is named after the state it reports.
 
 </details>
 
-### 101.3.37 — How do you manage a service with a traditional SysVinit script?
+### 101.3.13 — How do you manage a service with a traditional SysVinit script?
 
 <details>
 <summary>Show answer</summary>
@@ -312,7 +312,7 @@ The command is named after the state it reports.
 
 </details>
 
-### 101.3.02 — What is the difference between systemctl set-default and systemctl isolate?
+### 101.3.19 — What is the difference between systemctl set-default and systemctl isolate?
 
 <details>
 <summary>Show hint</summary>
@@ -332,7 +332,7 @@ Persistent configuration versus immediate runtime change.
 
 </details>
 
-### 101.3.19 — How do you immediately switch to text-mode multi-user operation?
+### 101.3.20 — How do you immediately switch to text-mode multi-user operation?
 
 <details>
 <summary>Show answer</summary>
@@ -347,7 +347,7 @@ Persistent configuration versus immediate runtime change.
 
 </details>
 
-### 101.3.20 — How do you enter single-user mode at boot or during runtime?
+### 101.3.21 — How do you enter single-user mode at boot or during runtime?
 
 <details>
 <summary>Show answer</summary>
@@ -360,7 +360,7 @@ Persistent configuration versus immediate runtime change.
 
 </details>
 
-### 101.3.21 — Which systemd command switches to rescue mode and warns users?
+### 101.3.22 — Which systemd command switches to rescue mode and warns users?
 
 <details>
 <summary>Show answer</summary>
@@ -375,7 +375,7 @@ Persistent configuration versus immediate runtime change.
 
 </details>
 
-### 101.3.38 — How does rescue.target differ from emergency.target?
+### 101.3.23 — How does rescue.target differ from emergency.target?
 
 <details>
 <summary>Show answer</summary>
@@ -390,7 +390,7 @@ Persistent configuration versus immediate runtime change.
 
 </details>
 
-### 101.3.35 — How do you list loaded systemd targets?
+### 101.3.24 — How do you list loaded systemd targets?
 
 <details>
 <summary>Show answer</summary>
@@ -405,7 +405,7 @@ Persistent configuration versus immediate runtime change.
 
 </details>
 
-### 101.3.39 — How do you boot into a different systemd target for one boot only?
+### 101.3.25 — How do you boot into a different systemd target for one boot only?
 
 <details>
 <summary>Show hint</summary>
@@ -429,7 +429,7 @@ Use a kernel command-line parameter.
 
 ## Service management and configuration
 
-### 101.3.22 — What is the difference between systemctl enable and systemctl start?
+### 101.3.26 — What is the difference between systemctl enable and systemctl start?
 
 <details>
 <summary>Show hint</summary>
@@ -449,7 +449,7 @@ Current state versus startup configuration.
 
 </details>
 
-### 101.3.23 — How do you configure cron to start automatically?
+### 101.3.27 — How do you configure cron to start automatically?
 
 <details>
 <summary>Show answer</summary>
@@ -464,7 +464,7 @@ Current state versus startup configuration.
 
 </details>
 
-### 101.3.24 — Where are vendor and administrator systemd unit files stored?
+### 101.3.28 — Where are vendor and administrator systemd unit files stored?
 
 <details>
 <summary>Show answer</summary>
@@ -477,7 +477,7 @@ Current state versus startup configuration.
 
 </details>
 
-### 101.3.40 — How do you start and enable a service with one command?
+### 101.3.29 — How do you start and enable a service with one command?
 
 <details>
 <summary>Show answer</summary>
@@ -492,7 +492,7 @@ Current state versus startup configuration.
 
 </details>
 
-### 101.3.41 — How do you check whether a service is running or enabled?
+### 101.3.30 — How do you check whether a service is running or enabled?
 
 <details>
 <summary>Show answer</summary>
@@ -513,7 +513,7 @@ systemctl status cron
 
 </details>
 
-### 101.3.42 — How do you stop, restart or reload a systemd service?
+### 101.3.31 — How do you stop, restart or reload a systemd service?
 
 <details>
 <summary>Show answer</summary>
@@ -528,7 +528,7 @@ systemctl status cron
 
 </details>
 
-### 101.3.43 — What should you run after manually editing a systemd unit file?
+### 101.3.32 — What should you run after manually editing a systemd unit file?
 
 <details>
 <summary>Show answer</summary>
@@ -548,7 +548,7 @@ sudo systemctl restart cron.service
 
 </details>
 
-### 101.3.44 — What is the difference between disabling and masking a unit?
+### 101.3.33 — What is the difference between disabling and masking a unit?
 
 <details>
 <summary>Show answer</summary>
@@ -563,7 +563,7 @@ sudo systemctl restart cron.service
 
 </details>
 
-### 101.3.45 — Which commands list failed units and show unit dependencies?
+### 101.3.34 — Which commands list failed units and show unit dependencies?
 
 <details>
 <summary>Show answer</summary>
@@ -587,7 +587,7 @@ systemctl list-dependencies multi-user.target
 
 ## Upstart and compatibility
 
-### 101.3.46 — What is Upstart and where are its system job files stored?
+### 101.3.35 — What is Upstart and where are its system job files stored?
 
 <details>
 <summary>Show hint</summary>
@@ -607,7 +607,7 @@ An alternative init system used on older Ubuntu releases.
 
 </details>
 
-### 101.3.32 — Why can traditional commands still work on a systemd system?
+### 101.3.36 — Why can traditional commands still work on a systemd system?
 
 <details>
 <summary>Show answer</summary>
@@ -626,7 +626,7 @@ An alternative init system used on older Ubuntu releases.
 
 ## Shutdown reboot and user notification
 
-### 101.3.01 — What is the correct sequence for a planned shutdown?
+### 101.3.37 — What is the correct sequence for a planned shutdown?
 
 <details>
 <summary>Show answer</summary>
@@ -639,7 +639,7 @@ An alternative init system used on older Ubuntu releases.
 
 </details>
 
-### 101.3.25 — How do you schedule a poweroff in 15 minutes with a maintenance message?
+### 101.3.38 — How do you schedule a poweroff in 15 minutes with a maintenance message?
 
 <details>
 <summary>Show answer</summary>
@@ -654,7 +654,7 @@ An alternative init system used on older Ubuntu releases.
 
 </details>
 
-### 101.3.26 — How do you cancel a scheduled shutdown?
+### 101.3.39 — How do you cancel a scheduled shutdown?
 
 <details>
 <summary>Show answer</summary>
@@ -669,7 +669,7 @@ An alternative init system used on older Ubuntu releases.
 
 </details>
 
-### 101.3.27 — What is the difference between halt, poweroff and reboot?
+### 101.3.40 — What is the difference between halt, poweroff and reboot?
 
 <details>
 <summary>Show answer</summary>
@@ -682,7 +682,7 @@ An alternative init system used on older Ubuntu releases.
 
 </details>
 
-### 101.3.28 — What happens when shutdown is invoked without -h or -r?
+### 101.3.41 — What happens when shutdown is invoked without -h or -r?
 
 <details>
 <summary>Show answer</summary>
@@ -695,7 +695,7 @@ An alternative init system used on older Ubuntu releases.
 
 </details>
 
-### 101.3.29 — Which command broadcasts a message to logged-in users without shutting down?
+### 101.3.42 — Which command broadcasts a message to logged-in users without shutting down?
 
 <details>
 <summary>Show answer</summary>
@@ -710,7 +710,7 @@ An alternative init system used on older Ubuntu releases.
 
 </details>
 
-### 101.3.30 — Which signals should normally be used to terminate processes gracefully?
+### 101.3.43 — Which signals should normally be used to terminate processes gracefully?
 
 <details>
 <summary>Show answer</summary>
@@ -731,7 +731,7 @@ kill -KILL PID
 
 </details>
 
-### 101.3.33 — When should shutdown be preferred over poweroff?
+### 101.3.44 — When should shutdown be preferred over poweroff?
 
 <details>
 <summary>Show answer</summary>
@@ -744,7 +744,7 @@ kill -KILL PID
 
 </details>
 
-### 101.3.34 — What do shutdown -h, -H and -P mean on systemd?
+### 101.3.45 — What do shutdown -h, -H and -P mean on systemd?
 
 <details>
 <summary>Show answer</summary>
@@ -759,7 +759,7 @@ kill -KILL PID
 
 </details>
 
-### 101.3.47 — How do you schedule a reboot at 22:00 and notify users?
+### 101.3.46 — How do you schedule a reboot at 22:00 and notify users?
 
 <details>
 <summary>Show answer</summary>
@@ -774,7 +774,7 @@ kill -KILL PID
 
 </details>
 
-### 101.3.48 — Which shutdown option sends warnings without actually shutting down?
+### 101.3.47 — Which shutdown option sends warnings without actually shutting down?
 
 <details>
 <summary>Show answer</summary>
@@ -793,7 +793,7 @@ kill -KILL PID
 
 ## ACPI and power management
 
-### 101.3.31 — What is acpid and which component often handles its role on systemd?
+### 101.3.48 — What is acpid and which component often handles its role on systemd?
 
 <details>
 <summary>Show answer</summary>

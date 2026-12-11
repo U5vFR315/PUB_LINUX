@@ -24,7 +24,7 @@
 
 </details>
 
-### 107.3.03 — Where is the system time zone database stored?
+### 107.3.02 — Where is the system time zone database stored?
 
 <details>
 <summary>Show answer</summary>
@@ -35,7 +35,7 @@
 
 </details>
 
-### 107.3.04 — What is `/etc/timezone` and how does it differ from `/etc/localtime`?
+### 107.3.03 — What is `/etc/timezone` and how does it differ from `/etc/localtime`?
 
 <details>
 <summary>Show answer</summary>
@@ -46,7 +46,7 @@
 
 </details>
 
-### 107.3.05 — Why use an IANA zone name rather than a fixed UTC offset?
+### 107.3.04 — Why use an IANA zone name rather than a fixed UTC offset?
 
 <details>
 <summary>Show answer</summary>
@@ -57,7 +57,7 @@
 
 </details>
 
-### 107.3.06 — How do you show the time in Tokyo for a single command?
+### 107.3.05 — How do you show the time in Tokyo for a single command?
 
 <details>
 <summary>Show answer</summary>
@@ -68,7 +68,7 @@
 
 </details>
 
-### 107.3.07 — How do you configure a persistent personal time zone?
+### 107.3.06 — How do you configure a persistent personal time zone?
 
 <details>
 <summary>Show answer</summary>
@@ -79,7 +79,7 @@
 
 </details>
 
-### 107.3.08 — What does `tzselect` do?
+### 107.3.07 — What does `tzselect` do?
 
 <details>
 <summary>Show answer</summary>
@@ -90,7 +90,7 @@
 
 </details>
 
-### 107.3.09 — What information does `timedatectl` display?
+### 107.3.08 — What information does `timedatectl` display?
 
 <details>
 <summary>Show answer</summary>
@@ -101,7 +101,7 @@
 
 </details>
 
-### 107.3.10 — How do you set the system time zone to Europe/Berlin?
+### 107.3.09 — How do you set the system time zone to Europe/Berlin?
 
 <details>
 <summary>Show answer</summary>
@@ -112,7 +112,7 @@
 
 </details>
 
-### 107.3.11 — How do you list available system time zones?
+### 107.3.10 — How do you list available system time zones?
 
 <details>
 <summary>Show answer</summary>
@@ -123,7 +123,7 @@
 
 </details>
 
-### 107.3.26 — How do you display UTC and format a timestamp explicitly?
+### 107.3.11 — How do you display UTC and format a timestamp explicitly?
 
 <details>
 <summary>Show answer</summary>
@@ -215,7 +215,7 @@
 
 </details>
 
-### 107.3.27 — What is the difference between internationalization and localization?
+### 107.3.19 — What is the difference between internationalization and localization?
 
 <details>
 <summary>Show answer</summary>
@@ -226,7 +226,7 @@
 
 </details>
 
-### 107.3.28 — How do you list installed locales and display the active character encoding?
+### 107.3.20 — How do you list installed locales and display the active character encoding?
 
 <details>
 <summary>Show answer</summary>
@@ -237,7 +237,7 @@
 
 </details>
 
-### 107.3.29 — What is the GNU gettext `LANGUAGE` variable?
+### 107.3.21 — What is the GNU gettext `LANGUAGE` variable?
 
 <details>
 <summary>Show answer</summary>
@@ -252,7 +252,7 @@
 
 ## Persistent locale configuration
 
-### 107.3.19 — Which files commonly store system-wide locale settings?
+### 107.3.22 — Which files commonly store system-wide locale settings?
 
 <details>
 <summary>Show answer</summary>
@@ -263,7 +263,7 @@
 
 </details>
 
-### 107.3.25 — How do you configure the default system locale with localectl?
+### 107.3.23 — How do you configure the default system locale with localectl?
 
 <details>
 <summary>Show answer</summary>
@@ -274,7 +274,7 @@
 
 </details>
 
-### 107.3.30 — How do you generate a missing locale on Linux?
+### 107.3.24 — How do you generate a missing locale on Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -289,7 +289,7 @@
 
 ## Character encodings and conversion
 
-### 107.3.20 — How do ASCII, ISO-8859-1 and UTF-8 differ?
+### 107.3.25 — How do ASCII, ISO-8859-1 and UTF-8 differ?
 
 <details>
 <summary>Show answer</summary>
@@ -300,7 +300,7 @@
 
 </details>
 
-### 107.3.21 — What is the difference between Unicode and UTF-8?
+### 107.3.26 — What is the difference between Unicode and UTF-8?
 
 <details>
 <summary>Show answer</summary>
@@ -311,7 +311,7 @@
 
 </details>
 
-### 107.3.22 — How do you convert a Latin-1 text file to UTF-8?
+### 107.3.27 — How do you convert a Latin-1 text file to UTF-8?
 
 <details>
 <summary>Show answer</summary>
@@ -322,7 +322,7 @@
 
 </details>
 
-### 107.3.23 — How do you list encodings supported by iconv?
+### 107.3.28 — How do you list encodings supported by iconv?
 
 <details>
 <summary>Show answer</summary>
@@ -333,7 +333,7 @@
 
 </details>
 
-### 107.3.24 — What happens when UTF-8 text contains characters that cannot be represented in ASCII?
+### 107.3.29 — What happens when UTF-8 text contains characters that cannot be represented in ASCII?
 
 <details>
 <summary>Show answer</summary>

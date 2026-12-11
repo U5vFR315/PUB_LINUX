@@ -37,7 +37,7 @@ Input versus output.
 
 </details>
 
-### 103.2.37 — How do you concatenate two files into a third file?
+### 103.2.02 — How do you concatenate two files into a third file?
 
 <details>
 <summary>Show hint</summary>
@@ -55,7 +55,7 @@ Concatenate, then redirect.
 
 </details>
 
-### 103.2.40 — How do you end interactive input to cat?
+### 103.2.03 — How do you end interactive input to cat?
 
 <details>
 <summary>Show hint</summary>
@@ -73,7 +73,7 @@ End of file, not interrupt.
 
 </details>
 
-### 103.2.41 — How do cat -n, cat -b and cat -s differ?
+### 103.2.04 — How do cat -n, cat -b and cat -s differ?
 
 <details>
 <summary>Show hint</summary>
@@ -97,7 +97,7 @@ cat -n file.txt
 
 </details>
 
-### 103.2.04 — Which commands display gzip, bzip2 and xz files without creating decompressed files?
+### 103.2.05 — Which commands display gzip, bzip2 and xz files without creating decompressed files?
 
 <details>
 <summary>Show hint</summary>
@@ -121,7 +121,7 @@ zcat syslog.1.gz | less
 
 </details>
 
-### 103.2.05 — Why use less rather than cat for large logs?
+### 103.2.06 — Why use less rather than cat for large logs?
 
 <details>
 <summary>Show hint</summary>
@@ -145,7 +145,7 @@ A pager.
 
 ## Line selection, numbering and counting
 
-### 103.2.29 — What do head and tail display by default?
+### 103.2.07 — What do head and tail display by default?
 
 <details>
 <summary>Show hint</summary>
@@ -170,7 +170,7 @@ tail -n 20 /var/log/syslog
 
 </details>
 
-### 103.2.28 — How do you continuously watch a growing log file?
+### 103.2.08 — How do you continuously watch a growing log file?
 
 <details>
 <summary>Show hint</summary>
@@ -190,7 +190,7 @@ Follow mode.
 
 </details>
 
-### 103.2.42 — How do you skip the first line of a CSV file?
+### 103.2.09 — How do you skip the first line of a CSV file?
 
 <details>
 <summary>Show hint</summary>
@@ -210,7 +210,7 @@ Start from line 2.
 
 </details>
 
-### 103.2.02 — How do you number only nonempty lines, or all lines?
+### 103.2.10 — How do you number only nonempty lines, or all lines?
 
 <details>
 <summary>Show hint</summary>
@@ -228,7 +228,7 @@ Number lines.
 
 </details>
 
-### 103.2.07 — What do wc and its options count?
+### 103.2.11 — What do wc and its options count?
 
 <details>
 <summary>Show hint</summary>
@@ -248,7 +248,7 @@ Three default columns.
 
 </details>
 
-### 103.2.08 — How do you print only the newline count of access.log, without its filename?
+### 103.2.12 — How do you print only the newline count of access.log, without its filename?
 
 <details>
 <summary>Show hint</summary>
@@ -270,7 +270,7 @@ Read via stdin.
 
 ## Sorting and duplicate detection
 
-### 103.2.09 — Why does ordinary sort place 10 before 2?
+### 103.2.13 — Why does ordinary sort place 10 before 2?
 
 <details>
 <summary>Show hint</summary>
@@ -294,7 +294,7 @@ printf "10\n2\n1\n" | sort -n
 
 </details>
 
-### 103.2.43 — What are the key sort options?
+### 103.2.14 — What are the key sort options?
 
 <details>
 <summary>Show hint</summary>
@@ -318,7 +318,7 @@ sort -t ";" -k3,3n -r data.csv
 
 </details>
 
-### 103.2.11 — Why does uniq often need sorted input?
+### 103.2.15 — Why does uniq often need sorted input?
 
 <details>
 <summary>Show hint</summary>
@@ -338,7 +338,7 @@ Adjacent lines.
 
 </details>
 
-### 103.2.12 — What do uniq -c, -d and -u display?
+### 103.2.16 — What do uniq -c, -d and -u display?
 
 <details>
 <summary>Show hint</summary>
@@ -362,7 +362,7 @@ sort names.txt | uniq -c
 
 </details>
 
-### 103.2.13 — How do you count occurrences of field 3 in a semicolon-separated file with a header?
+### 103.2.17 — How do you count occurrences of field 3 in a semicolon-separated file with a header?
 
 <details>
 <summary>Show hint</summary>
@@ -386,7 +386,7 @@ Extract, group, count.
 
 ## Fields and character transformations
 
-### 103.2.14 — What is the default field delimiter of cut?
+### 103.2.18 — What is the default field delimiter of cut?
 
 <details>
 <summary>Show hint</summary>
@@ -410,7 +410,7 @@ cut -s -f1 data.tsv
 
 </details>
 
-### 103.2.15 — How do you extract fields 1 and 3 from semicolon-delimited text?
+### 103.2.19 — How do you extract fields 1 and 3 from semicolon-delimited text?
 
 <details>
 <summary>Show hint</summary>
@@ -430,7 +430,7 @@ Delimiter and fields.
 
 </details>
 
-### 103.2.16 — What is the difference between cut -b, -c and -f?
+### 103.2.20 — What is the difference between cut -b, -c and -f?
 
 <details>
 <summary>Show hint</summary>
@@ -448,7 +448,7 @@ Bytes, characters, fields.
 
 </details>
 
-### 103.2.17 — What does paste do, and how do you change its delimiter?
+### 103.2.21 — What does paste do, and how do you change its delimiter?
 
 <details>
 <summary>Show hint</summary>
@@ -472,7 +472,7 @@ paste -d ";" names.txt teams.txt
 
 </details>
 
-### 103.2.18 — Why does tr a b file.txt fail?
+### 103.2.22 — Why does tr a b file.txt fail?
 
 <details>
 <summary>Show hint</summary>
@@ -496,7 +496,7 @@ tr a b < file.txt
 
 </details>
 
-### 103.2.39 — How do you replace every semicolon with a newline using tr?
+### 103.2.23 — How do you replace every semicolon with a newline using tr?
 
 <details>
 <summary>Show hint</summary>
@@ -514,7 +514,7 @@ Translate individual characters.
 
 </details>
 
-### 103.2.44 — How do you convert lowercase letters to uppercase with tr?
+### 103.2.24 — How do you convert lowercase letters to uppercase with tr?
 
 <details>
 <summary>Show hint</summary>
@@ -532,7 +532,7 @@ POSIX character classes.
 
 </details>
 
-### 103.2.45 — What do tr -d and tr -s do?
+### 103.2.25 — What do tr -d and tr -s do?
 
 <details>
 <summary>Show hint</summary>
@@ -556,7 +556,7 @@ Delete and squeeze.
 
 ## Stream editing with sed
 
-### 103.2.19 — What is the difference between sed s/old/new/ and s/old/new/g?
+### 103.2.26 — What is the difference between sed s/old/new/ and s/old/new/g?
 
 <details>
 <summary>Show hint</summary>
@@ -580,7 +580,7 @@ printf "red red red\n" | sed "s/red/blue/g"
 
 </details>
 
-### 103.2.20 — How do you print only lines matching ERROR using sed?
+### 103.2.27 — How do you print only lines matching ERROR using sed?
 
 <details>
 <summary>Show hint</summary>
@@ -598,7 +598,7 @@ Suppress default printing.
 
 </details>
 
-### 103.2.30 — How do you omit all DEBUG lines from output without modifying the input?
+### 103.2.28 — How do you omit all DEBUG lines from output without modifying the input?
 
 <details>
 <summary>Show hint</summary>
@@ -618,7 +618,7 @@ Delete selected lines.
 
 </details>
 
-### 103.2.46 — How do you print only lines 2 through 4 with sed?
+### 103.2.29 — How do you print only lines 2 through 4 with sed?
 
 <details>
 <summary>Show hint</summary>
@@ -636,7 +636,7 @@ A range address.
 
 </details>
 
-### 103.2.21 — How do you replace every occurrence of old with new directly in a file?
+### 103.2.30 — How do you replace every occurrence of old with new directly in a file?
 
 <details>
 <summary>Show hint</summary>
@@ -656,7 +656,7 @@ In-place plus global.
 
 </details>
 
-### 103.2.36 — What backup does sed -i.bak create?
+### 103.2.31 — What backup does sed -i.bak create?
 
 <details>
 <summary>Show hint</summary>
@@ -674,7 +674,7 @@ Suffix appended to input filename.
 
 </details>
 
-### 103.2.47 — How do you use extended regular expressions and multiple sed commands?
+### 103.2.32 — How do you use extended regular expressions and multiple sed commands?
 
 <details>
 <summary>Show hint</summary>
@@ -702,7 +702,7 @@ sed -E -e 's/[0-9]+/NUM/g' -e '/^$/d' file.txt
 
 ## Splitting files and inspecting bytes
 
-### 103.2.22 — How do you split a log into chunks of 500 lines with prefix part_?
+### 103.2.33 — How do you split a log into chunks of 500 lines with prefix part_?
 
 <details>
 <summary>Show hint</summary>
@@ -720,7 +720,7 @@ Lines and prefix.
 
 </details>
 
-### 103.2.33 — What do split -d, -a and -b control?
+### 103.2.34 — What do split -d, -a and -b control?
 
 <details>
 <summary>Show hint</summary>
@@ -744,7 +744,7 @@ split -b 10M -d -a 3 archive.tar part_
 
 </details>
 
-### 103.2.48 — How do you reassemble files produced by split?
+### 103.2.35 — How do you reassemble files produced by split?
 
 <details>
 <summary>Show hint</summary>
@@ -762,7 +762,7 @@ Concatenate in original order.
 
 </details>
 
-### 103.2.23 — What do od, od -c and od -x display?
+### 103.2.36 — What do od, od -c and od -x display?
 
 <details>
 <summary>Show hint</summary>
@@ -782,7 +782,7 @@ Octal dump.
 
 </details>
 
-### 103.2.34 — An od output offset is 0000020. What is its decimal byte offset?
+### 103.2.37 — An od output offset is 0000020. What is its decimal byte offset?
 
 <details>
 <summary>Show hint</summary>
@@ -800,7 +800,7 @@ Octal, base 8.
 
 </details>
 
-### 103.2.49 — How do you display individual bytes as two-digit hex values with od?
+### 103.2.38 — How do you display individual bytes as two-digit hex values with od?
 
 <details>
 <summary>Show hint</summary>
@@ -822,7 +822,7 @@ Type specification.
 
 ## Checksums and integrity
 
-### 103.2.24 — How long are MD5, SHA-256 and SHA-512 digests in hexadecimal?
+### 103.2.39 — How long are MD5, SHA-256 and SHA-512 digests in hexadecimal?
 
 <details>
 <summary>Show hint</summary>
@@ -842,7 +842,7 @@ Two hex digits per byte.
 
 </details>
 
-### 103.2.35 — How do you save the SHA-256 checksum of an ISO image?
+### 103.2.40 — How do you save the SHA-256 checksum of an ISO image?
 
 <details>
 <summary>Show hint</summary>
@@ -860,7 +860,7 @@ Generate and redirect.
 
 </details>
 
-### 103.2.25 — How do you verify files against a checksum manifest?
+### 103.2.41 — How do you verify files against a checksum manifest?
 
 <details>
 <summary>Show hint</summary>
@@ -884,7 +884,7 @@ Check mode.
 
 ## Pipes and redirection essentials
 
-### 103.2.26 — What do |, >, >> and < do?
+### 103.2.42 — What do |, >, >> and < do?
 
 <details>
 <summary>Show hint</summary>
@@ -902,7 +902,7 @@ Connect streams or files.
 
 </details>
 
-### 103.2.27 — How do you append a line without overwriting existing content?
+### 103.2.43 — How do you append a line without overwriting existing content?
 
 <details>
 <summary>Show hint</summary>

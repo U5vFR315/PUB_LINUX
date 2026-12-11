@@ -205,7 +205,7 @@
 
 </details>
 
-### 107.2.34 — Why must a literal `%` be escaped in many cron command fields?
+### 107.2.18 — Why must a literal `%` be escaped in many cron command fields?
 
 <details>
 <summary>Show answer</summary>
@@ -216,7 +216,7 @@
 
 </details>
 
-### 107.2.35 — How do you diagnose a failed or missing cron job?
+### 107.2.19 — How do you diagnose a failed or missing cron job?
 
 <details>
 <summary>Show answer</summary>
@@ -227,7 +227,7 @@
 
 </details>
 
-### 107.2.36 — What is anacron and what problem does it solve?
+### 107.2.20 — What is anacron and what problem does it solve?
 
 <details>
 <summary>Show answer</summary>
@@ -242,7 +242,7 @@
 
 ## One-time jobs with at and batch
 
-### 107.2.18 — How do you schedule a command once at 23:00?
+### 107.2.21 — How do you schedule a command once at 23:00?
 
 <details>
 <summary>Show answer</summary>
@@ -253,7 +253,7 @@
 
 </details>
 
-### 107.2.19 — Which time specifications does `at` accept?
+### 107.2.22 — Which time specifications does `at` accept?
 
 <details>
 <summary>Show answer</summary>
@@ -264,7 +264,7 @@
 
 </details>
 
-### 107.2.20 — How do you list pending at jobs?
+### 107.2.23 — How do you list pending at jobs?
 
 <details>
 <summary>Show answer</summary>
@@ -275,7 +275,7 @@
 
 </details>
 
-### 107.2.21 — How do you remove pending at job 1?
+### 107.2.24 — How do you remove pending at job 1?
 
 <details>
 <summary>Show answer</summary>
@@ -286,7 +286,7 @@
 
 </details>
 
-### 107.2.22 — What is `batch`?
+### 107.2.25 — What is `batch`?
 
 <details>
 <summary>Show answer</summary>
@@ -297,7 +297,7 @@
 
 </details>
 
-### 107.2.37 — How do you submit and inspect an at job noninteractively?
+### 107.2.26 — How do you submit and inspect an at job noninteractively?
 
 <details>
 <summary>Show answer</summary>
@@ -312,7 +312,7 @@
 
 ## Controlling scheduler access
 
-### 107.2.23 — How do cron and at allow/deny files control user access?
+### 107.2.27 — How do cron and at allow/deny files control user access?
 
 <details>
 <summary>Show answer</summary>
@@ -323,7 +323,7 @@
 
 </details>
 
-### 107.2.24 — What happens when neither allow nor deny file exists?
+### 107.2.28 — What happens when neither allow nor deny file exists?
 
 <details>
 <summary>Show answer</summary>
@@ -334,7 +334,7 @@
 
 </details>
 
-### 107.2.38 — Does denying a user access to `crontab` automatically cancel existing scheduled jobs?
+### 107.2.29 — Does denying a user access to `crontab` automatically cancel existing scheduled jobs?
 
 <details>
 <summary>Show answer</summary>
@@ -349,7 +349,7 @@
 
 ## Systemd timers and services
 
-### 107.2.26 — What two units normally make up a systemd timer?
+### 107.2.30 — What two units normally make up a systemd timer?
 
 <details>
 <summary>Show answer</summary>
@@ -360,7 +360,7 @@
 
 </details>
 
-### 107.2.27 — Which timer setting schedules a daily run at 02:30?
+### 107.2.31 — Which timer setting schedules a daily run at 02:30?
 
 <details>
 <summary>Show answer</summary>
@@ -371,7 +371,7 @@
 
 </details>
 
-### 107.2.28 — What does `Persistent=true` do in a timer?
+### 107.2.32 — What does `Persistent=true` do in a timer?
 
 <details>
 <summary>Show answer</summary>
@@ -382,7 +382,7 @@
 
 </details>
 
-### 107.2.29 — How do you enable and immediately start a system timer?
+### 107.2.33 — How do you enable and immediately start a system timer?
 
 <details>
 <summary>Show answer</summary>
@@ -393,7 +393,7 @@
 
 </details>
 
-### 107.2.30 — How do you list systemd timers and see their last/next activation?
+### 107.2.34 — How do you list systemd timers and see their last/next activation?
 
 <details>
 <summary>Show answer</summary>
@@ -404,7 +404,7 @@
 
 </details>
 
-### 107.2.31 — How do you schedule a one-time command in two minutes without writing unit files?
+### 107.2.35 — How do you schedule a one-time command in two minutes without writing unit files?
 
 <details>
 <summary>Show answer</summary>
@@ -415,7 +415,7 @@
 
 </details>
 
-### 107.2.32 — Why is `daemon-reload` needed after editing systemd units but not after `crontab -e`?
+### 107.2.36 — Why is `daemon-reload` needed after editing systemd units but not after `crontab -e`?
 
 <details>
 <summary>Show answer</summary>
@@ -426,7 +426,7 @@
 
 </details>
 
-### 107.2.33 — How do you manage user-specific systemd timers?
+### 107.2.37 — How do you manage user-specific systemd timers?
 
 <details>
 <summary>Show answer</summary>
@@ -437,7 +437,7 @@
 
 </details>
 
-### 107.2.39 — What is the difference between calendar and monotonic timer settings?
+### 107.2.38 — What is the difference between calendar and monotonic timer settings?
 
 <details>
 <summary>Show answer</summary>
@@ -448,7 +448,7 @@
 
 </details>
 
-### 107.2.40 — What minimal service and timer files implement a daily backup?
+### 107.2.39 — What minimal service and timer files implement a daily backup?
 
 <details>
 <summary>Show answer</summary>
@@ -484,7 +484,7 @@ Reload and enable the timer. `ExecStart=` does not invoke a shell by default; en
 
 </details>
 
-### 107.2.41 — How do you validate timer syntax and inspect job output?
+### 107.2.40 — How do you validate timer syntax and inspect job output?
 
 <details>
 <summary>Show answer</summary>

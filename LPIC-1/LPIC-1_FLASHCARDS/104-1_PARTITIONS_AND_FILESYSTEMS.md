@@ -48,7 +48,7 @@
 
 </details>
 
-### 104.1.35 — What is the usual workflow for preparing a new partitioned disk?
+### 104.1.04 — What is the usual workflow for preparing a new partitioned disk?
 
 <details>
 <summary>Show answer</summary>
@@ -59,7 +59,7 @@
 
 </details>
 
-### 104.1.36 — What is the difference between a disk label and a filesystem label?
+### 104.1.05 — What is the difference between a disk label and a filesystem label?
 
 <details>
 <summary>Show answer</summary>
@@ -74,7 +74,7 @@
 
 ## MBR and GPT partition tables
 
-### 104.1.04 — How many primary and logical partitions does MBR support?
+### 104.1.06 — How many primary and logical partitions does MBR support?
 
 <details>
 <summary>Show answer</summary>
@@ -85,7 +85,7 @@
 
 </details>
 
-### 104.1.05 — Why use GPT for a 4 TB disk with 512-byte logical sectors?
+### 104.1.07 — Why use GPT for a 4 TB disk with 512-byte logical sectors?
 
 <details>
 <summary>Show answer</summary>
@@ -96,7 +96,7 @@
 
 </details>
 
-### 104.1.06 — Where are the GPT headers, tables and protective MBR stored?
+### 104.1.08 — Where are the GPT headers, tables and protective MBR stored?
 
 <details>
 <summary>Show answer</summary>
@@ -107,7 +107,7 @@
 
 </details>
 
-### 104.1.07 — What partition type codes identify Linux filesystems and swap?
+### 104.1.09 — What partition type codes identify Linux filesystems and swap?
 
 <details>
 <summary>Show answer</summary>
@@ -118,7 +118,7 @@
 
 </details>
 
-### 104.1.08 — Does setting a partition type create a filesystem or swap area?
+### 104.1.10 — Does setting a partition type create a filesystem or swap area?
 
 <details>
 <summary>Show answer</summary>
@@ -129,7 +129,7 @@
 
 </details>
 
-### 104.1.46 — Which GPT partition types identify the ESP, BIOS boot partition and Linux LVM?
+### 104.1.11 — Which GPT partition types identify the ESP, BIOS boot partition and Linux LVM?
 
 <details>
 <summary>Show answer</summary>
@@ -144,7 +144,7 @@
 
 ## Partitioning tools
 
-### 104.1.09 — How do you open a disk in the interactive fdisk editor?
+### 104.1.12 — How do you open a disk in the interactive fdisk editor?
 
 <details>
 <summary>Show answer</summary>
@@ -155,7 +155,7 @@
 
 </details>
 
-### 104.1.10 — Which interactive fdisk commands inspect, edit, save and discard changes?
+### 104.1.13 — Which interactive fdisk commands inspect, edit, save and discard changes?
 
 <details>
 <summary>Show answer</summary>
@@ -166,7 +166,7 @@
 
 </details>
 
-### 104.1.11 — How do you request a 1 GiB partition in fdisk?
+### 104.1.14 — How do you request a 1 GiB partition in fdisk?
 
 <details>
 <summary>Show answer</summary>
@@ -177,7 +177,7 @@
 
 </details>
 
-### 104.1.12 — How do you list partition tables without entering an editor?
+### 104.1.15 — How do you list partition tables without entering an editor?
 
 <details>
 <summary>Show answer</summary>
@@ -188,7 +188,7 @@
 
 </details>
 
-### 104.1.13 — How do you create a new MBR or GPT partition table?
+### 104.1.16 — How do you create a new MBR or GPT partition table?
 
 <details>
 <summary>Show answer</summary>
@@ -199,7 +199,7 @@
 
 </details>
 
-### 104.1.14 — How does interactive gdisk differ from fdisk?
+### 104.1.17 — How does interactive gdisk differ from fdisk?
 
 <details>
 <summary>Show answer</summary>
@@ -210,7 +210,7 @@
 
 </details>
 
-### 104.1.15 — What is the main difference between parted and fdisk when editing?
+### 104.1.18 — What is the main difference between parted and fdisk when editing?
 
 <details>
 <summary>Show answer</summary>
@@ -221,7 +221,7 @@
 
 </details>
 
-### 104.1.16 — How do you create a GPT non-interactively with parted?
+### 104.1.19 — How do you create a GPT non-interactively with parted?
 
 <details>
 <summary>Show answer</summary>
@@ -232,7 +232,7 @@
 
 </details>
 
-### 104.1.17 — How do you create a 1 GiB GPT partition named data starting at 2049 MiB?
+### 104.1.20 — How do you create a 1 GiB GPT partition named data starting at 2049 MiB?
 
 <details>
 <summary>Show answer</summary>
@@ -243,7 +243,7 @@
 
 </details>
 
-### 104.1.37 — How do you open a GPT disk in the interactive GPT fdisk editor?
+### 104.1.21 — How do you open a GPT disk in the interactive GPT fdisk editor?
 
 <details>
 <summary>Show answer</summary>
@@ -254,7 +254,7 @@
 
 </details>
 
-### 104.1.45 — How can you ask Linux to reread a changed partition table?
+### 104.1.22 — How can you ask Linux to reread a changed partition table?
 
 <details>
 <summary>Show answer</summary>
@@ -269,7 +269,7 @@
 
 ## Creating filesystems
 
-### 104.1.18 — How do you create an ext4 filesystem using the generic mkfs frontend?
+### 104.1.23 — How do you create an ext4 filesystem using the generic mkfs frontend?
 
 <details>
 <summary>Show answer</summary>
@@ -280,7 +280,7 @@
 
 </details>
 
-### 104.1.19 — How do ext2, ext3 and ext4 differ?
+### 104.1.24 — How do ext2, ext3 and ext4 differ?
 
 <details>
 <summary>Show answer</summary>
@@ -291,7 +291,7 @@
 
 </details>
 
-### 104.1.20 — How do you create an XFS filesystem with label archive?
+### 104.1.25 — How do you create an XFS filesystem with label archive?
 
 <details>
 <summary>Show answer</summary>
@@ -302,7 +302,7 @@
 
 </details>
 
-### 104.1.21 — Which options force filesystem creation over existing signatures?
+### 104.1.26 — Which options force filesystem creation over existing signatures?
 
 <details>
 <summary>Show answer</summary>
@@ -313,7 +313,7 @@
 
 </details>
 
-### 104.1.22 — How do you create a VFAT filesystem named STICK?
+### 104.1.27 — How do you create a VFAT filesystem named STICK?
 
 <details>
 <summary>Show answer</summary>
@@ -324,7 +324,7 @@
 
 </details>
 
-### 104.1.23 — Which filesystem is suitable for a cross-platform USB drive containing a 6 GiB file?
+### 104.1.28 — Which filesystem is suitable for a cross-platform USB drive containing a 6 GiB file?
 
 <details>
 <summary>Show answer</summary>
@@ -335,7 +335,7 @@
 
 </details>
 
-### 104.1.38 — How do you create an exFAT filesystem named TRANSFER?
+### 104.1.29 — How do you create an exFAT filesystem named TRANSFER?
 
 <details>
 <summary>Show answer</summary>
@@ -346,7 +346,7 @@
 
 </details>
 
-### 104.1.39 — How do you create ext3 directly with the common ext-family formatter?
+### 104.1.30 — How do you create ext3 directly with the common ext-family formatter?
 
 <details>
 <summary>Show answer</summary>
@@ -361,7 +361,7 @@
 
 ## Btrfs features and management
 
-### 104.1.24 — What is copy-on-write (CoW) in Btrfs?
+### 104.1.31 — What is copy-on-write (CoW) in Btrfs?
 
 <details>
 <summary>Show answer</summary>
@@ -372,7 +372,7 @@
 
 </details>
 
-### 104.1.25 — How do you create Btrfs with mirrored data and metadata across two devices?
+### 104.1.32 — How do you create Btrfs with mirrored data and metadata across two devices?
 
 <details>
 <summary>Show answer</summary>
@@ -383,7 +383,7 @@
 
 </details>
 
-### 104.1.26 — Does `mkfs.btrfs -m raid1` also mirror file data?
+### 104.1.33 — Does `mkfs.btrfs -m raid1` also mirror file data?
 
 <details>
 <summary>Show answer</summary>
@@ -394,7 +394,7 @@
 
 </details>
 
-### 104.1.27 — How do you create a Btrfs subvolume named projects?
+### 104.1.34 — How do you create a Btrfs subvolume named projects?
 
 <details>
 <summary>Show answer</summary>
@@ -405,7 +405,7 @@
 
 </details>
 
-### 104.1.28 — How do you mount only a Btrfs subvolume named projects?
+### 104.1.35 — How do you mount only a Btrfs subvolume named projects?
 
 <details>
 <summary>Show answer</summary>
@@ -416,7 +416,7 @@
 
 </details>
 
-### 104.1.29 — How do you enable transparent Btrfs compression using Zstandard?
+### 104.1.36 — How do you enable transparent Btrfs compression using Zstandard?
 
 <details>
 <summary>Show answer</summary>
@@ -427,7 +427,7 @@
 
 </details>
 
-### 104.1.30 — What is a Btrfs snapshot and how do you create a read-only one?
+### 104.1.37 — What is a Btrfs snapshot and how do you create a read-only one?
 
 <details>
 <summary>Show answer</summary>
@@ -442,7 +442,7 @@
 
 ## Swap space and resizing
 
-### 104.1.31 — How do you initialize and activate a swap partition?
+### 104.1.38 — How do you initialize and activate a swap partition?
 
 <details>
 <summary>Show answer</summary>
@@ -453,7 +453,7 @@
 
 </details>
 
-### 104.1.32 — How do you create a 64 MiB swap file on a suitable ext4 filesystem?
+### 104.1.39 — How do you create a 64 MiB swap file on a suitable ext4 filesystem?
 
 <details>
 <summary>Show answer</summary>
@@ -472,7 +472,7 @@ swapon /swapfile
 
 </details>
 
-### 104.1.41 — How do you make swap activation persistent across reboots?
+### 104.1.40 — How do you make swap activation persistent across reboots?
 
 <details>
 <summary>Show answer</summary>
@@ -483,7 +483,7 @@ swapon /swapfile
 
 </details>
 
-### 104.1.42 — How do you list active swap areas and their priorities?
+### 104.1.41 — How do you list active swap areas and their priorities?
 
 <details>
 <summary>Show answer</summary>
@@ -494,7 +494,7 @@ swapon /swapfile
 
 </details>
 
-### 104.1.33 — What is the correct order for growing or shrinking an ext4 partition?
+### 104.1.42 — What is the correct order for growing or shrinking an ext4 partition?
 
 <details>
 <summary>Show answer</summary>
@@ -505,7 +505,7 @@ swapon /swapfile
 
 </details>
 
-### 104.1.44 — How do you expand an ext filesystem to fill its enlarged partition?
+### 104.1.43 — How do you expand an ext filesystem to fill its enlarged partition?
 
 <details>
 <summary>Show answer</summary>

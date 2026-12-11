@@ -113,7 +113,7 @@
 
 </details>
 
-### 104.2.37 — How do you include individual files as well as directories in `du` output?
+### 104.2.10 — How do you include individual files as well as directories in `du` output?
 
 <details>
 <summary>Show answer</summary>
@@ -124,7 +124,7 @@
 
 </details>
 
-### 104.2.38 — How do you find large directories without crossing into other mounted filesystems?
+### 104.2.11 — How do you find large directories without crossing into other mounted filesystems?
 
 <details>
 <summary>Show answer</summary>
@@ -135,7 +135,7 @@
 
 </details>
 
-### 104.2.39 — Why can `df` report much more used space than `du` finds?
+### 104.2.12 — Why can `df` report much more used space than `du` finds?
 
 <details>
 <summary>Show answer</summary>
@@ -151,7 +151,7 @@
 
 ## Filesystem checking and ext repair
 
-### 104.2.10 — Why should a filesystem normally be unmounted before an offline integrity check or repair?
+### 104.2.13 — Why should a filesystem normally be unmounted before an offline integrity check or repair?
 
 <details>
 <summary>Show answer</summary>
@@ -162,7 +162,7 @@
 
 </details>
 
-### 104.2.11 — What is `fsck`, and which checker handles ext2, ext3 and ext4?
+### 104.2.14 — What is `fsck`, and which checker handles ext2, ext3 and ext4?
 
 <details>
 <summary>Show answer</summary>
@@ -173,7 +173,7 @@
 
 </details>
 
-### 104.2.12 — How do you see which checker `fsck` would run without actually executing it?
+### 104.2.15 — How do you see which checker `fsck` would run without actually executing it?
 
 <details>
 <summary>Show answer</summary>
@@ -184,7 +184,7 @@
 
 </details>
 
-### 104.2.13 — What does `fsck -A` do, and how does the sixth field of `/etc/fstab` affect it?
+### 104.2.16 — What does `fsck -A` do, and how does the sixth field of `/etc/fstab` affect it?
 
 <details>
 <summary>Show answer</summary>
@@ -197,7 +197,7 @@
 
 </details>
 
-### 104.2.14 — Why does `e2fsck` sometimes report “clean” without a full check, and how do you force one?
+### 104.2.17 — Why does `e2fsck` sometimes report “clean” without a full check, and how do you force one?
 
 <details>
 <summary>Show answer</summary>
@@ -208,7 +208,7 @@
 
 </details>
 
-### 104.2.15 — How do you force a complete ext4 check without modifying an unmounted partition?
+### 104.2.18 — How do you force a complete ext4 check without modifying an unmounted partition?
 
 <details>
 <summary>Show answer</summary>
@@ -219,7 +219,7 @@
 
 </details>
 
-### 104.2.16 — How do `e2fsck -n`, `-p` and `-y` differ?
+### 104.2.19 — How do `e2fsck -n`, `-p` and `-y` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -230,7 +230,7 @@
 
 </details>
 
-### 104.2.17 — How do you force an ext4 check and automatically approve every repair?
+### 104.2.20 — How do you force an ext4 check and automatically approve every repair?
 
 <details>
 <summary>Show answer</summary>
@@ -241,7 +241,7 @@
 
 </details>
 
-### 104.2.27 — What is a safe manual workflow for checking ext4 mounted at `/mnt/data`?
+### 104.2.21 — What is a safe manual workflow for checking ext4 mounted at `/mnt/data`?
 
 <details>
 <summary>Show answer</summary>
@@ -252,7 +252,7 @@
 
 </details>
 
-### 104.2.29 — What is the difference between the fstab pass number and the five passes of `e2fsck`?
+### 104.2.22 — What is the difference between the fstab pass number and the five passes of `e2fsck`?
 
 <details>
 <summary>Show answer</summary>
@@ -263,7 +263,7 @@
 
 </details>
 
-### 104.2.40 — What do common `e2fsck` and `fsck` exit codes mean?
+### 104.2.23 — What do common `e2fsck` and `fsck` exit codes mean?
 
 <details>
 <summary>Show answer</summary>
@@ -279,7 +279,7 @@
 
 ## Ext filesystem parameters and recovery
 
-### 104.2.18 — How do you list ext filesystem parameters, including mount counts and check interval?
+### 104.2.24 — How do you list ext filesystem parameters, including mount counts and check interval?
 
 <details>
 <summary>Show answer</summary>
@@ -290,7 +290,7 @@
 
 </details>
 
-### 104.2.19 — How do you configure full ext checks after 30 mounts or two weeks?
+### 104.2.25 — How do you configure full ext checks after 30 mounts or two weeks?
 
 <details>
 <summary>Show answer</summary>
@@ -301,7 +301,7 @@
 
 </details>
 
-### 104.2.20 — How do you add a journal to an existing ext2 filesystem without recreating it?
+### 104.2.26 — How do you add a journal to an existing ext2 filesystem without recreating it?
 
 <details>
 <summary>Show answer</summary>
@@ -312,7 +312,7 @@
 
 </details>
 
-### 104.2.28 — How do fstab pass numbers differ from `tune2fs -c` and `-i`?
+### 104.2.27 — How do fstab pass numbers differ from `tune2fs -c` and `-i`?
 
 <details>
 <summary>Show answer</summary>
@@ -323,7 +323,7 @@
 
 </details>
 
-### 104.2.35 — How do you change an existing ext2/ext3/ext4 filesystem label to `backup`?
+### 104.2.28 — How do you change an existing ext2/ext3/ext4 filesystem label to `backup`?
 
 <details>
 <summary>Show answer</summary>
@@ -334,7 +334,7 @@
 
 </details>
 
-### 104.2.36 — How do you change an ext4 filesystem’s reserved-block percentage to 1%?
+### 104.2.29 — How do you change an ext4 filesystem’s reserved-block percentage to 1%?
 
 <details>
 <summary>Show answer</summary>
@@ -345,7 +345,7 @@
 
 </details>
 
-### 104.2.41 — How can you choose inode density or inode count when creating an ext filesystem?
+### 104.2.30 — How can you choose inode density or inode count when creating an ext filesystem?
 
 <details>
 <summary>Show answer</summary>
@@ -361,7 +361,7 @@
 
 ## XFS inspection, repair and defragmentation
 
-### 104.2.21 — Why is plain `fsck` not the normal XFS repair tool?
+### 104.2.31 — Why is plain `fsck` not the normal XFS repair tool?
 
 <details>
 <summary>Show answer</summary>
@@ -372,7 +372,7 @@
 
 </details>
 
-### 104.2.22 — How do you check an unmounted XFS filesystem without modifying it?
+### 104.2.32 — How do you check an unmounted XFS filesystem without modifying it?
 
 <details>
 <summary>Show answer</summary>
@@ -383,7 +383,7 @@
 
 </details>
 
-### 104.2.23 — What is `xfs_db`, and how do you use it safely?
+### 104.2.33 — What is `xfs_db`, and how do you use it safely?
 
 <details>
 <summary>Show answer</summary>
@@ -394,7 +394,7 @@
 
 </details>
 
-### 104.2.24 — How do you measure XFS fragmentation without modifying the filesystem?
+### 104.2.34 — How do you measure XFS fragmentation without modifying the filesystem?
 
 <details>
 <summary>Show answer</summary>
@@ -405,7 +405,7 @@
 
 </details>
 
-### 104.2.25 — What does `xfs_fsr` do, and what happens when it is run without arguments?
+### 104.2.35 — What does `xfs_fsr` do, and what happens when it is run without arguments?
 
 <details>
 <summary>Show answer</summary>
@@ -416,7 +416,7 @@
 
 </details>
 
-### 104.2.34 — How do you repair an unmounted XFS filesystem after `xfs_repair -n` finds errors?
+### 104.2.36 — How do you repair an unmounted XFS filesystem after `xfs_repair -n` finds errors?
 
 <details>
 <summary>Show answer</summary>
@@ -427,7 +427,7 @@
 
 </details>
 
-### 104.2.42 — What should you do when `xfs_repair` reports a dirty log?
+### 104.2.37 — What should you do when `xfs_repair` reports a dirty log?
 
 <details>
 <summary>Show answer</summary>
@@ -443,7 +443,7 @@
 
 ## Tool selection
 
-### 104.2.26 — Which tools should you choose for common filesystem maintenance tasks?
+### 104.2.38 — Which tools should you choose for common filesystem maintenance tasks?
 
 <details>
 <summary>Show answer</summary>

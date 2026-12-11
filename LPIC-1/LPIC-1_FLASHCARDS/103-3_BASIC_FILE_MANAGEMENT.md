@@ -49,7 +49,7 @@
 
 </details>
 
-### 103.3.42 — What does the first character in `ls -l` indicate?
+### 103.3.04 — What does the first character in `ls -l` indicate?
 
 <details>
 <summary>Show answer</summary>
@@ -60,7 +60,7 @@
 
 </details>
 
-### 103.3.43 — From `/home/alex/project/text`, how do you reach `/home/alex` using a relative path?
+### 103.3.05 — From `/home/alex/project/text`, how do you reach `/home/alex` using a relative path?
 
 <details>
 <summary>Show answer</summary>
@@ -71,7 +71,7 @@
 
 </details>
 
-### 103.3.50 — Which `ls` options sort or recursively list entries?
+### 103.3.06 — Which `ls` options sort or recursively list entries?
 
 <details>
 <summary>Show answer</summary>
@@ -87,7 +87,7 @@
 
 ## Creating copying moving and removing files
 
-### 103.3.04 — What does `touch` do to existing and missing files?
+### 103.3.07 — What does `touch` do to existing and missing files?
 
 <details>
 <summary>Show answer</summary>
@@ -98,7 +98,7 @@
 
 </details>
 
-### 103.3.51 — How do you set or copy timestamps without accidentally creating a file?
+### 103.3.08 — How do you set or copy timestamps without accidentally creating a file?
 
 <details>
 <summary>Show answer</summary>
@@ -109,7 +109,7 @@
 
 </details>
 
-### 103.3.06 — How do you create `project/src/module` when none of the directories exist?
+### 103.3.09 — How do you create `project/src/module` when none of the directories exist?
 
 <details>
 <summary>Show answer</summary>
@@ -120,7 +120,7 @@
 
 </details>
 
-### 103.3.07 — Why does a second `cp -r project backup` create `backup/project`?
+### 103.3.10 — Why does a second `cp -r project backup` create `backup/project`?
 
 <details>
 <summary>Show answer</summary>
@@ -131,7 +131,7 @@
 
 </details>
 
-### 103.3.08 — How do you recursively copy `project` to a new directory `project.bak`?
+### 103.3.11 — How do you recursively copy `project` to a new directory `project.bak`?
 
 <details>
 <summary>Show answer</summary>
@@ -142,7 +142,7 @@
 
 </details>
 
-### 103.3.52 — How do `cp -p` and `cp -a` differ?
+### 103.3.12 — How do `cp -p` and `cp -a` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -153,7 +153,7 @@
 
 </details>
 
-### 103.3.09 — How do you prevent silent overwrites with `mv`?
+### 103.3.13 — How do you prevent silent overwrites with `mv`?
 
 <details>
 <summary>Show answer</summary>
@@ -166,7 +166,7 @@
 
 </details>
 
-### 103.3.10 — How do you rename a directory, and does `mv` require recursion?
+### 103.3.14 — How do you rename a directory, and does `mv` require recursion?
 
 <details>
 <summary>Show answer</summary>
@@ -177,7 +177,7 @@
 
 </details>
 
-### 103.3.11 — How do you move two files into an existing directory in one command?
+### 103.3.15 — How do you move two files into an existing directory in one command?
 
 <details>
 <summary>Show answer</summary>
@@ -188,7 +188,7 @@
 
 </details>
 
-### 103.3.12 — What is the difference between `rm -i` and `rm -f`?
+### 103.3.16 — What is the difference between `rm -i` and `rm -f`?
 
 <details>
 <summary>Show answer</summary>
@@ -199,7 +199,7 @@
 
 </details>
 
-### 103.3.13 — How do you remove only empty directories, optionally including empty parents?
+### 103.3.17 — How do you remove only empty directories, optionally including empty parents?
 
 <details>
 <summary>Show answer</summary>
@@ -210,7 +210,7 @@
 
 </details>
 
-### 103.3.14 — How do you remove `old` recursively without confirmation?
+### 103.3.18 — How do you remove `old` recursively without confirmation?
 
 <details>
 <summary>Show answer</summary>
@@ -228,7 +228,7 @@
 
 ## Shell globbing
 
-### 103.3.15 — Who expands `*.log` in `ls *.log`?
+### 103.3.19 — Who expands `*.log` in `ls *.log`?
 
 <details>
 <summary>Show answer</summary>
@@ -239,7 +239,7 @@
 
 </details>
 
-### 103.3.16 — Which names match `a?.log`: `a1.log`, `a2.log`, `a10.log`, `b1.log`?
+### 103.3.20 — Which names match `a?.log`: `a1.log`, `a2.log`, `a10.log`, `b1.log`?
 
 <details>
 <summary>Show answer</summary>
@@ -250,7 +250,7 @@
 
 </details>
 
-### 103.3.17 — What do `[!a]*.log` and `*[0-9].txt` match?
+### 103.3.21 — What do `[!a]*.log` and `*[0-9].txt` match?
 
 <details>
 <summary>Show answer</summary>
@@ -261,7 +261,7 @@
 
 </details>
 
-### 103.3.18 — Why does `rm *` normally leave `.bashrc` untouched?
+### 103.3.22 — Why does `rm *` normally leave `.bashrc` untouched?
 
 <details>
 <summary>Show answer</summary>
@@ -272,7 +272,7 @@
 
 </details>
 
-### 103.3.19 — How do you list `/etc` entries beginning with a, b or c and ending in `.conf`?
+### 103.3.23 — How do you list `/etc` entries beginning with a, b or c and ending in `.conf`?
 
 <details>
 <summary>Show answer</summary>
@@ -283,7 +283,7 @@
 
 </details>
 
-### 103.3.53 — How do POSIX character classes and extended Bash globbing work?
+### 103.3.24 — How do POSIX character classes and extended Bash globbing work?
 
 <details>
 <summary>Show answer</summary>
@@ -301,7 +301,7 @@
 
 ## Finding files and acting on results
 
-### 103.3.20 — Why must you quote the wildcard in `find . -name "*.log"`?
+### 103.3.25 — Why must you quote the wildcard in `find . -name "*.log"`?
 
 <details>
 <summary>Show answer</summary>
@@ -312,7 +312,7 @@
 
 </details>
 
-### 103.3.21 — How do you find regular `.log` files under `/var/log`?
+### 103.3.26 — How do you find regular `.log` files under `/var/log`?
 
 <details>
 <summary>Show answer</summary>
@@ -323,7 +323,7 @@
 
 </details>
 
-### 103.3.22 — Why does `find . -type f -size -1M` match only empty files?
+### 103.3.27 — Why does `find . -type f -size -1M` match only empty files?
 
 <details>
 <summary>Show answer</summary>
@@ -336,7 +336,7 @@
 
 </details>
 
-### 103.3.23 — How do you find regular files larger than 100 MiB under `/home`?
+### 103.3.28 — How do you find regular files larger than 100 MiB under `/home`?
 
 <details>
 <summary>Show answer</summary>
@@ -347,7 +347,7 @@
 
 </details>
 
-### 103.3.24 — What do `-mtime +30`, `-mtime -7` and `-mtime 0` mean?
+### 103.3.29 — What do `-mtime +30`, `-mtime -7` and `-mtime 0` mean?
 
 <details>
 <summary>Show answer</summary>
@@ -358,7 +358,7 @@
 
 </details>
 
-### 103.3.25 — What are atime, mtime and ctime?
+### 103.3.30 — What are atime, mtime and ctime?
 
 <details>
 <summary>Show answer</summary>
@@ -371,7 +371,7 @@
 
 </details>
 
-### 103.3.48 — How do you find regular files under `/var/log` modified in the last 60 minutes?
+### 103.3.31 — How do you find regular files under `/var/log` modified in the last 60 minutes?
 
 <details>
 <summary>Show answer</summary>
@@ -382,7 +382,7 @@
 
 </details>
 
-### 103.3.26 — How do you delete regular `.tmp` files under `/tmp` older than seven complete days using find?
+### 103.3.32 — How do you delete regular `.tmp` files under `/tmp` older than seven complete days using find?
 
 <details>
 <summary>Show answer</summary>
@@ -395,7 +395,7 @@
 
 </details>
 
-### 103.3.27 — How do `-exec command {} \;` and `-exec command {} +` differ?
+### 103.3.33 — How do `-exec command {} \;` and `-exec command {} +` differ?
 
 <details>
 <summary>Show answer</summary>
@@ -406,7 +406,7 @@
 
 </details>
 
-### 103.3.28 — How do you compress each regular `.log` file under `/srv/app` using one gzip invocation per match?
+### 103.3.34 — How do you compress each regular `.log` file under `/srv/app` using one gzip invocation per match?
 
 <details>
 <summary>Show answer</summary>
@@ -417,7 +417,7 @@
 
 </details>
 
-### 103.3.29 — Why does `find data -name "*.txt" -o -name "*.log" -print` omit text files?
+### 103.3.35 — Why does `find data -name "*.txt" -o -name "*.log" -print` omit text files?
 
 <details>
 <summary>Show answer</summary>
@@ -428,7 +428,7 @@
 
 </details>
 
-### 103.3.54 — How do you limit find to a depth and search for empty files?
+### 103.3.36 — How do you limit find to a depth and search for empty files?
 
 <details>
 <summary>Show answer</summary>
@@ -439,7 +439,7 @@
 
 </details>
 
-### 103.3.55 — How do you search for files owned by a user or newer than a reference file?
+### 103.3.37 — How do you search for files owned by a user or newer than a reference file?
 
 <details>
 <summary>Show answer</summary>
@@ -455,7 +455,7 @@
 
 ## Tar and file compression
 
-### 103.3.30 — What is the difference between archiving and compression?
+### 103.3.38 — What is the difference between archiving and compression?
 
 <details>
 <summary>Show answer</summary>
@@ -466,7 +466,7 @@
 
 </details>
 
-### 103.3.31 — What are the main tar modes and common options?
+### 103.3.39 — What are the main tar modes and common options?
 
 <details>
 <summary>Show answer</summary>
@@ -477,7 +477,7 @@
 
 </details>
 
-### 103.3.32 — How do you create gzip, bzip2 or xz compressed tar archives?
+### 103.3.40 — How do you create gzip, bzip2 or xz compressed tar archives?
 
 <details>
 <summary>Show answer</summary>
@@ -488,7 +488,7 @@
 
 </details>
 
-### 103.3.33 — How do you list a gzip-compressed tar archive without extracting it?
+### 103.3.41 — How do you list a gzip-compressed tar archive without extracting it?
 
 <details>
 <summary>Show answer</summary>
@@ -499,7 +499,7 @@
 
 </details>
 
-### 103.3.34 — How do you extract `backup.tar.gz` to `/srv/restore`?
+### 103.3.42 — How do you extract `backup.tar.gz` to `/srv/restore`?
 
 <details>
 <summary>Show answer</summary>
@@ -510,7 +510,7 @@
 
 </details>
 
-### 103.3.44 — How do you extract `backup.tbz`?
+### 103.3.43 — How do you extract `backup.tbz`?
 
 <details>
 <summary>Show answer</summary>
@@ -521,7 +521,7 @@
 
 </details>
 
-### 103.3.35 — Which commands compress and decompress gzip, bzip2 and xz files?
+### 103.3.44 — Which commands compress and decompress gzip, bzip2 and xz files?
 
 <details>
 <summary>Show answer</summary>
@@ -532,7 +532,7 @@
 
 </details>
 
-### 103.3.56 — How do you compress or decompress files while keeping the originals?
+### 103.3.45 — How do you compress or decompress files while keeping the originals?
 
 <details>
 <summary>Show answer</summary>
@@ -548,7 +548,7 @@
 
 ## Cpio archives and copying
 
-### 103.3.36 — What are the three cpio modes?
+### 103.3.46 — What are the three cpio modes?
 
 <details>
 <summary>Show answer</summary>
@@ -559,7 +559,7 @@
 
 </details>
 
-### 103.3.37 — How do you archive `project` using find and cpio?
+### 103.3.47 — How do you archive `project` using find and cpio?
 
 <details>
 <summary>Show answer</summary>
@@ -570,7 +570,7 @@
 
 </details>
 
-### 103.3.38 — How do you extract `project.cpio` and create missing directories?
+### 103.3.48 — How do you extract `project.cpio` and create missing directories?
 
 <details>
 <summary>Show answer</summary>
@@ -581,7 +581,7 @@
 
 </details>
 
-### 103.3.57 — How do you copy a directory tree with cpio without creating an archive?
+### 103.3.49 — How do you copy a directory tree with cpio without creating an archive?
 
 <details>
 <summary>Show answer</summary>
@@ -597,7 +597,7 @@
 
 ## Block copying with dd
 
-### 103.3.39 — What do `if=`, `of=`, `bs=` and `count=` mean in dd?
+### 103.3.50 — What do `if=`, `of=`, `bs=` and `count=` mean in dd?
 
 <details>
 <summary>Show answer</summary>
@@ -610,7 +610,7 @@
 
 </details>
 
-### 103.3.40 — How do you back up the 512-byte MBR of `/dev/sda`?
+### 103.3.51 — How do you back up the 512-byte MBR of `/dev/sda`?
 
 <details>
 <summary>Show answer</summary>
@@ -621,7 +621,7 @@
 
 </details>
 
-### 103.3.58 — What do `skip=`, `seek=` and `conv=notrunc` do in dd?
+### 103.3.52 — What do `skip=`, `seek=` and `conv=notrunc` do in dd?
 
 <details>
 <summary>Show answer</summary>

@@ -94,7 +94,7 @@
 
 </details>
 
-### 104.6.19 — How do you inspect a directory’s link count, and what is the usual count for an empty directory?
+### 104.6.08 — How do you inspect a directory’s link count, and what is the usual count for an empty directory?
 
 <details>
 <summary>Show answer</summary>
@@ -105,7 +105,7 @@
 
 </details>
 
-### 104.6.30 — How do you create a hard link to `report.txt` inside an existing directory `archive`, keeping its name?
+### 104.6.09 — How do you create a hard link to `report.txt` inside an existing directory `archive`, keeping its name?
 
 <details>
 <summary>Show answer</summary>
@@ -121,7 +121,7 @@
 
 ## Symbolic links and path resolution
 
-### 104.6.08 — What is a symbolic link?
+### 104.6.10 — What is a symbolic link?
 
 <details>
 <summary>Show answer</summary>
@@ -132,7 +132,7 @@
 
 </details>
 
-### 104.6.09 — How do you create a symbolic link named `hosts` to `/etc/hosts`?
+### 104.6.11 — How do you create a symbolic link named `hosts` to `/etc/hosts`?
 
 <details>
 <summary>Show answer</summary>
@@ -143,7 +143,7 @@
 
 </details>
 
-### 104.6.10 — How do you identify a symbolic link in `ls -l`?
+### 104.6.12 — How do you identify a symbolic link in `ls -l`?
 
 <details>
 <summary>Show answer</summary>
@@ -154,7 +154,7 @@
 
 </details>
 
-### 104.6.11 — What happens to a symbolic link when its target pathname no longer exists?
+### 104.6.13 — What happens to a symbolic link when its target pathname no longer exists?
 
 <details>
 <summary>Show answer</summary>
@@ -165,7 +165,7 @@
 
 </details>
 
-### 104.6.12 — Where is a relative symbolic-link target resolved from?
+### 104.6.14 — Where is a relative symbolic-link target resolved from?
 
 <details>
 <summary>Show answer</summary>
@@ -176,7 +176,7 @@
 
 </details>
 
-### 104.6.13 — How do you create `sub/link.txt` pointing relatively to `data.txt` in the current directory?
+### 104.6.15 — How do you create `sub/link.txt` pointing relatively to `data.txt` in the current directory?
 
 <details>
 <summary>Show answer</summary>
@@ -187,7 +187,7 @@
 
 </details>
 
-### 104.6.14 — How does moving a symbolic link affect absolute and relative targets?
+### 104.6.16 — How does moving a symbolic link affect absolute and relative targets?
 
 <details>
 <summary>Show answer</summary>
@@ -198,7 +198,7 @@
 
 </details>
 
-### 104.6.15 — How do you remove a symbolic link without removing its target?
+### 104.6.17 — How do you remove a symbolic link without removing its target?
 
 <details>
 <summary>Show answer</summary>
@@ -209,7 +209,7 @@
 
 </details>
 
-### 104.6.16 — How do you replace `current.txt` with a symlink to `data2.txt`?
+### 104.6.18 — How do you replace `current.txt` with a symlink to `data2.txt`?
 
 <details>
 <summary>Show answer</summary>
@@ -222,7 +222,7 @@
 
 </details>
 
-### 104.6.17 — Which permissions control access through a symbolic link?
+### 104.6.19 — Which permissions control access through a symbolic link?
 
 <details>
 <summary>Show answer</summary>
@@ -233,7 +233,7 @@
 
 </details>
 
-### 104.6.18 — How do you create a symlink to `/etc/hostname` without specifying its new name?
+### 104.6.20 — How do you create a symlink to `/etc/hostname` without specifying its new name?
 
 <details>
 <summary>Show answer</summary>
@@ -244,7 +244,7 @@
 
 </details>
 
-### 104.6.24 — How do you create a link named `logs` to the directory `/var/log`?
+### 104.6.21 — How do you create a link named `logs` to the directory `/var/log`?
 
 <details>
 <summary>Show answer</summary>
@@ -255,7 +255,7 @@
 
 </details>
 
-### 104.6.31 — How does Linux resolve a symbolic link when reading a file?
+### 104.6.22 — How does Linux resolve a symbolic link when reading a file?
 
 <details>
 <summary>Show answer</summary>
@@ -271,7 +271,7 @@
 
 ## Copying, moving and inspecting links
 
-### 104.6.20 — How do a normal copy, a hard link and a symbolic link differ when the source is modified?
+### 104.6.23 — How do a normal copy, a hard link and a symbolic link differ when the source is modified?
 
 <details>
 <summary>Show answer</summary>
@@ -282,7 +282,7 @@
 
 </details>
 
-### 104.6.21 — Why is a hard link not an independent backup?
+### 104.6.24 — Why is a hard link not an independent backup?
 
 <details>
 <summary>Show answer</summary>
@@ -304,7 +304,7 @@
 
 </details>
 
-### 104.6.32 — How do hard links and symbolic links compare?
+### 104.6.26 — How do hard links and symbolic links compare?
 
 <details>
 <summary>Show answer</summary>
@@ -323,7 +323,7 @@
 
 </details>
 
-### 104.6.40 — How do you display a symlink’s stored path and its resolved absolute path?
+### 104.6.27 — How do you display a symlink’s stored path and its resolved absolute path?
 
 <details>
 <summary>Show answer</summary>
@@ -334,7 +334,7 @@
 
 </details>
 
-### 104.6.41 — How do you find other names referring to the same inode as `report.txt`?
+### 104.6.28 — How do you find other names referring to the same inode as `report.txt`?
 
 <details>
 <summary>Show answer</summary>
@@ -345,7 +345,7 @@
 
 </details>
 
-### 104.6.42 — How do you copy a symbolic link itself rather than the target it points to?
+### 104.6.29 — How do you copy a symbolic link itself rather than the target it points to?
 
 <details>
 <summary>Show answer</summary>
@@ -356,7 +356,7 @@
 
 </details>
 
-### 104.6.43 — How can you inspect a symlink’s metadata separately from its target?
+### 104.6.30 — How can you inspect a symlink’s metadata separately from its target?
 
 <details>
 <summary>Show answer</summary>
@@ -372,7 +372,7 @@
 
 ## Links in system administration
 
-### 104.6.22 — What are three common uses of symbolic links in system administration?
+### 104.6.31 — What are three common uses of symbolic links in system administration?
 
 <details>
 <summary>Show answer</summary>
@@ -383,7 +383,7 @@
 
 </details>
 
-### 104.6.23 — How does Debian’s alternatives system select the default editor?
+### 104.6.32 — How does Debian’s alternatives system select the default editor?
 
 <details>
 <summary>Show answer</summary>
@@ -394,7 +394,7 @@
 
 </details>
 
-### 104.6.37 — What relative target commonly appears for `/bin` on merged-/usr Debian systems?
+### 104.6.33 — What relative target commonly appears for `/bin` on merged-/usr Debian systems?
 
 <details>
 <summary>Show answer</summary>
@@ -405,7 +405,7 @@
 
 </details>
 
-### 104.6.38 — Which path commonly links to the selected system timezone file?
+### 104.6.34 — Which path commonly links to the selected system timezone file?
 
 <details>
 <summary>Show answer</summary>

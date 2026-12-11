@@ -57,7 +57,7 @@
 
 </details>
 
-### 108.3.06 — Which protocol and port are used for mail transfer between MTAs?
+### 108.3.05 — Which protocol and port are used for mail transfer between MTAs?
 
 <details>
 <summary>Show answer</summary>
@@ -68,7 +68,7 @@
 
 </details>
 
-### 108.3.24 — Which MTAs are commonly associated with Debian and RHEL systems?
+### 108.3.06 — Which MTAs are commonly associated with Debian and RHEL systems?
 
 <details>
 <summary>Show answer</summary>
@@ -79,7 +79,7 @@
 
 </details>
 
-### 108.3.27 — How do SMTP, POP3 and IMAP differ?
+### 108.3.07 — How do SMTP, POP3 and IMAP differ?
 
 <details>
 <summary>Show answer</summary>
@@ -95,7 +95,7 @@
 
 ## Sending and reading local mail
 
-### 108.3.07 — How do you send a short message with subject Backup to local user anna?
+### 108.3.08 — How do you send a short message with subject Backup to local user anna?
 
 <details>
 <summary>Show answer</summary>
@@ -106,7 +106,7 @@
 
 </details>
 
-### 108.3.08 — How do you finish typing the body of an interactive mail message?
+### 108.3.09 — How do you finish typing the body of an interactive mail message?
 
 <details>
 <summary>Show answer</summary>
@@ -117,7 +117,7 @@
 
 </details>
 
-### 108.3.09 — What does mail without a recipient do?
+### 108.3.10 — What does mail without a recipient do?
 
 <details>
 <summary>Show answer</summary>
@@ -128,7 +128,7 @@
 
 </details>
 
-### 108.3.25 — How do you submit a message directly through sendmail?
+### 108.3.11 — How do you submit a message directly through sendmail?
 
 <details>
 <summary>Show answer</summary>
@@ -139,7 +139,7 @@
 
 </details>
 
-### 108.3.28 — How do you send a message using recipient headers instead of a command-line recipient?
+### 108.3.12 — How do you send a message using recipient headers instead of a command-line recipient?
 
 <details>
 <summary>Show answer</summary>
@@ -155,7 +155,7 @@
 
 ## Queues and delivery diagnostics
 
-### 108.3.10 — How do you inspect pending mail in the MTA queue?
+### 108.3.13 — How do you inspect pending mail in the MTA queue?
 
 <details>
 <summary>Show answer</summary>
@@ -166,7 +166,7 @@
 
 </details>
 
-### 108.3.11 — Which sendmail command is equivalent to mailq?
+### 108.3.14 — Which sendmail command is equivalent to mailq?
 
 <details>
 <summary>Show answer</summary>
@@ -177,7 +177,7 @@
 
 </details>
 
-### 108.3.12 — What is the difference between the mail queue and a mailbox?
+### 108.3.15 — What is the difference between the mail queue and a mailbox?
 
 <details>
 <summary>Show answer</summary>
@@ -188,7 +188,7 @@
 
 </details>
 
-### 108.3.13 — Where is a traditional local mbox mailbox for user anna stored?
+### 108.3.16 — Where is a traditional local mbox mailbox for user anna stored?
 
 <details>
 <summary>Show answer</summary>
@@ -199,7 +199,7 @@
 
 </details>
 
-### 108.3.26 — Why might a message remain queued?
+### 108.3.17 — Why might a message remain queued?
 
 <details>
 <summary>Show answer</summary>
@@ -210,7 +210,7 @@
 
 </details>
 
-### 108.3.29 — How do you request immediate processing of a pending mail queue?
+### 108.3.18 — How do you request immediate processing of a pending mail queue?
 
 <details>
 <summary>Show answer</summary>
@@ -221,7 +221,7 @@
 
 </details>
 
-### 108.3.30 — How do you troubleshoot local mail delivery without changing the MTA configuration?
+### 108.3.19 — How do you troubleshoot local mail delivery without changing the MTA configuration?
 
 <details>
 <summary>Show answer</summary>
@@ -237,7 +237,7 @@
 
 ## System aliases and user forwarding
 
-### 108.3.14 — Where are traditional system-wide mail aliases configured?
+### 108.3.20 — Where are traditional system-wide mail aliases configured?
 
 <details>
 <summary>Show answer</summary>
@@ -248,7 +248,7 @@
 
 </details>
 
-### 108.3.15 — What command is normally required after editing /etc/aliases?
+### 108.3.21 — What command is normally required after editing /etc/aliases?
 
 <details>
 <summary>Show answer</summary>
@@ -259,7 +259,7 @@
 
 </details>
 
-### 108.3.16 — Which sendmail command rebuilds the alias database?
+### 108.3.22 — Which sendmail command rebuilds the alias database?
 
 <details>
 <summary>Show answer</summary>
@@ -270,7 +270,7 @@
 
 </details>
 
-### 108.3.17 — How do you redirect local postmaster mail to root?
+### 108.3.23 — How do you redirect local postmaster mail to root?
 
 <details>
 <summary>Show answer</summary>
@@ -281,7 +281,7 @@
 
 </details>
 
-### 108.3.18 — How do you create one alias that delivers to two local users?
+### 108.3.24 — How do you create one alias that delivers to two local users?
 
 <details>
 <summary>Show answer</summary>
@@ -292,7 +292,7 @@
 
 </details>
 
-### 108.3.19 — What destinations can a traditional mail alias contain?
+### 108.3.25 — What destinations can a traditional mail alias contain?
 
 <details>
 <summary>Show answer</summary>
@@ -303,7 +303,7 @@
 
 </details>
 
-### 108.3.20 — Which file enables per-user mail forwarding?
+### 108.3.26 — Which file enables per-user mail forwarding?
 
 <details>
 <summary>Show answer</summary>
@@ -314,7 +314,7 @@
 
 </details>
 
-### 108.3.21 — How do /etc/aliases and ~/.forward differ?
+### 108.3.27 — How do /etc/aliases and ~/.forward differ?
 
 <details>
 <summary>Show answer</summary>
@@ -325,7 +325,7 @@
 
 </details>
 
-### 108.3.23 — Why can newaliases be unnecessary with some Exim installations?
+### 108.3.28 — Why can newaliases be unnecessary with some Exim installations?
 
 <details>
 <summary>Show answer</summary>
@@ -336,7 +336,7 @@
 
 </details>
 
-### 108.3.31 — How do you forward root's administrative mail to a monitored account?
+### 108.3.29 — How do you forward root's administrative mail to a monitored account?
 
 <details>
 <summary>Show answer</summary>

@@ -46,7 +46,7 @@
 
 </details>
 
-### 107.1.05 — What are the nine fields in `/etc/shadow`?
+### 107.1.04 — What are the nine fields in `/etc/shadow`?
 
 <details>
 <summary>Show answer</summary>
@@ -57,7 +57,7 @@
 
 </details>
 
-### 107.1.06 — What are the four fields in `/etc/group`?
+### 107.1.05 — What are the four fields in `/etc/group`?
 
 <details>
 <summary>Show answer</summary>
@@ -68,7 +68,7 @@
 
 </details>
 
-### 107.1.38 — What is stored in `/etc/gshadow`?
+### 107.1.06 — What is stored in `/etc/gshadow`?
 
 <details>
 <summary>Show answer</summary>
@@ -101,7 +101,7 @@
 
 </details>
 
-### 107.1.22 — How does `id lena` differ from `id` without a user name?
+### 107.1.09 — How does `id lena` differ from `id` without a user name?
 
 <details>
 <summary>Show answer</summary>
@@ -116,7 +116,7 @@
 
 ## Creating and modifying accounts
 
-### 107.1.09 — How do you create a local user with a home directory?
+### 107.1.10 — How do you create a local user with a home directory?
 
 <details>
 <summary>Show answer</summary>
@@ -138,7 +138,7 @@
 
 </details>
 
-### 107.1.13 — How does `useradd` choose a UID?
+### 107.1.12 — How does `useradd` choose a UID?
 
 <details>
 <summary>Show answer</summary>
@@ -149,7 +149,7 @@
 
 </details>
 
-### 107.1.14 — Where are default account ID ranges and password aging settings configured?
+### 107.1.13 — Where are default account ID ranges and password aging settings configured?
 
 <details>
 <summary>Show answer</summary>
@@ -160,7 +160,7 @@
 
 </details>
 
-### 107.1.39 — How do you inspect and change `useradd` defaults?
+### 107.1.14 — How do you inspect and change `useradd` defaults?
 
 <details>
 <summary>Show answer</summary>
@@ -171,7 +171,7 @@
 
 </details>
 
-### 107.1.40 — What is `/etc/skel/` and how do you select an alternative skeleton?
+### 107.1.15 — What is `/etc/skel/` and how do you select an alternative skeleton?
 
 <details>
 <summary>Show answer</summary>
@@ -182,7 +182,7 @@
 
 </details>
 
-### 107.1.15 — How do you create Tom with a home directory, Bash and a full-name comment?
+### 107.1.16 — How do you create Tom with a home directory, Bash and a full-name comment?
 
 <details>
 <summary>Show answer</summary>
@@ -193,7 +193,7 @@
 
 </details>
 
-### 107.1.16 — What is the difference between `useradd -g` and `useradd -G`?
+### 107.1.17 — What is the difference between `useradd -g` and `useradd -G`?
 
 <details>
 <summary>Show answer</summary>
@@ -204,7 +204,7 @@
 
 </details>
 
-### 107.1.17 — How do you add an existing user to a supplementary group without removing existing memberships?
+### 107.1.18 — How do you add an existing user to a supplementary group without removing existing memberships?
 
 <details>
 <summary>Show answer</summary>
@@ -215,7 +215,7 @@
 
 </details>
 
-### 107.1.18 — What happens when `usermod -G purchasing lena` omits `-a`?
+### 107.1.19 — What happens when `usermod -G purchasing lena` omits `-a`?
 
 <details>
 <summary>Show answer</summary>
@@ -226,7 +226,7 @@
 
 </details>
 
-### 107.1.23 — How do you change an existing user's shell?
+### 107.1.20 — How do you change an existing user's shell?
 
 <details>
 <summary>Show answer</summary>
@@ -237,7 +237,7 @@
 
 </details>
 
-### 107.1.24 — How do you change a user's home directory and move existing contents?
+### 107.1.21 — How do you change a user's home directory and move existing contents?
 
 <details>
 <summary>Show answer</summary>
@@ -248,7 +248,7 @@
 
 </details>
 
-### 107.1.25 — How do you rename a login without changing its UID?
+### 107.1.22 — How do you rename a login without changing its UID?
 
 <details>
 <summary>Show answer</summary>
@@ -259,7 +259,7 @@
 
 </details>
 
-### 107.1.41 — How do you change a UID and what must be checked afterwards?
+### 107.1.23 — How do you change a UID and what must be checked afterwards?
 
 <details>
 <summary>Show answer</summary>
@@ -270,7 +270,7 @@
 
 </details>
 
-### 107.1.26 — How do you delete an account including its home and mail spool?
+### 107.1.24 — How do you delete an account including its home and mail spool?
 
 <details>
 <summary>Show answer</summary>
@@ -281,7 +281,7 @@
 
 </details>
 
-### 107.1.27 — Why are orphaned numeric UIDs a security concern?
+### 107.1.25 — Why are orphaned numeric UIDs a security concern?
 
 <details>
 <summary>Show answer</summary>
@@ -296,7 +296,7 @@
 
 ## Group administration
 
-### 107.1.19 — How do you create a group, optionally with a specific GID?
+### 107.1.26 — How do you create a group, optionally with a specific GID?
 
 <details>
 <summary>Show answer</summary>
@@ -307,7 +307,7 @@
 
 </details>
 
-### 107.1.20 — How do you rename an existing group?
+### 107.1.27 — How do you rename an existing group?
 
 <details>
 <summary>Show answer</summary>
@@ -318,7 +318,7 @@
 
 </details>
 
-### 107.1.42 — How do you change a group's numeric GID?
+### 107.1.28 — How do you change a group's numeric GID?
 
 <details>
 <summary>Show answer</summary>
@@ -329,7 +329,7 @@
 
 </details>
 
-### 107.1.21 — Why might `groupdel lena` fail?
+### 107.1.29 — Why might `groupdel lena` fail?
 
 <details>
 <summary>Show answer</summary>
@@ -340,7 +340,7 @@
 
 </details>
 
-### 107.1.43 — How do you add or remove a single supplementary group member using `gpasswd`?
+### 107.1.30 — How do you add or remove a single supplementary group member using `gpasswd`?
 
 <details>
 <summary>Show answer</summary>
@@ -355,7 +355,7 @@
 
 ## Passwords, aging and account restrictions
 
-### 107.1.12 — How do you set a user's password?
+### 107.1.31 — How do you set a user's password?
 
 <details>
 <summary>Show answer</summary>
@@ -366,7 +366,7 @@
 
 </details>
 
-### 107.1.28 — How do you display password aging and account expiration?
+### 107.1.32 — How do you display password aging and account expiration?
 
 <details>
 <summary>Show answer</summary>
@@ -377,7 +377,7 @@
 
 </details>
 
-### 107.1.29 — How do you set a maximum password age of 90 days?
+### 107.1.33 — How do you set a maximum password age of 90 days?
 
 <details>
 <summary>Show answer</summary>
@@ -388,7 +388,7 @@
 
 </details>
 
-### 107.1.30 — How do you configure an account to expire on 2027-06-30?
+### 107.1.34 — How do you configure an account to expire on 2027-06-30?
 
 <details>
 <summary>Show answer</summary>
@@ -399,7 +399,7 @@
 
 </details>
 
-### 107.1.31 — How do you force a password change at the next login?
+### 107.1.35 — How do you force a password change at the next login?
 
 <details>
 <summary>Show answer</summary>
@@ -410,7 +410,7 @@
 
 </details>
 
-### 107.1.32 — How do you lock and unlock a password?
+### 107.1.36 — How do you lock and unlock a password?
 
 <details>
 <summary>Show answer</summary>
@@ -421,7 +421,7 @@
 
 </details>
 
-### 107.1.33 — Does `passwd -l` disable an entire account?
+### 107.1.37 — Does `passwd -l` disable an entire account?
 
 <details>
 <summary>Show answer</summary>
@@ -432,7 +432,7 @@
 
 </details>
 
-### 107.1.34 — What is the difference between `passwd -l`, `passwd -d` and `passwd -S`?
+### 107.1.38 — What is the difference between `passwd -l`, `passwd -d` and `passwd -S`?
 
 <details>
 <summary>Show answer</summary>
@@ -443,7 +443,7 @@
 
 </details>
 
-### 107.1.35 — How do root, system users and regular users differ?
+### 107.1.39 — How do root, system users and regular users differ?
 
 <details>
 <summary>Show answer</summary>
@@ -454,7 +454,7 @@
 
 </details>
 
-### 107.1.36 — Which login shells are commonly used to prevent interactive login?
+### 107.1.40 — Which login shells are commonly used to prevent interactive login?
 
 <details>
 <summary>Show answer</summary>
@@ -465,7 +465,7 @@
 
 </details>
 
-### 107.1.37 — How do you create a dedicated limited service account?
+### 107.1.41 — How do you create a dedicated limited service account?
 
 <details>
 <summary>Show answer</summary>
@@ -476,7 +476,7 @@
 
 </details>
 
-### 107.1.44 — How can you check or safely edit local account databases when necessary?
+### 107.1.42 — How can you check or safely edit local account databases when necessary?
 
 <details>
 <summary>Show answer</summary>

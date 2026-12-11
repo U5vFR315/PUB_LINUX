@@ -60,7 +60,7 @@
 
 </details>
 
-### 103.8.45 — How do you open a file in vi, starting at line 25?
+### 103.8.05 — How do you open a file in vi, starting at line 25?
 
 <details>
 <summary>Show answer</summary>
@@ -76,7 +76,7 @@
 
 ## Navigation
 
-### 103.8.05 — What do `h`, `j`, `k` and `l` do in Normal mode?
+### 103.8.06 — What do `h`, `j`, `k` and `l` do in Normal mode?
 
 <details>
 <summary>Show answer</summary>
@@ -87,7 +87,7 @@
 
 </details>
 
-### 103.8.06 — How do you jump to the first or last line of a file?
+### 103.8.07 — How do you jump to the first or last line of a file?
 
 <details>
 <summary>Show answer</summary>
@@ -96,7 +96,7 @@
 
 </details>
 
-### 103.8.07 — How do you jump to line 25?
+### 103.8.08 — How do you jump to line 25?
 
 <details>
 <summary>Show answer</summary>
@@ -105,7 +105,7 @@
 
 </details>
 
-### 103.8.08 — What do `0`, `^`, `$`, `w`, `b` and `e` do?
+### 103.8.09 — What do `0`, `^`, `$`, `w`, `b` and `e` do?
 
 <details>
 <summary>Show answer</summary>
@@ -116,7 +116,7 @@
 
 </details>
 
-### 103.8.46 — How do you display or hide line numbers?
+### 103.8.10 — How do you display or hide line numbers?
 
 <details>
 <summary>Show answer</summary>
@@ -132,7 +132,7 @@
 
 ## Inserting and changing text
 
-### 103.8.09 — What is the difference between `i` and `a`?
+### 103.8.11 — What is the difference between `i` and `a`?
 
 <details>
 <summary>Show answer</summary>
@@ -141,7 +141,7 @@
 
 </details>
 
-### 103.8.10 — What is the difference between `o` and `O`?
+### 103.8.12 — What is the difference between `o` and `O`?
 
 <details>
 <summary>Show answer</summary>
@@ -150,7 +150,7 @@
 
 </details>
 
-### 103.8.11 — What do `I` and `A` do?
+### 103.8.13 — What do `I` and `A` do?
 
 <details>
 <summary>Show answer</summary>
@@ -159,7 +159,7 @@
 
 </details>
 
-### 103.8.41 — How do you replace text using `r`, `s`, `cw`, `cc` and `c$`?
+### 103.8.14 — How do you replace text using `r`, `s`, `cw`, `cc` and `c$`?
 
 <details>
 <summary>Show answer</summary>
@@ -170,7 +170,7 @@
 
 </details>
 
-### 103.8.47 — Which Normal-mode command repeats the last change?
+### 103.8.15 — Which Normal-mode command repeats the last change?
 
 <details>
 <summary>Show answer</summary>
@@ -186,7 +186,7 @@
 
 ## Deleting, copying and undoing
 
-### 103.8.13 — What do `x`, `dd`, `dw` and `D` delete?
+### 103.8.16 — What do `x`, `dd`, `dw` and `D` delete?
 
 <details>
 <summary>Show answer</summary>
@@ -197,7 +197,7 @@
 
 </details>
 
-### 103.8.14 — How do you delete the current line and the next two lines?
+### 103.8.17 — How do you delete the current line and the next two lines?
 
 <details>
 <summary>Show answer</summary>
@@ -208,7 +208,7 @@
 
 </details>
 
-### 103.8.15 — What do `yy`, `yw`, `p` and `P` do?
+### 103.8.18 — What do `yy`, `yw`, `p` and `P` do?
 
 <details>
 <summary>Show answer</summary>
@@ -219,7 +219,7 @@
 
 </details>
 
-### 103.8.16 — How do you duplicate the current line?
+### 103.8.19 — How do you duplicate the current line?
 
 <details>
 <summary>Show answer</summary>
@@ -230,7 +230,7 @@
 
 </details>
 
-### 103.8.17 — How do you move a line elsewhere in a file?
+### 103.8.20 — How do you move a line elsewhere in a file?
 
 <details>
 <summary>Show answer</summary>
@@ -241,7 +241,7 @@
 
 </details>
 
-### 103.8.18 — How do you undo and redo changes in Vim?
+### 103.8.21 — How do you undo and redo changes in Vim?
 
 <details>
 <summary>Show answer</summary>
@@ -252,7 +252,7 @@
 
 </details>
 
-### 103.8.19 — Where does text deleted with `dd` or `x` normally go?
+### 103.8.22 — Where does text deleted with `dd` or `x` normally go?
 
 <details>
 <summary>Show answer</summary>
@@ -268,7 +268,7 @@
 
 ## Searching and replacing
 
-### 103.8.20 — How do you search forward, search backward and repeat a search?
+### 103.8.23 — How do you search forward, search backward and repeat a search?
 
 <details>
 <summary>Show answer</summary>
@@ -279,7 +279,7 @@
 
 </details>
 
-### 103.8.23 — How do you substitute text in the current line, the entire file or a line range?
+### 103.8.24 — How do you substitute text in the current line, the entire file or a line range?
 
 <details>
 <summary>Show answer</summary>
@@ -290,7 +290,7 @@
 
 </details>
 
-### 103.8.48 — How do you replace text throughout a file but confirm each match?
+### 103.8.25 — How do you replace text throughout a file but confirm each match?
 
 <details>
 <summary>Show answer</summary>
@@ -306,7 +306,7 @@
 
 ## Saving, exiting and recovery
 
-### 103.8.25 — What do `:w`, `:q`, `:wq` and `:x` do?
+### 103.8.26 — What do `:w`, `:q`, `:wq` and `:x` do?
 
 <details>
 <summary>Show answer</summary>
@@ -317,7 +317,7 @@
 
 </details>
 
-### 103.8.26 — How do you exit vi without saving changes using a colon command?
+### 103.8.27 — How do you exit vi without saving changes using a colon command?
 
 <details>
 <summary>Show answer</summary>
@@ -328,7 +328,7 @@
 
 </details>
 
-### 103.8.27 — Which Normal-mode command saves if needed and exits?
+### 103.8.28 — Which Normal-mode command saves if needed and exits?
 
 <details>
 <summary>Show answer</summary>
@@ -359,7 +359,7 @@
 
 </details>
 
-### 103.8.36 — Why might Ctrl+Z return you to the shell while editing in vi?
+### 103.8.31 — Why might Ctrl+Z return you to the shell while editing in vi?
 
 <details>
 <summary>Show answer</summary>
@@ -370,7 +370,7 @@
 
 </details>
 
-### 103.8.43 — Which Normal-mode command exits without saving, without a colon?
+### 103.8.32 — Which Normal-mode command exits without saving, without a colon?
 
 <details>
 <summary>Show answer</summary>
@@ -379,7 +379,7 @@
 
 </details>
 
-### 103.8.44 — How do you open and close Vim’s built-in help?
+### 103.8.33 — How do you open and close Vim’s built-in help?
 
 <details>
 <summary>Show answer</summary>
@@ -395,7 +395,7 @@
 
 ## Default editors and alternatives
 
-### 103.8.31 — Which environment variables commonly select a default text editor?
+### 103.8.34 — Which environment variables commonly select a default text editor?
 
 <details>
 <summary>Show answer</summary>
@@ -406,7 +406,7 @@
 
 </details>
 
-### 103.8.32 — How do you make Vim your preferred editor for new interactive Bash shells?
+### 103.8.35 — How do you make Vim your preferred editor for new interactive Bash shells?
 
 <details>
 <summary>Show answer</summary>
@@ -417,7 +417,7 @@
 
 </details>
 
-### 103.8.33 — How do you select the system-wide editor on Debian, and how can a user select their own?
+### 103.8.36 — How do you select the system-wide editor on Debian, and how can a user select their own?
 
 <details>
 <summary>Show answer</summary>
@@ -428,7 +428,7 @@
 
 </details>
 
-### 103.8.34 — How do you save and exit GNU nano?
+### 103.8.37 — How do you save and exit GNU nano?
 
 <details>
 <summary>Show answer</summary>
@@ -439,7 +439,7 @@
 
 </details>
 
-### 103.8.35 — How do you save and exit GNU Emacs?
+### 103.8.38 — How do you save and exit GNU Emacs?
 
 <details>
 <summary>Show answer</summary>

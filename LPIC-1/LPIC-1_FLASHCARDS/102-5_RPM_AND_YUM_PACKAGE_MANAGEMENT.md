@@ -82,7 +82,7 @@ Repository metadata, dependency resolution, installation.
 
 </details>
 
-### 102.5.07 — How are YUM and DNF related?
+### 102.5.04 — How are YUM and DNF related?
 
 <details>
 <summary>Show hint</summary>
@@ -104,7 +104,7 @@ One succeeded the other.
 
 </details>
 
-### 102.5.39 — What is the RPM database and where is it stored?
+### 102.5.05 — What is the RPM database and where is it stored?
 
 <details>
 <summary>Show hint</summary>
@@ -131,7 +131,7 @@ Installed-package metadata, not repository metadata.
 
 ## RPM installation upgrades and removal
 
-### 102.5.14 — How do you install a local RPM with verbose output and hash progress?
+### 102.5.06 — How do you install a local RPM with verbose output and hash progress?
 
 <details>
 <summary>Show hint</summary>
@@ -153,7 +153,7 @@ Install, verbose, hash.
 
 </details>
 
-### 102.5.15 — How do `rpm -i`, `rpm -U` and `rpm -F` differ?
+### 102.5.07 — How do `rpm -i`, `rpm -U` and `rpm -F` differ?
 
 <details>
 <summary>Show hint</summary>
@@ -175,7 +175,7 @@ What if the package is not installed yet?
 
 </details>
 
-### 102.5.16 — How do you resolve missing dependencies when installing a local RPM?
+### 102.5.08 — How do you resolve missing dependencies when installing a local RPM?
 
 <details>
 <summary>Show hint</summary>
@@ -197,7 +197,7 @@ Use the repository-aware tool.
 
 </details>
 
-### 102.5.17 — How do you remove an installed RPM package by name?
+### 102.5.09 — How do you remove an installed RPM package by name?
 
 <details>
 <summary>Show hint</summary>
@@ -219,7 +219,7 @@ Erase.
 
 </details>
 
-### 102.5.35 — How do you reinstall the same local RPM version?
+### 102.5.10 — How do you reinstall the same local RPM version?
 
 <details>
 <summary>Show hint</summary>
@@ -241,7 +241,7 @@ Replace an already installed package.
 
 </details>
 
-### 102.5.40 — How can you test an RPM installation without applying it?
+### 102.5.11 — How can you test an RPM installation without applying it?
 
 <details>
 <summary>Show hint</summary>
@@ -268,7 +268,7 @@ Simulate the transaction.
 
 ## RPM queries and file ownership
 
-### 102.5.18 — How do you check whether `wget` is installed and identify its version?
+### 102.5.12 — How do you check whether `wget` is installed and identify its version?
 
 <details>
 <summary>Show hint</summary>
@@ -290,7 +290,7 @@ Query one package.
 
 </details>
 
-### 102.5.19 — How do you display detailed information about installed `bash`?
+### 102.5.13 — How do you display detailed information about installed `bash`?
 
 <details>
 <summary>Show hint</summary>
@@ -312,7 +312,7 @@ Query information.
 
 </details>
 
-### 102.5.20 — How do you list files belonging to installed `bash`?
+### 102.5.14 — How do you list files belonging to installed `bash`?
 
 <details>
 <summary>Show hint</summary>
@@ -334,7 +334,7 @@ Query list.
 
 </details>
 
-### 102.5.21 — Which installed package owns `/usr/bin/bash`?
+### 102.5.15 — Which installed package owns `/usr/bin/bash`?
 
 <details>
 <summary>Show hint</summary>
@@ -356,7 +356,7 @@ Query by file path.
 
 </details>
 
-### 102.5.22 — How do you list files inside a local RPM without installing it?
+### 102.5.16 — How do you list files inside a local RPM without installing it?
 
 <details>
 <summary>Show hint</summary>
@@ -378,7 +378,7 @@ Add package-file selection to the query.
 
 </details>
 
-### 102.5.23 — How do you list the requirements of installed `bash`?
+### 102.5.17 — How do you list the requirements of installed `bash`?
 
 <details>
 <summary>Show hint</summary>
@@ -400,7 +400,7 @@ Query requires.
 
 </details>
 
-### 102.5.41 — How do you list every installed RPM package?
+### 102.5.18 — How do you list every installed RPM package?
 
 <details>
 <summary>Show hint</summary>
@@ -422,7 +422,7 @@ Query all.
 
 </details>
 
-### 102.5.42 — How do you inspect the metadata of an uninstalled local RPM file?
+### 102.5.19 — How do you inspect the metadata of an uninstalled local RPM file?
 
 <details>
 <summary>Show hint</summary>
@@ -444,7 +444,7 @@ Query package-file information.
 
 </details>
 
-### 102.5.43 — How do you list configuration files belonging to an installed package?
+### 102.5.20 — How do you list configuration files belonging to an installed package?
 
 <details>
 <summary>Show hint</summary>
@@ -466,7 +466,7 @@ Query configuration files.
 
 </details>
 
-### 102.5.44 — How do you find installed packages that require a capability?
+### 102.5.21 — How do you find installed packages that require a capability?
 
 <details>
 <summary>Show hint</summary>
@@ -488,7 +488,7 @@ Reverse dependency query.
 
 </details>
 
-### 102.5.45 — How do you display the capabilities provided by an installed package?
+### 102.5.22 — How do you display the capabilities provided by an installed package?
 
 <details>
 <summary>Show hint</summary>
@@ -515,7 +515,7 @@ Query provides.
 
 ## RPM integrity signatures and extraction
 
-### 102.5.24 — How do you verify installed files belonging to `wget`?
+### 102.5.23 — How do you verify installed files belonging to `wget`?
 
 <details>
 <summary>Show hint</summary>
@@ -537,7 +537,7 @@ Uppercase verify option.
 
 </details>
 
-### 102.5.25 — What does `S.5....T. c /etc/wgetrc` mean?
+### 102.5.24 — What does `S.5....T. c /etc/wgetrc` mean?
 
 <details>
 <summary>Show hint</summary>
@@ -559,7 +559,7 @@ Size, digest, time and file classification.
 
 </details>
 
-### 102.5.26 — How do you verify the digests and signatures of a local RPM archive?
+### 102.5.25 — How do you verify the digests and signatures of a local RPM archive?
 
 <details>
 <summary>Show hint</summary>
@@ -581,7 +581,7 @@ Check signature, not installed files.
 
 </details>
 
-### 102.5.27 — How do you import a trusted RPM signing key?
+### 102.5.26 — How do you import a trusted RPM signing key?
 
 <details>
 <summary>Show hint</summary>
@@ -603,7 +603,7 @@ Import a public key after validating its fingerprint.
 
 </details>
 
-### 102.5.28 — How do you extract an RPM without installing it?
+### 102.5.27 — How do you extract an RPM without installing it?
 
 <details>
 <summary>Show hint</summary>
@@ -625,7 +625,7 @@ Convert to cpio and extract through a pipe.
 
 </details>
 
-### 102.5.46 — How do you verify all installed RPM packages?
+### 102.5.28 — How do you verify all installed RPM packages?
 
 <details>
 <summary>Show hint</summary>
@@ -652,7 +652,7 @@ Combine verification and all-package selection.
 
 ## YUM and DNF repositories
 
-### 102.5.04 — Where are YUM and DNF repository definitions normally stored?
+### 102.5.29 — Where are YUM and DNF repository definitions normally stored?
 
 <details>
 <summary>Show hint</summary>
@@ -674,7 +674,7 @@ One directory of `.repo` files.
 
 </details>
 
-### 102.5.05 — What are the important fields in a YUM `.repo` file?
+### 102.5.30 — What are the important fields in a YUM `.repo` file?
 
 <details>
 <summary>Show hint</summary>
@@ -696,7 +696,7 @@ ID, location, activation and trust.
 
 </details>
 
-### 102.5.06 — Which files contain the global YUM and DNF settings?
+### 102.5.31 — Which files contain the global YUM and DNF settings?
 
 <details>
 <summary>Show hint</summary>
@@ -718,7 +718,7 @@ The main configuration file, not `.repo` files.
 
 </details>
 
-### 102.5.34 — How do you list, add, enable or disable YUM repositories?
+### 102.5.32 — How do you list, add, enable or disable YUM repositories?
 
 <details>
 <summary>Show hint</summary>
@@ -740,7 +740,7 @@ List repositories and use the configuration manager.
 
 </details>
 
-### 102.5.47 — How do you explicitly refresh YUM/DNF repository metadata?
+### 102.5.33 — How do you explicitly refresh YUM/DNF repository metadata?
 
 <details>
 <summary>Show hint</summary>
@@ -767,7 +767,7 @@ Build the metadata cache.
 
 ## YUM and DNF package operations
 
-### 102.5.08 — How do you install `wget` with YUM and resolve dependencies?
+### 102.5.34 — How do you install `wget` with YUM and resolve dependencies?
 
 <details>
 <summary>Show hint</summary>
@@ -789,7 +789,7 @@ Use the high-level install command.
 
 </details>
 
-### 102.5.09 — How do you upgrade all installed packages with YUM?
+### 102.5.35 — How do you upgrade all installed packages with YUM?
 
 <details>
 <summary>Show hint</summary>
@@ -811,7 +811,7 @@ Update without a package name.
 
 </details>
 
-### 102.5.10 — How do you restore a deleted executable from an installed package using YUM?
+### 102.5.36 — How do you restore a deleted executable from an installed package using YUM?
 
 <details>
 <summary>Show hint</summary>
@@ -833,7 +833,7 @@ Reinstall the package.
 
 </details>
 
-### 102.5.11 — How do you search for packages by name or summary using YUM?
+### 102.5.37 — How do you search for packages by name or summary using YUM?
 
 <details>
 <summary>Show hint</summary>
@@ -855,7 +855,7 @@ Search repository metadata.
 
 </details>
 
-### 102.5.12 — How do you identify a package providing `/usr/bin/ab`, even when it is not installed?
+### 102.5.38 — How do you identify a package providing `/usr/bin/ab`, even when it is not installed?
 
 <details>
 <summary>Show hint</summary>
@@ -877,7 +877,7 @@ Query repository file providers.
 
 </details>
 
-### 102.5.13 — How do you list installed and available packages with YUM?
+### 102.5.39 — How do you list installed and available packages with YUM?
 
 <details>
 <summary>Show hint</summary>
@@ -899,7 +899,7 @@ Two list filters.
 
 </details>
 
-### 102.5.36 — How do you find a package providing `libapr-1.so.0()(64bit)`?
+### 102.5.40 — How do you find a package providing `libapr-1.so.0()(64bit)`?
 
 <details>
 <summary>Show hint</summary>
@@ -921,7 +921,7 @@ Quote the library capability.
 
 </details>
 
-### 102.5.37 — How do you check for available updates without installing them?
+### 102.5.41 — How do you check for available updates without installing them?
 
 <details>
 <summary>Show hint</summary>
@@ -943,7 +943,7 @@ Check-update.
 
 </details>
 
-### 102.5.38 — What do `yum clean packages`, `yum clean metadata` and `yum clean all` remove?
+### 102.5.42 — What do `yum clean packages`, `yum clean metadata` and `yum clean all` remove?
 
 <details>
 <summary>Show hint</summary>
@@ -965,7 +965,7 @@ Downloaded RPMs versus repository metadata.
 
 </details>
 
-### 102.5.48 — How do you remove a package and let YUM resolve dependent removals?
+### 102.5.43 — How do you remove a package and let YUM resolve dependent removals?
 
 <details>
 <summary>Show hint</summary>
@@ -992,7 +992,7 @@ Use the high-level removal command.
 
 ## Zypper package and repository management
 
-### 102.5.29 — What is Zypper and what are its main subcommands?
+### 102.5.44 — What is Zypper and what are its main subcommands?
 
 <details>
 <summary>Show hint</summary>
@@ -1014,7 +1014,7 @@ The high-level RPM manager on SUSE systems.
 
 </details>
 
-### 102.5.30 — How do you refresh all enabled Zypper repositories?
+### 102.5.45 — How do you refresh all enabled Zypper repositories?
 
 <details>
 <summary>Show hint</summary>
@@ -1036,7 +1036,7 @@ Refresh metadata.
 
 </details>
 
-### 102.5.31 — How do you find a Zypper package providing `/usr/bin/tree`?
+### 102.5.46 — How do you find a Zypper package providing `/usr/bin/tree`?
 
 <details>
 <summary>Show hint</summary>
@@ -1058,7 +1058,7 @@ Search by provided capability.
 
 </details>
 
-### 102.5.32 — How do you restrict a Zypper search to installed or uninstalled packages?
+### 102.5.47 — How do you restrict a Zypper search to installed or uninstalled packages?
 
 <details>
 <summary>Show hint</summary>
@@ -1080,7 +1080,7 @@ Two search filters.
 
 </details>
 
-### 102.5.33 — How do you manage Zypper repositories from the command line?
+### 102.5.48 — How do you manage Zypper repositories from the command line?
 
 <details>
 <summary>Show hint</summary>

@@ -13,7 +13,7 @@
 
 ## IPv4 addressing and subnetting
 
-### 109.1.02 — How is an IPv4 address represented?
+### 109.1.01 — How is an IPv4 address represented?
 
 <details>
 <summary>Show answer</summary>
@@ -24,7 +24,7 @@
 
 </details>
 
-### 109.1.03 — Convert binary `10101000` to decimal and decimal 20 to binary.
+### 109.1.02 — Convert binary `10101000` to decimal and decimal 20 to binary.
 
 <details>
 <summary>Show answer</summary>
@@ -35,7 +35,7 @@
 
 </details>
 
-### 109.1.04 — What does an IPv4 subnet mask identify?
+### 109.1.03 — What does an IPv4 subnet mask identify?
 
 <details>
 <summary>Show answer</summary>
@@ -46,7 +46,7 @@
 
 </details>
 
-### 109.1.05 — Convert `255.255.255.0` to CIDR notation.
+### 109.1.04 — Convert `255.255.255.0` to CIDR notation.
 
 <details>
 <summary>Show answer</summary>
@@ -57,7 +57,7 @@
 
 </details>
 
-### 109.1.06 — What is the dotted-decimal mask for `/26`?
+### 109.1.05 — What is the dotted-decimal mask for `/26`?
 
 <details>
 <summary>Show answer</summary>
@@ -68,7 +68,7 @@
 
 </details>
 
-### 109.1.07 — What prefix length corresponds to `255.255.240.0`?
+### 109.1.06 — What prefix length corresponds to `255.255.240.0`?
 
 <details>
 <summary>Show answer</summary>
@@ -77,7 +77,7 @@
 
 </details>
 
-### 109.1.08 — How do you calculate network and broadcast addresses?
+### 109.1.07 — How do you calculate network and broadcast addresses?
 
 <details>
 <summary>Show answer</summary>
@@ -88,7 +88,7 @@
 
 </details>
 
-### 109.1.09 — What is the network address of `10.0.0.77/27`?
+### 109.1.08 — What is the network address of `10.0.0.77/27`?
 
 <details>
 <summary>Show answer</summary>
@@ -99,7 +99,7 @@
 
 </details>
 
-### 109.1.10 — What is the broadcast address of `10.0.0.77/27`?
+### 109.1.09 — What is the broadcast address of `10.0.0.77/27`?
 
 <details>
 <summary>Show answer</summary>
@@ -108,7 +108,7 @@
 
 </details>
 
-### 109.1.11 — How many usable host addresses does a conventional IPv4 `/27` subnet have?
+### 109.1.10 — How many usable host addresses does a conventional IPv4 `/27` subnet have?
 
 <details>
 <summary>Show answer</summary>
@@ -119,7 +119,7 @@
 
 </details>
 
-### 109.1.12 — Why are `192.168.1.0/24` and `192.168.1.255/24` not ordinary host addresses?
+### 109.1.11 — Why are `192.168.1.0/24` and `192.168.1.255/24` not ordinary host addresses?
 
 <details>
 <summary>Show answer</summary>
@@ -130,7 +130,7 @@
 
 </details>
 
-### 109.1.13 — Split a `/24` into `/26` networks. How many subnets and usable hosts result?
+### 109.1.12 — Split a `/24` into `/26` networks. How many subnets and usable hosts result?
 
 <details>
 <summary>Show answer</summary>
@@ -141,7 +141,7 @@
 
 </details>
 
-### 109.1.14 — What were the historic class A, B and C address ranges and default masks?
+### 109.1.13 — What were the historic class A, B and C address ranges and default masks?
 
 <details>
 <summary>Show answer</summary>
@@ -152,7 +152,7 @@
 
 </details>
 
-### 109.1.41 — Calculate the network, broadcast and usable host count for `192.168.10.200/21`.
+### 109.1.14 — Calculate the network, broadcast and usable host count for `192.168.10.200/21`.
 
 <details>
 <summary>Show answer</summary>
@@ -163,7 +163,7 @@
 
 </details>
 
-### 109.1.42 — How can you calculate subnet boundaries without converting to binary?
+### 109.1.15 — How can you calculate subnet boundaries without converting to binary?
 
 <details>
 <summary>Show answer</summary>
@@ -178,7 +178,7 @@
 
 ## Address scopes and packet forwarding
 
-### 109.1.01 — How does a client reach a web server outside its local IPv4 subnet?
+### 109.1.16 — How does a client reach a web server outside its local IPv4 subnet?
 
 <details>
 <summary>Show answer</summary>
@@ -189,7 +189,7 @@
 
 </details>
 
-### 109.1.15 — Which RFC 1918 private IPv4 range uses `/12`?
+### 109.1.17 — Which RFC 1918 private IPv4 range uses `/12`?
 
 <details>
 <summary>Show answer</summary>
@@ -198,7 +198,7 @@
 
 </details>
 
-### 109.1.16 — What distinguishes private and public IPv4 addressing?
+### 109.1.18 — What distinguishes private and public IPv4 addressing?
 
 <details>
 <summary>Show answer</summary>
@@ -209,7 +209,7 @@
 
 </details>
 
-### 109.1.17 — What is NAT and how does a typical home router use it?
+### 109.1.19 — What is NAT and how does a typical home router use it?
 
 <details>
 <summary>Show answer</summary>
@@ -220,7 +220,7 @@
 
 </details>
 
-### 109.1.18 — What are the IPv4 and IPv6 loopback addresses?
+### 109.1.20 — What are the IPv4 and IPv6 loopback addresses?
 
 <details>
 <summary>Show answer</summary>
@@ -231,7 +231,7 @@
 
 </details>
 
-### 109.1.19 — What is a default route?
+### 109.1.21 — What is a default route?
 
 <details>
 <summary>Show answer</summary>
@@ -242,7 +242,7 @@
 
 </details>
 
-### 109.1.43 — Which IPv4 range is used for automatic link-local addressing?
+### 109.1.22 — Which IPv4 range is used for automatic link-local addressing?
 
 <details>
 <summary>Show answer</summary>
@@ -257,7 +257,7 @@
 
 ## Transport protocols and common ports
 
-### 109.1.20 — What is a TCP or UDP port and how is it written with an IP address?
+### 109.1.23 — What is a TCP or UDP port and how is it written with an IP address?
 
 <details>
 <summary>Show answer</summary>
@@ -268,7 +268,7 @@
 
 </details>
 
-### 109.1.21 — What is a privileged port on Linux?
+### 109.1.24 — What is a privileged port on Linux?
 
 <details>
 <summary>Show answer</summary>
@@ -279,7 +279,7 @@
 
 </details>
 
-### 109.1.22 — Where are service names mapped to ports and protocols?
+### 109.1.25 — Where are service names mapped to ports and protocols?
 
 <details>
 <summary>Show answer</summary>
@@ -290,7 +290,7 @@
 
 </details>
 
-### 109.1.23 — Which common services use TCP ports 20, 21, 22 and 23?
+### 109.1.26 — Which common services use TCP ports 20, 21, 22 and 23?
 
 <details>
 <summary>Show answer</summary>
@@ -301,7 +301,7 @@
 
 </details>
 
-### 109.1.24 — Which ports are associated with SMTP, POP3 and IMAP?
+### 109.1.27 — Which ports are associated with SMTP, POP3 and IMAP?
 
 <details>
 <summary>Show answer</summary>
@@ -312,7 +312,7 @@
 
 </details>
 
-### 109.1.25 — Which port and transports does DNS normally use?
+### 109.1.28 — Which port and transports does DNS normally use?
 
 <details>
 <summary>Show answer</summary>
@@ -323,7 +323,7 @@
 
 </details>
 
-### 109.1.26 — Which transport and port does NTP use?
+### 109.1.29 — Which transport and port does NTP use?
 
 <details>
 <summary>Show answer</summary>
@@ -332,7 +332,7 @@
 
 </details>
 
-### 109.1.27 — Which ports are used by SNMP queries and notifications?
+### 109.1.30 — Which ports are used by SNMP queries and notifications?
 
 <details>
 <summary>Show answer</summary>
@@ -341,7 +341,7 @@
 
 </details>
 
-### 109.1.28 — Which port is used for LDAPS?
+### 109.1.31 — Which port is used for LDAPS?
 
 <details>
 <summary>Show answer</summary>
@@ -352,7 +352,7 @@
 
 </details>
 
-### 109.1.29 — What are the traditional meanings of TCP and UDP port 514?
+### 109.1.32 — What are the traditional meanings of TCP and UDP port 514?
 
 <details>
 <summary>Show answer</summary>
@@ -363,7 +363,7 @@
 
 </details>
 
-### 109.1.30 — Which services normally use ports 80, 139, 389 and 443?
+### 109.1.33 — Which services normally use ports 80, 139, 389 and 443?
 
 <details>
 <summary>Show answer</summary>
@@ -374,7 +374,7 @@
 
 </details>
 
-### 109.1.31 — How do TCP and UDP differ?
+### 109.1.34 — How do TCP and UDP differ?
 
 <details>
 <summary>Show answer</summary>
@@ -385,7 +385,7 @@
 
 </details>
 
-### 109.1.32 — What is ICMP used for?
+### 109.1.35 — What is ICMP used for?
 
 <details>
 <summary>Show answer</summary>
@@ -396,7 +396,7 @@
 
 </details>
 
-### 109.1.33 — What happens to IPv4 TTL at each router?
+### 109.1.36 — What happens to IPv4 TTL at each router?
 
 <details>
 <summary>Show answer</summary>
@@ -407,7 +407,7 @@
 
 </details>
 
-### 109.1.44 — What is the TCP three-way handshake?
+### 109.1.37 — What is the TCP three-way handshake?
 
 <details>
 <summary>Show answer</summary>
@@ -418,7 +418,7 @@
 
 </details>
 
-### 109.1.45 — Which UDP ports does DHCPv4 use?
+### 109.1.38 — Which UDP ports does DHCPv4 use?
 
 <details>
 <summary>Show answer</summary>
@@ -433,7 +433,7 @@
 
 ## IPv6 addressing and protocol differences
 
-### 109.1.34 — How is an IPv6 address represented?
+### 109.1.39 — How is an IPv6 address represented?
 
 <details>
 <summary>Show answer</summary>
@@ -444,7 +444,7 @@
 
 </details>
 
-### 109.1.35 — Compress `2001:0db8:0000:0000:0000:0000:0000:0001`.
+### 109.1.40 — Compress `2001:0db8:0000:0000:0000:0000:0000:0001`.
 
 <details>
 <summary>Show answer</summary>
@@ -455,7 +455,7 @@
 
 </details>
 
-### 109.1.36 — Why is `2001:db8::1::1` invalid?
+### 109.1.41 — Why is `2001:db8::1::1` invalid?
 
 <details>
 <summary>Show answer</summary>
@@ -464,7 +464,7 @@
 
 </details>
 
-### 109.1.37 — What are unicast, multicast and anycast in IPv6?
+### 109.1.42 — What are unicast, multicast and anycast in IPv6?
 
 <details>
 <summary>Show answer</summary>
@@ -473,7 +473,7 @@
 
 </details>
 
-### 109.1.38 — How does IPv6 address all nodes on a local link?
+### 109.1.43 — How does IPv6 address all nodes on a local link?
 
 <details>
 <summary>Show answer</summary>
@@ -484,7 +484,7 @@
 
 </details>
 
-### 109.1.39 — What is the IPv6 link-local prefix?
+### 109.1.44 — What is the IPv6 link-local prefix?
 
 <details>
 <summary>Show answer</summary>
@@ -495,7 +495,7 @@
 
 </details>
 
-### 109.1.40 — What are the key differences between IPv4 and IPv6?
+### 109.1.45 — What are the key differences between IPv4 and IPv6?
 
 <details>
 <summary>Show answer</summary>

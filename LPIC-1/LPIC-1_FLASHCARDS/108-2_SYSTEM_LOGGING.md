@@ -59,7 +59,7 @@
 
 </details>
 
-### 108.2.18 — What are syslog, rsyslog and syslog-ng?
+### 108.2.05 — What are syslog, rsyslog and syslog-ng?
 
 <details>
 <summary>Show answer</summary>
@@ -70,7 +70,7 @@
 
 </details>
 
-### 108.2.43 — How can rsyslog receive messages from systemd-journald?
+### 108.2.06 — How can rsyslog receive messages from systemd-journald?
 
 <details>
 <summary>Show answer</summary>
@@ -81,7 +81,7 @@
 
 </details>
 
-### 108.2.44 — What is /dev/log?
+### 108.2.07 — What is /dev/log?
 
 <details>
 <summary>Show answer</summary>
@@ -92,7 +92,7 @@
 
 </details>
 
-### 108.2.46 — Which standard syslog facilities should you recognize?
+### 108.2.08 — Which standard syslog facilities should you recognize?
 
 <details>
 <summary>Show answer</summary>
@@ -108,7 +108,7 @@
 
 ## Rsyslog selectors and local logging
 
-### 108.2.05 — Which messages match mail.err?
+### 108.2.09 — Which messages match mail.err?
 
 <details>
 <summary>Show answer</summary>
@@ -119,7 +119,7 @@
 
 </details>
 
-### 108.2.06 — How do you select only mail messages with severity err?
+### 108.2.10 — How do you select only mail messages with severity err?
 
 <details>
 <summary>Show answer</summary>
@@ -130,7 +130,7 @@
 
 </details>
 
-### 108.2.07 — How do you select all messages except auth and authpriv?
+### 108.2.11 — How do you select all messages except auth and authpriv?
 
 <details>
 <summary>Show answer</summary>
@@ -141,7 +141,7 @@
 
 </details>
 
-### 108.2.08 — What does a leading minus sign in a legacy rsyslog file action mean?
+### 108.2.12 — What does a leading minus sign in a legacy rsyslog file action mean?
 
 <details>
 <summary>Show answer</summary>
@@ -152,7 +152,7 @@
 
 </details>
 
-### 108.2.11 — Where is rsyslog configured?
+### 108.2.13 — Where is rsyslog configured?
 
 <details>
 <summary>Show answer</summary>
@@ -163,7 +163,7 @@
 
 </details>
 
-### 108.2.12 — How do you write a message to the system log from the shell?
+### 108.2.14 — How do you write a message to the system log from the shell?
 
 <details>
 <summary>Show answer</summary>
@@ -174,7 +174,7 @@
 
 </details>
 
-### 108.2.13 — How do you send a warning using facility local0?
+### 108.2.15 — How do you send a warning using facility local0?
 
 <details>
 <summary>Show answer</summary>
@@ -185,7 +185,7 @@
 
 </details>
 
-### 108.2.14 — What does logger -t backup "Message" do?
+### 108.2.16 — What does logger -t backup "Message" do?
 
 <details>
 <summary>Show answer</summary>
@@ -196,7 +196,7 @@
 
 </details>
 
-### 108.2.15 — How do you apply changes to rsyslog configuration?
+### 108.2.17 — How do you apply changes to rsyslog configuration?
 
 <details>
 <summary>Show answer</summary>
@@ -207,7 +207,7 @@
 
 </details>
 
-### 108.2.16 — Where are general system messages commonly stored?
+### 108.2.18 — Where are general system messages commonly stored?
 
 <details>
 <summary>Show answer</summary>
@@ -218,7 +218,7 @@
 
 </details>
 
-### 108.2.17 — Where are authentication and sudo messages commonly stored?
+### 108.2.19 — Where are authentication and sudo messages commonly stored?
 
 <details>
 <summary>Show answer</summary>
@@ -229,7 +229,7 @@
 
 </details>
 
-### 108.2.47 — How do you route local0 warnings and more severe messages to a dedicated file?
+### 108.2.20 — How do you route local0 warnings and more severe messages to a dedicated file?
 
 <details>
 <summary>Show answer</summary>
@@ -245,7 +245,7 @@
 
 ## Centralized logging and transport
 
-### 108.2.09 — How do @host and @@host differ in legacy rsyslog forwarding?
+### 108.2.21 — How do @host and @@host differ in legacy rsyslog forwarding?
 
 <details>
 <summary>Show answer</summary>
@@ -256,7 +256,7 @@
 
 </details>
 
-### 108.2.10 — How do you forward all syslog messages to logserver over TCP port 514?
+### 108.2.22 — How do you forward all syslog messages to logserver over TCP port 514?
 
 <details>
 <summary>Show answer</summary>
@@ -267,7 +267,7 @@
 
 </details>
 
-### 108.2.48 — How do you enable TCP reception on a central rsyslog server?
+### 108.2.23 — How do you enable TCP reception on a central rsyslog server?
 
 <details>
 <summary>Show answer</summary>
@@ -283,7 +283,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.49 — How do you enable UDP reception on a central rsyslog server?
+### 108.2.24 — How do you enable UDP reception on a central rsyslog server?
 
 <details>
 <summary>Show answer</summary>
@@ -294,7 +294,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.50 — How do you test and troubleshoot centralized logging?
+### 108.2.25 — How do you test and troubleshoot centralized logging?
 
 <details>
 <summary>Show answer</summary>
@@ -310,7 +310,7 @@ input(type="imtcp" port="514")
 
 ## Log rotation
 
-### 108.2.19 — How does traditional numbered log rotation work?
+### 108.2.26 — How does traditional numbered log rotation work?
 
 <details>
 <summary>Show answer</summary>
@@ -321,7 +321,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.20 — What do weekly and rotate 4 mean in logrotate?
+### 108.2.27 — What do weekly and rotate 4 mean in logrotate?
 
 <details>
 <summary>Show answer</summary>
@@ -332,7 +332,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.21 — What do compress and delaycompress do?
+### 108.2.28 — What do compress and delaycompress do?
 
 <details>
 <summary>Show answer</summary>
@@ -343,7 +343,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.22 — Where is logrotate configured?
+### 108.2.29 — Where is logrotate configured?
 
 <details>
 <summary>Show answer</summary>
@@ -354,7 +354,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.23 — Why might logrotate need a postrotate script?
+### 108.2.30 — Why might logrotate need a postrotate script?
 
 <details>
 <summary>Show answer</summary>
@@ -365,7 +365,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.24 — What do missingok and notifempty do?
+### 108.2.31 — What do missingok and notifempty do?
 
 <details>
 <summary>Show answer</summary>
@@ -376,7 +376,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.51 — What does a basic logrotate stanza look like?
+### 108.2.32 — What does a basic logrotate stanza look like?
 
 <details>
 <summary>Show answer</summary>
@@ -398,7 +398,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.52 — How do you safely validate or force logrotate?
+### 108.2.33 — How do you safely validate or force logrotate?
 
 <details>
 <summary>Show answer</summary>
@@ -414,7 +414,7 @@ input(type="imtcp" port="514")
 
 ## Querying and writing the systemd journal
 
-### 108.2.25 — How do you show logs from the current boot?
+### 108.2.34 — How do you show logs from the current boot?
 
 <details>
 <summary>Show answer</summary>
@@ -425,7 +425,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.26 — How do you inspect the previous boot?
+### 108.2.35 — How do you inspect the previous boot?
 
 <details>
 <summary>Show answer</summary>
@@ -436,7 +436,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.27 — How do you filter journal messages by severity?
+### 108.2.36 — How do you filter journal messages by severity?
 
 <details>
 <summary>Show answer</summary>
@@ -447,7 +447,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.28 — How do you view logs for the SSH service?
+### 108.2.37 — How do you view logs for the SSH service?
 
 <details>
 <summary>Show answer</summary>
@@ -458,7 +458,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.29 — How do you filter journal entries by time?
+### 108.2.38 — How do you filter journal entries by time?
 
 <details>
 <summary>Show answer</summary>
@@ -469,7 +469,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.30 — How do you follow new journal entries live?
+### 108.2.39 — How do you follow new journal entries live?
 
 <details>
 <summary>Show answer</summary>
@@ -480,7 +480,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.31 — Who can read the entire system journal?
+### 108.2.40 — Who can read the entire system journal?
 
 <details>
 <summary>Show answer</summary>
@@ -491,7 +491,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.32 — How do you send text to the journal with systemd-cat?
+### 108.2.41 — How do you send text to the journal with systemd-cat?
 
 <details>
 <summary>Show answer</summary>
@@ -502,7 +502,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.33 — What is the difference between systemd-cat df -h / and systemd-cat "Text"?
+### 108.2.42 — What is the difference between systemd-cat df -h / and systemd-cat "Text"?
 
 <details>
 <summary>Show answer</summary>
@@ -513,7 +513,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.53 — How do you combine journal filters and select a structured field?
+### 108.2.43 — How do you combine journal filters and select a structured field?
 
 <details>
 <summary>Show answer</summary>
@@ -529,7 +529,7 @@ input(type="imtcp" port="514")
 
 ## Journal storage retention and recovery
 
-### 108.2.34 — Which Storage modes are available in journald.conf?
+### 108.2.44 — Which Storage modes are available in journald.conf?
 
 <details>
 <summary>Show answer</summary>
@@ -540,7 +540,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.35 — Where are volatile and persistent journals stored?
+### 108.2.45 — Where are volatile and persistent journals stored?
 
 <details>
 <summary>Show answer</summary>
@@ -551,7 +551,7 @@ input(type="imtcp" port="514")
 
 </details>
 
-### 108.2.36 — How do you make the journal persistent with Storage=auto?
+### 108.2.46 — How do you make the journal persistent with Storage=auto?
 
 <details>
 <summary>Show answer</summary>
@@ -568,7 +568,7 @@ sudo journalctl --flush
 
 </details>
 
-### 108.2.37 — How do you limit persistent journal usage to around 500 MiB?
+### 108.2.47 — How do you limit persistent journal usage to around 500 MiB?
 
 <details>
 <summary>Show answer</summary>
@@ -579,7 +579,7 @@ sudo journalctl --flush
 
 </details>
 
-### 108.2.38 — How do you check the disk usage of the journal?
+### 108.2.48 — How do you check the disk usage of the journal?
 
 <details>
 <summary>Show answer</summary>
@@ -590,7 +590,7 @@ sudo journalctl --flush
 
 </details>
 
-### 108.2.39 — How do you remove archived journal files to target 100 MiB?
+### 108.2.49 — How do you remove archived journal files to target 100 MiB?
 
 <details>
 <summary>Show answer</summary>
@@ -601,7 +601,7 @@ sudo journalctl --flush
 
 </details>
 
-### 108.2.40 — How does journal vacuuming differ from SystemMaxUse?
+### 108.2.50 — How does journal vacuuming differ from SystemMaxUse?
 
 <details>
 <summary>Show answer</summary>
@@ -612,7 +612,7 @@ sudo journalctl --flush
 
 </details>
 
-### 108.2.41 — How do you read the journal from a filesystem mounted at /mnt in a rescue system?
+### 108.2.51 — How do you read the journal from a filesystem mounted at /mnt in a rescue system?
 
 <details>
 <summary>Show answer</summary>
