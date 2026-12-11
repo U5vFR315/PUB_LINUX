@@ -474,4 +474,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/104-7_FILESYSTEM_HIERARCHY_STANDARD.md#1047--find-system-files-and-place-files-in-the-correct-location)
+[Back to Top](#1047--find-system-files-and-place-files-in-the-correct-location)

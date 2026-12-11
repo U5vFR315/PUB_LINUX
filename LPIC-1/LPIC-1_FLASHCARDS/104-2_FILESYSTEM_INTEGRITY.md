@@ -468,4 +468,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/104-2_FILESYSTEM_INTEGRITY.md#1042--maintain-the-integrity-of-filesystems)
+[Back to Top](#1042--maintain-the-integrity-of-filesystems)

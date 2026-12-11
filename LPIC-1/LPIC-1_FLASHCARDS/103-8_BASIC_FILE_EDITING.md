@@ -452,4 +452,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/103-8_Basic_File_Editing.md#1038--basic-file-editing)
+[Back to Top](#1038--basic-file-editing)

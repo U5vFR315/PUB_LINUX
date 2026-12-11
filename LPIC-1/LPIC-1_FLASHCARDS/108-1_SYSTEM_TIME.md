@@ -476,4 +476,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/108-1_SYSTEM_TIME.md#1081--maintain-system-time)
+[Back to Top](#1081--maintain-system-time)

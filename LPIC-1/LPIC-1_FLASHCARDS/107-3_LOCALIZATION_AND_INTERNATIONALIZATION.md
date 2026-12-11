@@ -346,4 +346,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/107-3_LOCALIZATION_AND_INTERNATIONALIZATION.md#1073--localisation-and-internationalisation)
+[Back to Top](#1073--localisation-and-internationalisation)

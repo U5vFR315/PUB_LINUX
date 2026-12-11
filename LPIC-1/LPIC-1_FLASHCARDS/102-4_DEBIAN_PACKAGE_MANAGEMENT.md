@@ -1151,4 +1151,4 @@ The third position and the `c` marker.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/102-4_Debian_Package_Management.md#1024--use-debian-package-management)
+[Back to Top](#1024--use-debian-package-management)

@@ -625,4 +625,4 @@ sudo journalctl --flush
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/108-2_SYSTEM_LOGGING.md#1082--system-logging)
+[Back to Top](#1082--system-logging)

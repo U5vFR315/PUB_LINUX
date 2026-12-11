@@ -8,7 +8,6 @@
 - [Kernel modules](#kernel-modules)
 - [Device files and storage](#device-files-and-storage)
 - [udev, USB and D-Bus](#udev-usb-and-d-bus)
-- [References](#references)
 
 ---
 
@@ -722,4 +721,4 @@ Detection has already succeeded. What is the next layer?
 
 ---
 
-[Back to top](#1011--determine-and-configure-hardware-settings)
+[Back to Top](#1011--determine-and-configure-hardware-settings)

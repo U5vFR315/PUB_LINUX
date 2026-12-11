@@ -122,4 +122,4 @@ rpm2cpio /path/to/x.rpm | cpio -idmv
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/102_Package_Management_Comparison.md#102--package-management-comparison)
+[Back to Top](#102--package-management-comparison)

@@ -713,4 +713,4 @@ Physical storage, shared pool, logical device.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/102-1_Hard_Disk_Layout.md#1021--design-hard-disk-layout)
+[Back to Top](#1021--design-hard-disk-layout)

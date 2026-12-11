@@ -492,4 +492,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/109-3_NETWORK_TROUBLESHOOTING.md#1093--basic-network-troubleshooting)
+[Back to Top](#1093--basic-network-troubleshooting)

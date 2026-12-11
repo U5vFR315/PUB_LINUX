@@ -329,4 +329,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/110-2_HOST_SECURITY.md#1102--setup-host-security)
+[Back to Top](#1102--setup-host-security)

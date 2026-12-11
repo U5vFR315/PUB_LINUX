@@ -388,4 +388,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/109-4_CLIENT_SIDE_DNS.md#1094--configure-client-side-dns)
+[Back to Top](#1094--configure-client-side-dns)

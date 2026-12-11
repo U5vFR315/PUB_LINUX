@@ -533,4 +533,4 @@ First distinguish the basic exam model from embedded search paths.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/102-3_Shared_Libraries.md#1023--manage-shared-libraries)
+[Back to Top](#1023--manage-shared-libraries)

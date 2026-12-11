@@ -575,4 +575,4 @@ bash -c greet
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/105-1_SHELL_ENVIRONMENT.md#1051--customize-and-use-the-shell-environment)
+[Back to Top](#1051--customize-and-use-the-shell-environment)

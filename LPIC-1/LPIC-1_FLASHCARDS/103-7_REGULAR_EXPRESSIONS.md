@@ -492,4 +492,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/103-7_Regular_Expressions.md#1037--search-text-files-using-regular-expressions)
+[Back to Top](#1037--search-text-files-using-regular-expressions)

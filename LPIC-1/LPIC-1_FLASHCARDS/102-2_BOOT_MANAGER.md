@@ -865,4 +865,4 @@ boot
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/102-2_Boot_Manager.md#1022--install-a-boot-manager)
+[Back to Top](#1022--install-a-boot-manager)

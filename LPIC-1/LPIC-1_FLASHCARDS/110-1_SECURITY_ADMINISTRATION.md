@@ -445,4 +445,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/110-1_SECURITY_ADMINISTRATION.md#1101--perform-security-administration-tasks)
+[Back to Top](#1101--perform-security-administration-tasks)

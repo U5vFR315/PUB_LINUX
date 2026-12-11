@@ -418,4 +418,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/104-6_HARD_AND_SYMBOLIC_LINKS.md#1046--create-and-change-hard-and-symbolic-links)
+[Back to Top](#1046--create-and-change-hard-and-symbolic-links)

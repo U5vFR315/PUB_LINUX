@@ -497,4 +497,4 @@ Reload and enable the timer. `ExecStart=` does not invoke a shell by default; en
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/107-2_JOB_SCHEDULING.md#1072--automate-system-administration-tasks-by-scheduling-jobs)
+[Back to Top](#1072--automate-system-administration-tasks-by-scheduling-jobs)

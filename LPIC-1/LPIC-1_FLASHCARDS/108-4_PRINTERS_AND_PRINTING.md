@@ -354,4 +354,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/108-4_PRINTERS_AND_PRINTING.md#1084--manage-printers-and-printing)
+[Back to Top](#1084--manage-printers-and-printing)

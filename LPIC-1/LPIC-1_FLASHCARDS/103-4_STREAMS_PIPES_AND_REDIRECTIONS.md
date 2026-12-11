@@ -519,4 +519,4 @@ Then: `find . -type f -name "*.log" -print0 | xargs -0 -r rm --`
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/103-4_Streams_Pipes_and_Redirections.md#1034--use-streams-pipes-and-redirects)
+[Back to Top](#1034--use-streams-pipes-and-redirects)

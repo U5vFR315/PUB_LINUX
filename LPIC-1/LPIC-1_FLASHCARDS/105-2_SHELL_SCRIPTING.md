@@ -570,4 +570,4 @@ done < courses.txt
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/105-2_SHELL_SCRIPTING.md#1052--customize-or-write-simple-scripts)
+[Back to Top](#1052--customize-or-write-simple-scripts)

@@ -545,4 +545,4 @@ DHCP=yes
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/109-2_PERSISTENT_NETWORK_CONFIGURATION.md#1092--persistent-network-configuration)
+[Back to Top](#1092--persistent-network-configuration)

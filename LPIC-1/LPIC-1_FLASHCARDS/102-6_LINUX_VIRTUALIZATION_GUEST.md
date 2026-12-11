@@ -471,4 +471,4 @@ Status command and log files.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/102-6_Linux_Virtualization_Guest.md#1026--linux-as-a-virtualization-guest)
+[Back to Top](#1026--linux-as-a-virtualization-guest)

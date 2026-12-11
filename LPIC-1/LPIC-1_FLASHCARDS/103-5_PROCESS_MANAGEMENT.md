@@ -624,4 +624,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/103-5_Process_Management.md#1035--create-monitor-and-kill-processes)
+[Back to Top](#1035--create-monitor-and-kill-processes)

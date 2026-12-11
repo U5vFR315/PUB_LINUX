@@ -533,4 +533,4 @@ Avoid defining conflicting native units and fstab entries for the same target.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/104-3_MOUNTING_AND_UNMOUNTING.md#1043--control-mounting-and-unmounting-of-filesystems)
+[Back to Top](#1043--control-mounting-and-unmounting-of-filesystems)

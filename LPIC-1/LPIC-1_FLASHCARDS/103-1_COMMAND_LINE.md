@@ -978,4 +978,4 @@ Braces versus parentheses.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/103-1_Command_Line.md#1031--work-on-the-command-line)
+[Back to Top](#1031--work-on-the-command-line)

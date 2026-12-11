@@ -808,4 +808,4 @@ kill -KILL PID
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/101-3_Runlevels_and_Boot_Targets.md#1013--change-runlevels--boot-targets-and-shutdown-or-reboot-system)
+[Back to Top](#1013--change-runlevels--boot-targets-and-shutdown-or-reboot-system)

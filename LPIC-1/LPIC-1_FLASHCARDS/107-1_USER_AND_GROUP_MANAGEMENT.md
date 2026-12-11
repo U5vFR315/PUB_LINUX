@@ -489,4 +489,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/107-1_USER_AND_GROUP_MANAGEMENT.md#1071--manage-user-and-group-accounts-and-related-system-files)
+[Back to Top](#1071--manage-user-and-group-accounts-and-related-system-files)

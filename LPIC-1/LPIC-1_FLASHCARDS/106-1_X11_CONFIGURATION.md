@@ -415,4 +415,4 @@ The new settings are used when Xorg starts or configures matching devices. Deskt
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/106-1_X11_CONFIGURATION.md#1061--install-and-configure-x11)
+[Back to Top](#1061--install-and-configure-x11)

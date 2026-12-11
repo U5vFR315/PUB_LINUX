@@ -530,4 +530,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/109-1_INTERNET_PROTOCOLS.md#1091--fundamentals-of-internet-protocols)
+[Back to Top](#1091--fundamentals-of-internet-protocols)

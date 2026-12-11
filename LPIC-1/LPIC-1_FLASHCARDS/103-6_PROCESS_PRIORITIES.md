@@ -332,4 +332,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/103-6_Process_Priorities.md#1036--modify-process-execution-priorities)
+[Back to Top](#1036--modify-process-execution-priorities)

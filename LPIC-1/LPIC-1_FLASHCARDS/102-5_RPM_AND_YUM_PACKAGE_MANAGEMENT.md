@@ -1192,4 +1192,4 @@ The configuration directory for ZYpp.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/102-5_RPM_and_YUM_Package_Management.md#1025--use-rpm-and-yum-package-management)
+[Back to Top](#1025--use-rpm-and-yum-package-management)

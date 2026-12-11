@@ -922,4 +922,4 @@ Double output redirection.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/103-2_Text_Streams_and_Filters.md#1032--process-text-streams-using-filters)
+[Back to Top](#1032--process-text-streams-using-filters)

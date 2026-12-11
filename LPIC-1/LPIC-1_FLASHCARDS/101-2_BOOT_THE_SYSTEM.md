@@ -771,4 +771,4 @@ Which stage has already succeeded?
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/101-2_Boot_the_System.md#1012--boot-the-system)
+[Back to Top](#1012--boot-the-system)

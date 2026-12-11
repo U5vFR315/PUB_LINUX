@@ -349,4 +349,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/108-3_MAIL_TRANSFER_AGENTS.md#1083--mail-transfer-agent-mta-basics)
+[Back to Top](#1083--mail-transfer-agent-mta-basics)

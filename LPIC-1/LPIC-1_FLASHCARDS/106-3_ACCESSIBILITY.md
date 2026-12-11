@@ -222,4 +222,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/106-3_ACCESSIBILITY.md#1063--accessibility)
+[Back to Top](#1063--accessibility)

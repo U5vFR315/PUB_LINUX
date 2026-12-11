@@ -569,4 +569,4 @@ Connect with `ssh lab`.
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/110-3_DATA_ENCRYPTION.md#1103--securing-data-with-encryption)
+[Back to Top](#1103--securing-data-with-encryption)

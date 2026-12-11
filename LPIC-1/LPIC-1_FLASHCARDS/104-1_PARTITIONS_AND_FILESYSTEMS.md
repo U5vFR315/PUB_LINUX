@@ -518,4 +518,4 @@ swapon /swapfile
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/104-1_Partitions_and_Filesystems.md#1041--create-partitions-and-filesystems)
+[Back to Top](#1041--create-partitions-and-filesystems)

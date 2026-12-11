@@ -532,4 +532,4 @@
 
 ---
 
-[Back to Top](https://github.com/U5vFR315/PUB_LINUX/blob/main/LPIC-1_FLASHCARDS/104-5_FILE_PERMISSIONS_AND_OWNERSHIP.md#1045--manage-file-permissions-and-ownership)
+[Back to Top](#1045--manage-file-permissions-and-ownership)
